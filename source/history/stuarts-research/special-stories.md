@@ -169,6 +169,14 @@ Inside the church, there is a [wall plaque](../../church/memorials-inside.md) ev
 
 A very contemporary mystery surrounds the ROBINSON name in Monkton, as we are trying to trace the son of Frances & Nicholas. Henry ROBINSON, whose will in 1642 left a lot of land locally in trust to his old college, St Johns College, Cambridge to provide bursaries for Monkton scholars and charity for poor villagers. St Johns College never fulfilled Henry’s wish during those 384 years! There is presently a judicial review to stop the College selling off the land in Birchington they don’t own for a huge housing development! Nowhere can we find where such a rich, single, Monkton man is buried, although we do have in the church the first part of the will written on a huge wooden board!
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1794766982/Henry_robinson_gy0oq1.jpg
+:alt: Board recording the will of Henry Robinson, 1642
+:target: https://res.cloudinary.com/monkton/image/upload/v1794766982/Henry_robinson_gy0oq1.jpg
+:figclass: photo-thumb
+
+The board in the church recording Henry ROBINSON's will of 1642: land left to the Vicar of Monkton, its rents to relieve four poor widows of Monkton and Birchington.
+```
+
 ## The mystery of ‘Blue Dick’!
 
 [RICHARD CULMER](../../church/richard-culmer.md) (1597-1662) is the unlisted vicar of Minster, who is buried in Monkton churchyard, but his whereabouts and remains are still a mystery!!! This infamous Puritan minister during the time of Cromwell, (known as the Commonwealth Period), was known locally as “Blue Dick” for wearing a blue cassock instead of the traditional black – because he thought he looked better in blue! From 1643 he was given the job of ‘commissioner’ at Canterbury Cathedral and he was overzealous in “the utter demolishing…of all monuments of superstition” which included priceless stained glass, sculptures, paintings and exterior adornments in the Cathedral and his other parishes of Goodnestone, Chartham, Harbledown, St Stephens Hackington and finally Minster. The Minster congregation finally threw him out, and him, his wife Katherine, and their 7 children all came to live in Monkton, where he died on 20th March 1662 – having been taken in by his neighbour the vicar of Monkton, Nicholas Thorowgood, of Parsonage House. His burial 2 days later in the Monkton churchyard is in an unknown spot and unmarked. Fitting, perhaps, for a man who managed to attract such universal anger and condemnation during his life.

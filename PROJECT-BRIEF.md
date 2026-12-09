@@ -26,9 +26,12 @@ Markdown and lives in the `source/` folder.
   published in the Monkton News); Stuart Horsburgh's research section
   (his house-by-house 1926 Centenary Mile Walk, special stories,
   Bernard Cole's 1989/91 villager interviews, and the Parish Council
-  chairmen since 1894); the village's Anglo-Saxon/medieval origins; its
+  chairmen since 1894); an "Other Articles" section for one-off
+  articles by other contributors (Andy Kershaw's history of Monkton's
+  Second World War defences, W. A. Deighton's "Hopping in Kent", and
+  Michael David Mirams's history of the village); the village's Anglo-Saxon/medieval origins; its
   Historic England-listed buildings; a page on other places named
-  Monkton worldwide; a photo gallery; a Downloads page offering the content as three
+  Monkton worldwide; a photo gallery (with subject folders, starting with the church); a Downloads page offering the content as three
   printable PDF volumes; a Credits page naming
   contributors; and a mailing-list sign-up page (a Brevo form,
   embedded as an iframe — the list itself is managed in Brevo); and a

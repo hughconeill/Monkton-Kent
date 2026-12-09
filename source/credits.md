@@ -46,6 +46,8 @@ These also need to be scanned and annotated so will be coming in the future.
 - **Rev Peter Gausden** — church photographs and church records.
 - **Janet Graham** — the war memorials and war graves (see the
   [War Memorial](church/war-memorial.md)).
+- **Andy Kershaw** — Monkton's wartime military history and photographs (see
+  [Monkton and the War](history/other-articles/monkton-and-the-war.md)).
 
 ## Thank you
 

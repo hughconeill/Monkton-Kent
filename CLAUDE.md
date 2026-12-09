@@ -89,8 +89,9 @@ without Sphinx warnings/errors and renders as expected.
   `build-finished` hook writes meta-refresh redirect pages at the old URLs —
   keep it (or extend it) if pages move again.
 - `source/history/index.md` has a "Featured" table (not a `{grid}`) linking
-  `source/history/stuarts-research/index.md` and
-  `source/history/terry-marshs-memories/index.md`; its toctree also lists
+  `source/history/stuarts-research/index.md`,
+  `source/history/terry-marshs-memories/index.md` and
+  `source/history/other-articles/index.md`; its toctree also lists
   `source/history/origins.md` (Anglo-Saxon/medieval Monkton, sourced from
   British History Online's Hasted transcription and the Kent Archaeological
   Society journal). `source/places.md` (linked from the root `index.md`) lists
@@ -125,6 +126,26 @@ without Sphinx warnings/errors and renders as expected.
   `final-thoughts.md`. Stuart's text is kept close to verbatim, including
   his convention of SURNAMES in capitals. When he sends a revised document,
   diff it against these pages rather than re-converting from scratch.
+- `source/history/other-articles/` ("Other Articles", added on the
+  `Version_3` branch, Dec 2026) holds one-off articles by contributors other
+  than Stuart and Terry: an `index.md` with an introduction and a plain
+  contents table (one row per article — add a row and a toctree entry for
+  each new article), then one page per article with the author's byline
+  under the title and photos as `photo-thumb` `{figure}`s (also added to
+  `gallery.md`, and the author to `credits.md`'s "Other contributors"). The toctree entry uses an explicit short title (`Monkton and the War <monkton-and-the-war>`) so the sidebar stays tidy while the page keeps its full heading; photo captions end with *Photo: <name>.*.
+  First article: `monkton-and-the-war.md`, Andy Kershaw's history of the
+  village's WW2 defences (supplied as Markdown, Dec 2026). Second:
+  `hopping-in-kent.md`, W. A. Deighton's article on the Kent hop industry,
+  with photos of the hop harvest at Walters Hall Farm credited to the John
+  Topham Picture Library (Cloudinary IDs `Hop01-…`–`Hop08-…`). Third:
+  `monkton-village.md`, Michael David Mirams's history of the village — a
+  chapter from a book whose title and date are still unknown (the page says
+  so under the byline; update it when the book is identified); photos
+  `MV01-…`–`MV03-…`, photographer unknown. Its line on the Royal Exchange
+  ("still an inn in 1884") differs from Stuart's zone 4 (no longer an inn by
+  the 1881 census) — left as the author wrote it, with a "Conflicting
+  evidence" admonition after that paragraph. The section isn't
+  in any PDF volume — add it to `scripts/book_manifest.yaml` if wanted.
 - `source/mailing-list.md` embeds a Brevo sign-up form as an `<iframe>` inside
   a ```` ```{raw} html ```` block (the iframe was chosen over Brevo's HTML embed so
   Brevo's CSS/JS can't clash with Furo, and form edits made in Brevo show up
@@ -172,9 +193,17 @@ without Sphinx warnings/errors and renders as expected.
   in `.venv` (`cloudinary.api.resources`), then diff against the image IDs
   already referenced in `source/**/*.md`. Ignore Cloudinary's built-in demo
   assets (`sample`, `samples/...`, `cld-sample*`, `main-sample`); real uploads
-  are in the `Monkton-general` asset folder. Gallery entries in `gallery.md`
-  are `{grid-item-card}`s using a `w_500,c_limit,q_auto` thumbnail with a
-  `:target:` to the full image.
+  are in the `Monkton-general` asset folder. Gallery entries are
+  `{grid-item-card}`s using a `w_500,c_limit,q_auto` thumbnail with a
+  `:target:` to the full image. The gallery has **folders** (Dec 2026, on
+  `Version_3`): `gallery.md` has a "Folders" grid of `:link:` cards (with an
+  `:img-top:` thumbnail and a photo count — update the count when adding),
+  then "Other photographs"; each folder is a page in `source/gallery/`
+  (currently only `church.md`: church and churchyard — the war memorial is next to the church but not part of it, so its photos stay in "Other photographs"), listed in
+  a hidden toctree at the bottom of `gallery.md`. New photos go in the
+  matching folder page, or "Other photographs" if none fits. On folder
+  pages, `{doc}` links in captions must be absolute (`/church/war-memorial`)
+  because the page is one directory down.
   Article pages (currently Stuart's Research) embed gallery photos as small
   click-to-zoom thumbnails: a `{figure}` whose source is the Cloudinary URL
   with `w_800,c_limit,q_auto`, `:target:` the untransformed full image, and
