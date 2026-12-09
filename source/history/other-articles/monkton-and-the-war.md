@@ -73,3 +73,4 @@ It is also documented that an out-station was located at Gore Street Farm, which
 ## Credits
 
 - **Text:** Andy Kershaw
+- **Photographs:** Andy Kershaw

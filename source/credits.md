@@ -32,7 +32,7 @@ shared a great deal of background information about the village.
 Karen has kindly given access to her archive collection of village photographs, newspaper clippings and articles.  These will be gradually added to the website over the coming weeks & months.
 (More details will be added as we scan and upload the items).
 
-So far her archive has given us the articles [Hopping in Kent](history/other-articles/hopping-in-kent.md) and [Monkton Village](history/other-articles/monkton-village.md).
+So far her archive has given us the articles [Hopping in Kent](history/other-articles/hopping-in-kent.md) and [Monkton Village](history/other-articles/monkton-village.md), together with some of the photographs in the [Gallery](gallery.md).
 
 ## Malcolm Gunton
 
