@@ -73,3 +73,4 @@ Monkton is very much a typical English Village, with its usual complement of a c
 ## Credits
 
 - **Text:** Michael David Mirams (from a book chapter – title and publication details to be confirmed)
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

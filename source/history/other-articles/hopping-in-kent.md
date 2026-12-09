@@ -120,3 +120,4 @@ British hops, especially the new varieties being planted, are proving very compe
 
 - **Text:** W. A. Deighton
 - **Photographs:** John Topham Picture Library
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

@@ -105,6 +105,12 @@ needs them again.
 make html
 ```
 
+`make html` only rebuilds pages that have changed, so after adding, removing
+or renaming a page the sidebar on *other* pages can be out of date in your
+local preview (e.g. an article not listing its newest sibling). Run
+`make clean html` for a full rebuild before checking navigation. The live
+site is unaffected — GitHub Actions always builds from scratch.
+
 The built site will be in `build/html/index.html` — open it directly in
 a browser, or serve it locally:
 

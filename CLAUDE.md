@@ -20,7 +20,8 @@ source .venv/bin/activate          # venv already exists at .venv/
 pip install -r requirements.txt    # install/update deps
 
 make html                          # build to build/html/
-make clean                         # remove build/
+make clean                         # remove build/ (use `make clean html` after adding/
+                                    #   moving pages: incremental builds leave stale sidebars)
 make livehtml                      # live-reload dev server (needs sphinx-autobuild,
                                     #   not currently in requirements.txt — pip install it first)
 python3 -m http.server -d build/html 8000   # serve a built site locally
@@ -130,7 +131,8 @@ without Sphinx warnings/errors and renders as expected.
   `Version_3` branch, Dec 2026) holds one-off articles by contributors other
   than Stuart and Terry: an `index.md` with an introduction and a plain
   contents table (one row per article — add a row and a toctree entry for
-  each new article), then one page per article with the author's byline
+  each new article), then one page per article with the author's byline (plus a "Found and shared
+  by: Karen Wolstenhulme" credit for articles from her archive)
   under the title and photos as `photo-thumb` `{figure}`s (also added to
   `gallery.md`, and the author to `credits.md`'s "Other contributors"). The toctree entry uses an explicit short title (`Monkton and the War <monkton-and-the-war>`) so the sidebar stays tidy while the page keeps its full heading; photo captions end with *Photo: <name>.*.
   First article: `monkton-and-the-war.md`, Andy Kershaw's history of the
