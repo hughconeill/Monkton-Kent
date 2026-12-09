@@ -24,10 +24,6 @@ Click on the image to open the photograph full-screen, click the **back** button
 
 :::{grid-item-card} 🌾 Farming & Hops
 :link: gallery/farming-and-hops
-gallery/pubs
-gallery/post-office
-gallery/stocks-and-war-memorial
-gallery/aerial-views
 :link-type: doc
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796848916/Hop02-hop-alleys-monkton_aoctul.jpg
 :img-alt: An alley of hops at Monkton
@@ -55,7 +51,6 @@ gallery/aerial-views
 
 :::{grid-item-card} 🕊️ Stocks & War Memorial
 :link: gallery/stocks-and-war-memorial
-gallery/aerial-views
 :link-type: doc
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1793643622/War_Memorial_1_reduced_rc0tic.jpg
 :img-alt: Monkton war memorial
