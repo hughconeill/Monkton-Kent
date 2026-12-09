@@ -201,7 +201,7 @@ without Sphinx warnings/errors and renders as expected.
   `Version_3`): `gallery.md` has a "Folders" grid of `:link:` cards (with an
   `:img-top:` thumbnail and a photo count — update the count when adding),
   then "Other photographs"; each folder is a page in `source/gallery/`
-  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos and the `Hop0…` hop-harvest photos — the war memorial is next to the church but not part of it, so its photos stay in "Other photographs"), listed in
+  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos and the `Hop0…` hop-harvest photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials and Monkton in 2025), listed in
   a hidden toctree at the bottom of `gallery.md`. New photos go in the
   matching folder page, or "Other photographs" if none fits. On folder
   pages, `{doc}` links in captions must be absolute (`/church/war-memorial`)
