@@ -32,6 +32,8 @@ shared a great deal of background information about the village.
 Karen has kindly given access to her archive collection of village photographs, newspaper clippings and articles.  These will be gradually added to the website over the coming weeks & months.
 (More details will be added as we scan and upload the items).
 
+So far her archive has given us the articles [Hopping in Kent](history/other-articles/hopping-in-kent.md) and [Monkton Village](history/other-articles/monkton-village.md), together with some of the photographs in the [Gallery](gallery.md).
+
 ## Malcolm Gunton
 
 Many thanks to Malcolm for the loan of his collection of photographs from the history of the village. 
@@ -46,6 +48,8 @@ These also need to be scanned and annotated so will be coming in the future.
 - **Rev Peter Gausden** — church photographs and church records.
 - **Janet Graham** — the war memorials and war graves (see the
   [War Memorial](church/war-memorial.md)).
+- **Andy Kershaw** — Monkton's wartime military history and photographs (see
+  [Monkton and the War](history/other-articles/monkton-and-the-war.md)).
 
 ## Thank you
 

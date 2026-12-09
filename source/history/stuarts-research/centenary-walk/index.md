@@ -90,6 +90,14 @@ Monkton Street, looking towards the Shop & Post Office and the New Inn (old post
 Monkton from the air in 2025, with the church in the foreground.
 ```
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1796842286/Monkton_Street_1916_yiaqjb.jpg
+:alt: Monkton Street, 1916
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842286/Monkton_Street_1916_yiaqjb.jpg
+:figclass: photo-thumb
+
+Monkton Street in 1916 (old postcard).
+```
+
 
 If the free Monkton News was being delivered, there would be just about 100
 households for a population of about 420 people.

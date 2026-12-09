@@ -1,0 +1,86 @@
+# Pubs
+
+Monkton's pubs: the New Inn (now the White Stag) and the former Royal Exchange coaching inn. Back to the main [Gallery](../gallery.md).
+
+```{admonition} Click and zoom to expand!
+:class: tip
+
+Click on the image to open the photograph full-screen, click the **back** button to return to this page.
+```
+
+::::{grid} 1 2 2 3
+:gutter: 3
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1792342488/Ginger_NewInn_dmdiqx.png
+:alt: Ginger in the New Inn 1951
+:target: https://res.cloudinary.com/monkton/image/upload/v1792342488/Ginger_NewInn_dmdiqx.png
+```
+^^^
+Ginger in the public bar of the New Inn 1951
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1794759710/Ginger_2_1951_eerziy.png
+:alt: Ginger the cart horse in the New Inn, 26 October 1951
+:target: https://res.cloudinary.com/monkton/image/upload/v1794759710/Ginger_2_1951_eerziy.png
+```
+^^^
+Watched by customers, landlord Mr H Mills pours out a beer for Ginger, a 9-year-old cart horse, who stops for a quick pint with his master in the public bar of the New Inn, 26 October 1951. See {doc}`Zone 2 </history/stuarts-research/centenary-walk/zone-2>` for the pub's history.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1794759620/Bolog_contestants_jxltby.jpg
+:alt: The bolognese contestants
+:target: https://res.cloudinary.com/monkton/image/upload/v1794759620/Bolog_contestants_jxltby.jpg
+```
+^^^
+The bolognese contestants at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1794759621/Bolog_tasting1_omrcoq.jpg
+:alt: Tasting the bolognese
+:target: https://res.cloudinary.com/monkton/image/upload/v1794759621/Bolog_tasting1_omrcoq.jpg
+```
+^^^
+Tasting the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1794759621/Bolog_tasting2_nzvb4w.jpg
+:alt: Judging the bolognese
+:target: https://res.cloudinary.com/monkton/image/upload/v1794759621/Bolog_tasting2_nzvb4w.jpg
+```
+^^^
+Judging the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1794759621/Bolog_PaulH_bmfxlc.jpg
+:alt: At the bar on the night of the bolognese contest
+:target: https://res.cloudinary.com/monkton/image/upload/v1794759621/Bolog_PaulH_bmfxlc.jpg
+```
+^^^
+At the bar on the night of the bolognese contest at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842287/Royal_Exchange_old_ilqqcp.jpg
+:alt: The Royal Exchange, old photograph
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842287/Royal_Exchange_old_ilqqcp.jpg
+```
+^^^
+The “Royal Exchange”, a former coaching inn (old photograph). See {doc}`Zone 4 of the Centenary Mile Walk </history/stuarts-research/centenary-walk/zone-4>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796849286/MV03-royal-exchange-inn_azrkb8.jpg
+:alt: A white-painted cottage with dormer windows, formerly the Royal Exchange Inn
+:target: https://res.cloudinary.com/monkton/image/upload/v1796849286/MV03-royal-exchange-inn_azrkb8.jpg
+```
+^^^
+The former 'Royal Exchange Inn' at Monkton, an old staging post. See Michael David Mirams's {doc}`Monkton Village </history/other-articles/monkton-village>`.
+:::
+
+::::

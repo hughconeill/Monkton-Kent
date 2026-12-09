@@ -3,23 +3,21 @@
 Welcome to the community history archive for Monkton. 
 This is an ongoing project to gather information and personal histories in the village led by Stuart Horsburgh.
 
-```{admonition} Version 2 – December 2026 (released in the December Monkton News)
+```{admonition} Version 3 – December 2026 (released 9 December)
 :class: tip
 
 **New in this version:**
-- [Stuart's Research](history/stuarts-research/index.md) – Stuart Horsburgh's folk history of Monkton:
-  - the [Centenary Mile Walk of 1926](history/stuarts-research/centenary-walk/index.md), now house by house in four zones, with census records from 1841 to 1994
-  - [Special Stories](history/stuarts-research/special-stories.md) from village life
-  - [Bernard Cole's Interviews](history/stuarts-research/bernard-cole-interviews.md) with villagers from 1989 and 1991
-  - the [Parish Council chairmen](history/stuarts-research/parish-council-chairmen.md) since 1894
-- [Terry Marsh's Memories](history/terry-marshs-memories/index.md) – his two Monkton News series, Monkton Memories and A Farming Life, now together in one section. With the final two instalments of A Farming Life ([Farming Fires](history/terry-marshs-memories/farming-life/26-farming-fires.md) and [Drake and Fletcher](history/terry-marshs-memories/farming-life/27-drake-and-fletcher.md)), Terry's articles are now complete – just for now, we hope!
-- New photographs in the [Gallery](gallery.md), including Ginger the cart horse at the New Inn in 1951 and this year's War Memorial poppies
-- More contributors thanked on the [Credits](credits.md) page
-- A new [Downloads](downloads.md) page, where you can download the website as three printable volumes (PDF): the church and churchyard, Stuart's folk history, and Terry Marsh's columns
+- [Other Articles](history/other-articles/index.md) – a new History section for articles by other writers:
+  - [Monkton and the War](history/other-articles/monkton-and-the-war.md) – Andy Kershaw on the village's Second World War defences, from the Home Guard to the secret auxiliary unit codenamed "Gherkin"
+  - [Hopping in Kent](history/other-articles/hopping-in-kent.md) – W. A. Deighton on the Kent hop industry, with photographs of the hop harvest at Walters Hall Farm
+  - [Monkton Village](history/other-articles/monkton-village.md) – Michael David Mirams's history of the village, from the monks' farmstead of 961 to the Royal Exchange coaching inn
+- The [Gallery](gallery.md) is now arranged in folders – the Church, Farming & Hops, Pubs, the Post Office, the Stocks & War Memorial, and Aerial Views – with many new photographs, including The Croft in 1913, the Royal Exchange, Monkton Street in 1916 and Henry Robinson's 1642 will board
+- New photographs on the [Centenary Mile Walk](history/stuarts-research/centenary-walk/index.md) and in [Special Stories](history/stuarts-research/special-stories.md)
+- More contributors thanked on the [Credits](credits.md) page, including Andy Kershaw and Karen Wolstenhulme, whose archive the hopping and village articles came from
 
-**Also on the website:** Stuart's history of the church and comprehensive survey of the churchyard; Monkton's history from sources on the web; Monkton's listed buildings; other Monktons around the world; and War Graves Commission references for the war graves in the churchyard.
+**Also on the website:** the church, its memorials and the full churchyard survey; Stuart Horsburgh's research, including the Centenary Mile Walk of 1926; Terry Marsh's Monkton News columns; Monkton's origins, listed buildings and the other Monktons around the world; and printable volumes on the [Downloads](downloads.md) page.
 
-See the [version history](version-history.md) for earlier changes.
+See the [version history](version-history.md) for what was added in earlier versions.
 ```
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/v1786114532/Monkton_church_kn8msz.png

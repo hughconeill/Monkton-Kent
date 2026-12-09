@@ -36,9 +36,9 @@ Output:
 
 - `source/_static/downloads/*.pdf` — the PDFs. **These are committed**: the
   GitHub Actions deploy can't run LibreOffice, so the site serves whatever
-  PDFs are in the repo. Rebuild and commit them when you release a new
-  version (they're about 7 MB together, so don't rebuild them for every
-  typo fix).
+  PDFs are in the repo. Rebuilding them is a separate job, done when the
+  maintainer decides to — not automatically with each release (they're
+  about 7 MB together, and every rebuild adds that to the git history).
 - `source/downloads.md` — the table between the `volumes:start` /
   `volumes:end` markers is rewritten with each volume's description, page
   count and file size. Don't edit inside the markers by hand; edit the

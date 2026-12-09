@@ -388,6 +388,14 @@ Mr MANSFIELD a shepherd at Docker Hill; and previously Mr CARVELL. The cottage w
 
 *A former coaching Inn and pub – Grade II listed since 1987.*
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1796842287/Royal_Exchange_old_ilqqcp.jpg
+:alt: The Royal Exchange, old photograph
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842287/Royal_Exchange_old_ilqqcp.jpg
+:figclass: photo-thumb
+
+The “Royal Exchange” (old photograph).
+```
+
 Monkton was in a prime spot for pilgrimages from Canterbury to Minster to visit the burial place of the much-revered Saint Mildred of Thanet. Joined by other visitors stepping off the ferry at Sarre – when the sea came up that far! Thus, the main road through Monkton has witnessed a great deal of activity over the years.
 
 In the late 18th and early 19th centuries, Monkton was on the main turnpike route to Ramsgate, and horse drawn coaches would stop at the “Royal Exchange” before proceeding along Millers Lane to the Prospect Inn at Mount Pleasant (Minster roundabout). But with the advent of the railway from the 1850’s onwards, the Inn’s staging function became redundant, and it closed as an Inn in 1893.

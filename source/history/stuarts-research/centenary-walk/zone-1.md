@@ -265,6 +265,22 @@ Owned by Miss Gertrude LUFF, who was Major Hedley’s housekeeper at “New Hous
 
 A substantial house that dates from 1743. Mr C.R. DUTTSON (c1980) was treasurer of the Monkton Church Restoration Fund, and church fundraising garden fetes were held here in the large garden grounds.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1796842261/The_Croft_1913_wbhrev.jpg
+:alt: The Croft, 1913
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842261/The_Croft_1913_wbhrev.jpg
+:figclass: photo-thumb
+
+“The Croft” in 1913.
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1796842285/Croft_Garden_1920s_w6pjis.jpg
+:alt: In the garden of The Croft, 1920s
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842285/Croft_Garden_1920s_w6pjis.jpg
+:figclass: photo-thumb
+
+In the garden of “The Croft”, 1920s.
+```
+
 - **1911 census** – uninhabited – cottage connected with a painter’s studio.
 - **1921 census** – Wilfred MORRIS (b1889) & wife Gertrude (b1887) MORRIS. Also son Keith MORRIS (b1913). + servant Emily PETTY? (b1902).
 - **1934 Kelly’s Directory** – Wilfred Fitzmaurice MORRIS.
