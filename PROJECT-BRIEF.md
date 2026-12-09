@@ -79,7 +79,8 @@ Markdown and lives in the `source/` folder.
   PDF volumes (church & churchyard; Stuart's folk history; Terry Marsh's
   columns) for the Downloads page. It needs LibreOffice, so it runs on the
   maintainer's machine, not in GitHub Actions — the PDFs are committed in
-  `source/_static/downloads/`. Rebuild them for each new version — see
+  `source/_static/downloads/`. Rebuilding them is a separate job, done
+  when the maintainer decides to (not with every release) — see
   `scripts/README.md`.
 - On every push to `main`, a GitHub Actions workflow
   (`.github/workflows/deploy.yml`) automatically builds the site and

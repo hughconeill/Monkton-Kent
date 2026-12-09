@@ -344,4 +344,67 @@ Judging the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Speci
 At the bar on the night of the bolognese contest at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories <history/stuarts-research/special-stories>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842261/The_Croft_1913_wbhrev.jpg
+:alt: The Croft, 1913
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842261/The_Croft_1913_wbhrev.jpg
+```
+^^^
+“The Croft” in 1913. See {doc}`Zone 1 of the Centenary Mile Walk <history/stuarts-research/centenary-walk/zone-1>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842285/Croft_Garden_1920s_w6pjis.jpg
+:alt: In the garden of The Croft, 1920s
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842285/Croft_Garden_1920s_w6pjis.jpg
+```
+^^^
+In the garden of “The Croft”, 1920s. See {doc}`Zone 1 of the Centenary Mile Walk <history/stuarts-research/centenary-walk/zone-1>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842287/Royal_Exchange_old_ilqqcp.jpg
+:alt: The Royal Exchange, old photograph
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842287/Royal_Exchange_old_ilqqcp.jpg
+```
+^^^
+The “Royal Exchange”, a former coaching inn (old photograph). See {doc}`Zone 4 of the Centenary Mile Walk <history/stuarts-research/centenary-walk/zone-4>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842286/Monkton_Street_1916_yiaqjb.jpg
+:alt: Monkton Street, 1916
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842286/Monkton_Street_1916_yiaqjb.jpg
+```
+^^^
+Monkton Street in 1916 (old postcard). See {doc}`Monkton in 1926 <history/stuarts-research/centenary-walk/index>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842285/Monkton_church_old_tlqeuu.jpg
+:alt: St Mary Magdalene church tower, old photograph
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842285/Monkton_church_old_tlqeuu.jpg
+```
+^^^
+The church tower and west door from the churchyard (old photograph).
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842285/Haystacks_old_jsv5xs.jpg
+:alt: Haystacks in a field at Monkton, old photograph
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842285/Haystacks_old_jsv5xs.jpg
+```
+^^^
+Haystacks at Monkton (old photograph). [Location and date to be confirmed.]
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1794766982/Henry_robinson_gy0oq1.jpg
+:alt: Board recording the will of Henry Robinson, 1642
+:target: https://res.cloudinary.com/monkton/image/upload/v1794766982/Henry_robinson_gy0oq1.jpg
+```
+^^^
+Board in the church recording the will of Henry Robinson, 1642: land left to the Vicar of Monkton, its rents to relieve four poor widows of Monkton and Birchington. See {doc}`Special Stories <history/stuarts-research/special-stories>`.
+:::
+
 ::::

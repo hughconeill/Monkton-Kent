@@ -151,8 +151,9 @@ without Sphinx warnings/errors and renders as expected.
   summarising Version 2 — ask before bumping it for a point release.) Routine data
   corrections and typo fixes (e.g. the 7 Nov 2026 memorial/churchyard
   corrections) do not get an entry. When a change is significant, prompt the
-  user to add the row before pushing to `main` — and to bump `version:` in
-  `scripts/book_manifest.yaml` and rebuild the PDF volumes (`make book`).
+  user to add the row before pushing to `main`, and to bump `version:` in
+  `scripts/book_manifest.yaml`. Don't rebuild the PDF volumes unless asked —
+  see "The printable volumes" below.
 - The original scaffold also included `source/history/the-mill.md`,
   `source/history/twentieth-century.md`, `source/people/`, `source/faq.md`,
   `source/timeline.md`, and an earlier placeholder `source/sources.md` —
@@ -238,13 +239,15 @@ named `v<version>` — `v1.1` (live from 5–7 Nov 2026, tagged retrospectively 
 developed on its own branch (e.g. `Version_2_December`) and released by:
 
 1. bumping the version in `index.md`'s admonition, `version-history.md` and
-   `version:` in `scripts/book_manifest.yaml`, then `make book` and committing the
-   refreshed PDFs on the branch;
+   `version:` in `scripts/book_manifest.yaml` on the branch (rebuilding and
+   committing the PDFs only if the user asks for it — see below);
 2. a pull request into `main`, merged with a **merge commit** (`gh pr merge --merge`,
    not squash/rebase), so the whole release is one commit on `main`;
 3. tagging that merge commit and creating the GitHub Release
    (`gh release create v2.0 --target main ...`) with short notes and the PDF volumes
-   attached as release assets.
+   attached as release assets;
+4. deleting the merged branch, locally and on GitHub
+   (`git branch -d <branch>` and `git push origin --delete <branch>`).
 
 To roll back a release: `git revert -m 1 <merge commit>` on `main` and push (the site
 redeploys); the tag of the previous version shows exactly what was live. Always confirm
@@ -270,9 +273,8 @@ update the contents page and export the PDFs. **The PDFs in `source/_static/down
 are committed** — GitHub Actions can't build them — and the build also rewrites the
 generated block between the `volumes:start`/`volumes:end` markers in `downloads.md`
 (page counts, sizes); don't hand-edit inside the markers. When releasing a new version:
-bump `version:` in the manifest along with `index.md`/`version-history.md`, run
-`make book`, and commit the refreshed PDFs. Skip rebuilding for routine typo fixes
-(each rebuild adds ~7 MB to the git history).
+bump `version:` in the manifest along with `index.md`/`version-history.md`.
+**PDF rebuilds are a separate job the user asks for** (decided Dec 2026): never run `make book` as part of a release or content change unless asked, but remind the user that the volumes are out of date when a big change lands on a page that's in a volume. Each rebuild adds ~7 MB to the git history.
 
 ## Keeping the other project docs current
 
