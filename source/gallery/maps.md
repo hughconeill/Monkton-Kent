@@ -66,9 +66,9 @@ The Seamark's position on the 1923 Ordnance Survey map. See {doc}`The Seamark </
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW90d-isle-of-thanet-map-1840s.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797719973/KW90d-isle-of-thanet-map-1840s_clywto.jpg
 :alt: An engraved 19th-century map of the Isle of Thanet
-:target: https://res.cloudinary.com/monkton/image/upload/KW90d-isle-of-thanet-map-1840s.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797719973/KW90d-isle-of-thanet-map-1840s_clywto.jpg
 ```
 ^^^
 *Isle of Thanet*, an engraved map of about 1846–50, with vignettes of Ramsgate Harbour and the North Foreland lighthouse. See {doc}`Historic Maps, 1414–1881 </history/houses-and-places/historic-maps>`.

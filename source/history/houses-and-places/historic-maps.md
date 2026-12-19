@@ -94,9 +94,9 @@ part of a district name, too cut off to read in this extract.
 
 ## The Isle of Thanet, about 1846–50
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW90d-isle-of-thanet-map-1840s.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797719973/KW90d-isle-of-thanet-map-1840s_clywto.jpg
 :alt: An engraved 19th-century map of the Isle of Thanet with vignettes of Ramsgate Harbour and the North Foreland lighthouse
-:target: https://res.cloudinary.com/monkton/image/upload/KW90d-isle-of-thanet-map-1840s.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797719973/KW90d-isle-of-thanet-map-1840s_clywto.jpg
 :figclass: photo-thumb
 
 *Isle of Thanet*, an engraved map of the mid-1800s, with the island's motto and vignettes of Ramsgate Harbour and the North Foreland lighthouse. Monkton is in the south-west, below St Nicholas. Click to enlarge.

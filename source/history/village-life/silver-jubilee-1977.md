@@ -6,9 +6,9 @@
 it, the magazine reprinted the Monkton Village Jubilee Committee's 1977 letter
 to residents. Both are transcribed as printed.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW92-maypole-dancing-silver-jubilee-1977.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797719972/KW92-maypole-dancing-silver-jubilee-1977_xm7spk.jpg
 :alt: Children gathered round a maypole with ribbons, with adults watching
-:target: https://res.cloudinary.com/monkton/image/upload/KW92-maypole-dancing-silver-jubilee-1977.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797719972/KW92-maypole-dancing-silver-jubilee-1977_xm7spk.jpg
 :figclass: photo-thumb
 
 Monkton children preparing to dance round the maypole for the Queen's Silver Jubilee, 1977.
