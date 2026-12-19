@@ -1,0 +1,63 @@
+# Fete and Flower Show, 1963–1965
+
+**Two newspaper cuttings**
+
+Two local-paper cuttings from the 1960s, transcribed as printed. Neither shows
+the newspaper's name or date; the year is a handwritten note on each. The
+numbers after the captions are the newspaper's own photograph reference
+numbers. In the scans of the photographs, the newspaper's dot-screen pattern
+has been filtered out and the contrast lifted slightly; nothing has been
+added.
+
+## Six chosen for Minster Queen final, 1963
+
+*Newspaper cutting. Handwritten notes on the page: "1963" and "1963 Minster
+Monkton Flower Show".*
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/VL03-1963-beauty-queen-heat-six-chosen.jpg
+:alt: Six smiling young women in 1960s dresses standing in a row, arm in arm
+:target: https://res.cloudinary.com/monkton/image/upload/VL03-1963-beauty-queen-heat-six-chosen.jpg
+:figclass: photo-thumb
+
+Six pretty girls who were the winners of the first heat of Minster and Monkton Flower Show Beauty Queen contest held in Minster Parish Hall on Saturday. They are (left to right) Pamela Taylor, Valerie Baker, Pamela Fright, Maureen Razzell, Maureen Harding and Heather Bowles. B.381
+```
+
+The first of the Minster and Monkton Flower Show Beauty Queen contests held
+at Minster Parish Hall on Saturday evening proved a financial success for the
+organizing committee, but a stiff task for the judges.
+
+The attendance was well up on last year and the judges were Mr. and Mrs. P.
+Alfree and Mr. C. Walker, all of Ramsgate.
+
+The six girls chosen were Maureen Harding, Pamela Taylor, Heather Bowles,
+Maureen Razzell, Valerie Baker and Pamela Fright. All of them will go into
+the final.
+
+A further six girls will be chosen in the next contest to be held at St.
+Nicholas Village Hall on 4 May.
+
+The final, when the queen and her two maids of honour will be selected, will
+be staged at Minster Parish Hall on 22 June.
+
+## Moment of charm: the Monkton Church Fete, 1965
+
+*Newspaper cutting: one photograph with a caption, which is printed inside
+the bottom-right corner of the photograph.*
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/VL04-1965-church-fete-moment-of-charm.jpg
+:alt: Two small girls and a small boy holding bouquets, with two women bending down to take them, in a garden
+:target: https://res.cloudinary.com/monkton/image/upload/VL04-1965-church-fete-moment-of-charm.jpg
+:figclass: photo-thumb
+
+Angela Lane, Joanna Smith and Kevin Christian present bouquets at the opening of the Monkton Church Fete, 1965. B.6699
+```
+
+A shy moment of charm as three shy little ones, Angela Lane, Joanna Smith and
+Kevin Christian present bouquets to Mrs. M. Hoy (left), wife of the Officer
+Commanding, R.A.F., Manston, and Mrs. Michael Smith at the opening of the
+Monkton Church Fete on Wednesday in the grounds of Monkton Court. B.6699
+
+The cutting doesn't say who Mr. Michael Smith was. Stuart's list of
+[Parish Council Chairmen](../stuarts-research/parish-council-chairmen.md) has a
+Michael Jeffrey Smith of Monkton Court as chairman in 1976, so it may be the
+same family, but that isn't confirmed.

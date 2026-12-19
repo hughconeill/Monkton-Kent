@@ -28,7 +28,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796848916/Hop02-hop-alleys-monkton_aoctul.jpg
 :img-alt: An alley of hops at Monkton
 
-13 photographs of haystacks, combines and tractors, and the hop harvest at Walters Hall Farm.
+23 photographs of haystacks, combines and tractors, the hop harvest at Walters Hall Farm, and farm news from 1957.
 :::
 
 :::{grid-item-card} 🍺 Pubs
@@ -65,6 +65,15 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-alt: Aerial view of Monkton, 2025
 
 4 photographs of Monkton from the air, including Foxhunter Park and the village in 2025.
+:::
+
+:::{grid-item-card} 🎉 Village Life
+:link: gallery/village-life
+:link-type: doc
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/VL01-1950-may-queen-and-attendants.jpg
+:img-alt: The Monkton May Queen and her attendants, 1950
+
+4 photographs of village occasions: the May Queen of 1950, a 1963 beauty contest and the 1965 Church Fete.
 :::
 
 ::::
@@ -164,6 +173,24 @@ The surviving Type 3/22 pillbox located north of Monkton Nature Reserve. Photo: 
 Remains of anti-tank rails located near Monkton recreation ground. Photo: Andy Kershaw. See Andy Kershaw's {doc}`Monkton and the War <history/other-articles/monkton-and-the-war>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/WC01-waggon-cottage-exterior-rumbold.jpg
+:alt: Pen-and-ink drawing of the front of Waggon Cottage, dated 1741 on the gable
+:target: https://res.cloudinary.com/monkton/image/upload/WC01-waggon-cottage-exterior-rumbold.jpg
+```
+^^^
+Waggon Cottage, Monkton: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbert Rumbold and Waggon Cottage <history/other-articles/gilbert-rumbold-waggon-cottage>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/WC02-waggon-cottage-interior-rumbold.jpg
+:alt: Pen-and-ink drawing of the beamed interior of Waggon Cottage with an inglenook fireplace
+:target: https://res.cloudinary.com/monkton/image/upload/WC02-waggon-cottage-interior-rumbold.jpg
+```
+^^^
+Inside Waggon Cottage: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbert Rumbold and Waggon Cottage <history/other-articles/gilbert-rumbold-waggon-cottage>`.
+:::
+
 ::::
 
 ```{toctree}
@@ -175,4 +202,5 @@ gallery/pubs
 gallery/post-office
 gallery/stocks-and-war-memorial
 gallery/aerial-views
+gallery/village-life
 ```

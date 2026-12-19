@@ -9,7 +9,7 @@ This is an ongoing project to gather information and personal histories in the v
 **New in this version:**
 - [Other Articles](history/other-articles/index.md) – a new History section for articles by other writers:
   - [Monkton and the War](history/other-articles/monkton-and-the-war.md) – Andy Kershaw on the village's Second World War defences, from the Home Guard to the secret auxiliary unit codenamed "Gherkin"
-  - [Hopping in Kent](history/other-articles/hopping-in-kent.md) – W. A. Deighton on the Kent hop industry, with photographs of the hop harvest at Walters Hall Farm
+  - [Hopping in Kent](history/farming/hopping-in-kent.md) – W. A. Deighton on the Kent hop industry, with photographs of the hop harvest at Walters Hall Farm
   - [Monkton Village](history/other-articles/monkton-village.md) – Michael David Mirams's history of the village, from the monks' farmstead of 961 to the Royal Exchange coaching inn
 - The [Gallery](gallery.md) is now arranged in folders – the Church, Farming & Hops, Pubs, the Post Office, the Stocks & War Memorial, and Aerial Views – with many new photographs, including The Croft in 1913, the Royal Exchange, Monkton Street in 1916 and Henry Robinson's 1642 will board
 - New photographs on the [Centenary Mile Walk](history/stuarts-research/centenary-walk/index.md) and in [Special Stories](history/stuarts-research/special-stories.md)

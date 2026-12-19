@@ -73,10 +73,14 @@ html_favicon = "_static/monkton_coa.ico"
 # -- Redirects for moved pages ------------------------------------------------
 # Terry Marsh's two series moved from history/monkton-memories/ and
 # history/farming-life/ into history/terry-marshs-memories/ in December 2026.
+# "Hopping in Kent" moved from history/other-articles/ to the new
+# history/farming/ section in Version 4 (a single page: the prefix match below
+# works for one page as well as a whole folder).
 # Write a small redirect page at each old URL so existing links keep working.
 MOVED_DIRS = {
     "history/monkton-memories/": "history/terry-marshs-memories/monkton-memories/",
     "history/farming-life/": "history/terry-marshs-memories/farming-life/",
+    "history/other-articles/hopping-in-kent": "history/farming/hopping-in-kent",
 }
 
 REDIRECT_PAGE = """<!DOCTYPE html>

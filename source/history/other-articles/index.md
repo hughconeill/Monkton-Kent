@@ -5,15 +5,16 @@
 This section collects one-off articles about Monkton written by people other
 than our regular contributors. If you have researched an aspect of the
 village's history and would like to see it here, please get in touch (see the
-[About](../../about.md) page).
+[About](../../about.md) page). W. A. Deighton's *Hopping in Kent*, first
+published here, has moved to the new [Farming](../farming/index.md) section.
 
 ## In this section
 
 | | |
 |---|---|
 | [**Monkton Village in Thanet and Its Wartime Military History**](monkton-and-the-war.md) | Andy Kershaw on Monkton's defences in the Second World War: the Home Guard platoon, trenches, pillboxes and anti-tank rails, the bombing decoy site, and the secret auxiliary unit codenamed "Gherkin". |
-| [**Hopping in Kent**](hopping-in-kent.md) | W. A. Deighton on the Kentish hop industry – from stilt-walking stringers and cockney hop-pickers to machine picking and the Hop Marketing Board – illustrated with photographs of the harvest at Walters Hall Farm, Monkton. |
 | [**Monkton Village**](monkton-village.md) | Michael David Mirams on the village's history, from its founding as a monks' farmstead in 961 and the Domesday survey to the church, the stocks, the old houses and the 'Royal Exchange' coaching inn. (From a book chapter – details of the book to be confirmed.) |
+| [**Gilbert Rumbold and Waggon Cottage**](gilbert-rumbold-waggon-cottage.md) | Two pen-and-ink drawings of Waggon Cottage (dated 1741 on its gable) by Gilbert Rumbold, illustrator of the *Savoy Cocktail Book*, with a school friend's memories of the artist in his Broadstairs days. |
 
 {.toc-heading}
 Table of Contents
@@ -22,6 +23,6 @@ Table of Contents
 :maxdepth: 1
 
 Monkton and the War <monkton-and-the-war>
-hopping-in-kent
 monkton-village
+Rumbold's Waggon Cottage <gilbert-rumbold-waggon-cottage>
 ```

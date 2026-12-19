@@ -91,8 +91,9 @@ without Sphinx warnings/errors and renders as expected.
   keep it (or extend it) if pages move again.
 - `source/history/index.md` has a "Featured" table (not a `{grid}`) linking
   `source/history/stuarts-research/index.md`,
-  `source/history/terry-marshs-memories/index.md` and
-  `source/history/other-articles/index.md`; its toctree also lists
+  `source/history/terry-marshs-memories/index.md`,
+  `source/history/farming/index.md`, `source/history/village-life/index.md`
+  and `source/history/other-articles/index.md`; its toctree also lists
   `source/history/origins.md` (Anglo-Saxon/medieval Monkton, sourced from
   British History Online's Hasted transcription and the Kent Archaeological
   Society journal). `source/places.md` (linked from the root `index.md`) lists
@@ -136,18 +137,41 @@ without Sphinx warnings/errors and renders as expected.
   under the title and photos as `photo-thumb` `{figure}`s (also added to
   `gallery.md`, and the author to `credits.md`'s "Other contributors"). The toctree entry uses an explicit short title (`Monkton and the War <monkton-and-the-war>`) so the sidebar stays tidy while the page keeps its full heading; photo captions end with *Photo: <name>.*.
   First article: `monkton-and-the-war.md`, Andy Kershaw's history of the
-  village's WW2 defences (supplied as Markdown, Dec 2026). Second:
-  `hopping-in-kent.md`, W. A. Deighton's article on the Kent hop industry,
-  with photos of the hop harvest at Walters Hall Farm credited to the John
-  Topham Picture Library (Cloudinary IDs `Hop01-…`–`Hop08-…`). Third:
+  village's WW2 defences (supplied as Markdown, Dec 2026). Second was
+  `hopping-in-kent.md`, which moved to `history/farming/` in Version 4 (see
+  below). Third:
   `monkton-village.md`, Michael David Mirams's history of the village — a
   chapter from a book whose title and date are still unknown (the page says
   so under the byline; update it when the book is identified); photos
   `MV01-…`–`MV03-…`, photographer unknown. Its line on the Royal Exchange
   ("still an inn in 1884") differs from Stuart's zone 4 (no longer an inn by
   the 1881 census) — left as the author wrote it, with a "Conflicting
-  evidence" admonition after that paragraph. The section isn't
+  evidence" admonition after that paragraph. Fourth (Version 4):
+  `gilbert-rumbold-waggon-cottage.md`, two pen-and-ink drawings of Waggon
+  Cottage by the illustrator Gilbert Rumbold (`WC01-…`, `WC02-…`), with a
+  quoted memoir of him; no byline (the author of the source notes is
+  unknown). The section isn't
   in any PDF volume — add it to `scripts/book_manifest.yaml` if wanted.
+- `source/history/farming/` ("Farming") and `source/history/village-life/`
+  ("Village Life") were added on the `Version_4` branch (Dec 2026), each
+  with an `index.md` (introduction + plain contents table, like Other
+  Articles) and linked from the "Featured" table in `history/index.md`.
+  Farming holds `hopping-in-kent.md` (W. A. Deighton, moved from
+  Other Articles: `conf.py`'s `MOVED_DIRS` redirects the old URL; photos
+  `Hop01-…`–`Hop08-…`, John Topham Picture Library),
+  `walters-hall-hops.md` (three hop-picking newspaper cuttings, 1950s–1964,
+  photos `Hop09-…`–`Hop15-…`) and `farm-news-1957.md` (Gore Street Top
+  and turkey plucking, `Farm01-…`–`Farm03-…`). Village Life holds
+  `may-queen-1950.md` and `fete-and-flower-show.md` (1963 beauty-queen
+  heat, 1965 church fete; `VL01-…`–`VL04-…`). These are transcribed
+  newspaper cuttings: short cuttings are grouped onto one page under `##`
+  headings, each with an italic line saying what is (and isn't) known of
+  the newspaper/date, the text exactly as printed (spellings kept), the
+  paper's photo reference numbers (B.…/G.…) after captions, and any
+  editorial note or doubt in plain prose after the text. Where a cutting
+  disagrees with another page (e.g. Gore Street Top's milk yield vs
+  Stuart's Special Stories), use a "Conflicting evidence" admonition.
+  New cuttings on farming or village events go in these sections.
 - `source/mailing-list.md` embeds a Brevo sign-up form as an `<iframe>` inside
   a ```` ```{raw} html ```` block (the iframe was chosen over Brevo's HTML embed so
   Brevo's CSS/JS can't clash with Furo, and form edits made in Brevo show up
@@ -201,7 +225,7 @@ without Sphinx warnings/errors and renders as expected.
   `Version_3`): `gallery.md` has a "Folders" grid of `:link:` cards (with an
   `:img-top:` thumbnail and a photo count — update the count when adding),
   then "Other photographs"; each folder is a page in `source/gallery/`
-  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos and the `Hop0…` hop-harvest photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials and Monkton in 2025), listed in
+  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials and Monkton in 2025), listed in
   a hidden toctree at the bottom of `gallery.md`. New photos go in the
   matching folder page, or "Other photographs" if none fits. On folder
   pages, `{doc}` links in captions must be absolute (`/church/war-memorial`)

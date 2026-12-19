@@ -1,6 +1,6 @@
 # Farming & Hops
 
-Photographs of farming around Monkton: haystacks, Terry Marsh's combines and tractors, and the hop harvest at Walters Hall Farm. Back to the main [Gallery](../gallery.md).
+Photographs of farming around Monkton: haystacks, Terry Marsh's combines and tractors, the hop harvest at Walters Hall Farm (including the hop-picking machine of 1964), a record-breaking cow and turkey plucking in 1957. Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -62,7 +62,7 @@ Haystacks at Monkton (old photograph). [Location and date to be confirmed.]
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848911/Hop01-stringing-hops-on-stilts_ezcy4r.jpg
 ```
 ^^^
-At the top of a pair of 12ft. stilts, stringing in hops at the beginning of the year. These pictures were taken on the comparatively small 25-acres hop garden on land at Walters Hall Farm, Monkton, Isle of Thanet, as G. G. Baxter Ltd. strove to harvest the crop before the sunny weather turned at the end of September. (John Topham Picture Library) See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+At the top of a pair of 12ft. stilts, stringing in hops at the beginning of the year. These pictures were taken on the comparatively small 25-acres hop garden on land at Walters Hall Farm, Monkton, Isle of Thanet, as G. G. Baxter Ltd. strove to harvest the crop before the sunny weather turned at the end of September. (John Topham Picture Library) See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -71,7 +71,7 @@ At the top of a pair of 12ft. stilts, stringing in hops at the beginning of the 
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848916/Hop02-hop-alleys-monkton_aoctul.jpg
 ```
 ^^^
-One of the many alleys of hops at Monkton. On the left are the "Bullion" hops that make Guinness. On the right are "Goldings," the traditional Kentish bitter hops. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+One of the many alleys of hops at Monkton. On the left are the "Bullion" hops that make Guinness. On the right are "Goldings," the traditional Kentish bitter hops. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -80,7 +80,7 @@ One of the many alleys of hops at Monkton. On the left are the "Bullion" hops th
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848896/Hop03-bill-norris-hop-foreman_fgccnf.jpg
 ```
 ^^^
-Hop foreman Bill Norris (60), with 46 years of experience, can easily tell the quality of the harvest. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+Hop foreman Bill Norris (60), with 46 years of experience, can easily tell the quality of the harvest. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -89,7 +89,7 @@ Hop foreman Bill Norris (60), with 46 years of experience, can easily tell the q
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848904/Hop04-women-sorting-hops_sbmxgy.jpg
 ```
 ^^^
-Four women sort the hops after they are separated from the bines. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+Four women sort the hops after they are separated from the bines. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -98,7 +98,7 @@ Four women sort the hops after they are separated from the bines. Photo: John To
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848897/Hop05-refreshment-break_qadz6b.jpg
 ```
 ^^^
-A well-earned break for refreshment brings smiles to the faces of (from left) Mrs. Tina Turner, Mrs. Win Keckley and Mrs. Doris Charles. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+A well-earned break for refreshment brings smiles to the faces of (from left) Mrs. Tina Turner, Mrs. Win Keckley and Mrs. Doris Charles. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -107,7 +107,7 @@ A well-earned break for refreshment brings smiles to the faces of (from left) Mr
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848910/Hop08-cutting-down-bines_iwfdn3.jpg
 ```
 ^^^
-Cutting down the bines. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+Cutting down the bines. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -116,7 +116,7 @@ Cutting down the bines. Photo: John Topham Picture Library. See {doc}`Hopping in
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848905/Hop07-loading-sorting-machine_xcopqy.jpg
 ```
 ^^^
-Mrs. Ethel Harris loads the hops into the giant sorting and washing machine. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+Mrs. Ethel Harris loads the hops into the giant sorting and washing machine. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
 :::
 
 :::{grid-item-card}
@@ -125,7 +125,97 @@ Mrs. Ethel Harris loads the hops into the giant sorting and washing machine. Pho
 :target: https://res.cloudinary.com/monkton/image/upload/v1796848898/Hop06-pressing-and-bagging_o78wz4.jpg
 ```
 ^^^
-Ronald Harris (left), chief hop operator and Brian London, chief drier, prepare to press and bag the dried hops. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/other-articles/hopping-in-kent>`.
+Ronald Harris (left), chief hop operator and Brian London, chief drier, prepare to press and bag the dried hops. Photo: John Topham Picture Library. See {doc}`Hopping in Kent </history/farming/hopping-in-kent>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop14-hand-picking-walters-hall-composite.jpg
+:alt: A composite newspaper picture of hop pickers at work in the hop garden
+:target: https://res.cloudinary.com/monkton/image/upload/Hop14-hand-picking-walters-hall-composite.jpg
+```
+^^^
+Hop picking by hand at Walters Hall Farm, before the hop-picking machine arrived in 1963 (newspaper composite picture). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop15-1956-susie-and-diane-rosecamp.jpg
+:alt: Susie, a large shaggy dog, sitting on a hop bin beside two-year-old Diane Rosecamp
+:target: https://res.cloudinary.com/monkton/image/upload/Hop15-1956-susie-and-diane-rosecamp.jpg
+```
+^^^
+Susie keeps a watchful eye on two-year-old Diane Rosecamp, one of the youngest pickers, 28-Sep-1956. See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop09-1964-tractor-platform-cutting-bines.jpg
+:alt: A man standing high on a platform among the hop bines, above a tractor
+:target: https://res.cloudinary.com/monkton/image/upload/Hop09-1964-tractor-platform-cutting-bines.jpg
+```
+^^^
+Cutting down the bines from a platform on a tractor, Walters Hall Farm, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop10-1964-oast-house-load-to-machine-shed.jpg
+:alt: A tractor and trailer of hop bines passing an oast house
+:target: https://res.cloudinary.com/monkton/image/upload/Hop10-1964-oast-house-load-to-machine-shed.jpg
+```
+^^^
+A load of bines on its way to the machine shed, past the oast house, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop11-1964-attaching-bines-to-track-feeder.jpg
+:alt: Two men hanging hop bines on the moving track that feeds the machine
+:target: https://res.cloudinary.com/monkton/image/upload/Hop11-1964-attaching-bines-to-track-feeder.jpg
+```
+^^^
+Attaching the bines to the moving track feeder of the hop-picking machine, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop12-1964-hop-stripper-in-operation.jpg
+:alt: The large hop-stripping machine at work inside the shed
+:target: https://res.cloudinary.com/monkton/image/upload/Hop12-1964-hop-stripper-in-operation.jpg
+```
+^^^
+The huge hop-stripper in operation, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop13-1964-removing-leaf-and-stalk.jpg
+:alt: Workers leaning over a mass of picked hops, removing leaf and stalk by hand
+:target: https://res.cloudinary.com/monkton/image/upload/Hop13-1964-removing-leaf-and-stalk.jpg
+```
+^^^
+Workers remove any remaining leaf or stalk after the machine has stripped the hops, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Farm01-1957-gore-street-top-heinrich-bartel.jpg
+:alt: Herdsman Heinrich Bartel, in a white coat, beside the Guernsey cow Gore Street Top
+:target: https://res.cloudinary.com/monkton/image/upload/Farm01-1957-gore-street-top-heinrich-bartel.jpg
+```
+^^^
+Herdsman Heinrich Bartel with Gore Street Top, the Gore Street Farm Guernsey that set a national one-day milk record, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Farm02-1957-turkey-plucking-shed.jpg
+:alt: Women in a farm shed holding up plucked turkeys
+:target: https://res.cloudinary.com/monkton/image/upload/Farm02-1957-turkey-plucking-shed.jpg
+```
+^^^
+Turkey plucking in a shed on a Monkton farm, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Farm03-1957-mrs-bing-weighing-turkey.jpg
+:alt: Mrs I. Bing looking up at a plucked turkey hanging from a spring scale
+:target: https://res.cloudinary.com/monkton/image/upload/Farm03-1957-mrs-bing-weighing-turkey.jpg
+```
+^^^
+Mrs. I. Bing watches as a turkey tops the 30-lb. mark, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
 :::
 
 ::::
