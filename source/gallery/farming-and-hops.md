@@ -219,27 +219,27 @@ Mrs. I. Bing watches as a turkey tops the 30-lb. mark, 1957. See {doc}`Farm News
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW35a-parsonage-farm-aerial.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698586/KW35a-parsonage-farm-aerial_myobj0.jpg
 :alt: Aerial colour photograph of Parsonage Farm, its buildings and oast houses
-:target: https://res.cloudinary.com/monkton/image/upload/KW35a-parsonage-farm-aerial.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698586/KW35a-parsonage-farm-aerial_myobj0.jpg
 ```
 ^^^
 Aerial view of Parsonage Farm and its oast houses.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW42a-oast-houses-walters-hall-frith.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698524/KW42a-oast-houses-walters-hall-frith_e5b2vb.jpg
 :alt: Two oast houses beside a lane
-:target: https://res.cloudinary.com/monkton/image/upload/KW42a-oast-houses-walters-hall-frith.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698524/KW42a-oast-houses-walters-hall-frith_e5b2vb.jpg
 ```
 ^^^
 Oast House, Monkton (the Walters Hall oasts). Frith's postcard.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW42b-oast-houses-walters-hall-115839.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698542/KW42b-oast-houses-walters-hall-115839_oaqbuw.jpg
 :alt: An oast house beside a tree-lined lane
-:target: https://res.cloudinary.com/monkton/image/upload/KW42b-oast-houses-walters-hall-115839.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698542/KW42b-oast-houses-walters-hall-115839_oaqbuw.jpg
 ```
 ^^^
 Oast houses, Monkton (the Walters Hall oasts). Postcard 115839.

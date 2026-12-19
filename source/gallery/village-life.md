@@ -48,18 +48,18 @@ Bouquets for the guests at the opening of the Monkton Church Fete at Monkton Cou
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW45-coronation-carnival-1953.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698582/KW45-coronation-carnival-1953_osjo1c.jpg
 :alt: Villagers in fancy dress in the carnival procession
-:target: https://res.cloudinary.com/monkton/image/upload/KW45-coronation-carnival-1953.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698582/KW45-coronation-carnival-1953_osjo1c.jpg
 ```
 ^^^
 Monkton's "Mayor and Corporation, plus the Mace Bearer" lead the Coronation carnival procession, 1953. See {doc}`Coronation Carnival, 1953 </history/village-life/coronation-1953>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW44-fete-time-1969.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698585/KW44-fete-time-1969_wmhrho.jpg
 :alt: Guests seated on a lawn at a fete, with children in fancy dress behind
-:target: https://res.cloudinary.com/monkton/image/upload/KW44-fete-time-1969.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698585/KW44-fete-time-1969_wmhrho.jpg
 ```
 ^^^
 Mrs. F. J. Cornford opens a fete at Monkton Court Farm, with the Isle of Thanet Gazette Bimbo Club, 1969. See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`.

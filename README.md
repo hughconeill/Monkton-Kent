@@ -36,6 +36,12 @@ docs-site/
     │   │   ├── may-queen-1950.md
     │   │   ├── coronation-1953.md      # Coronation carnival procession
     │   │   └── fete-and-flower-show.md # 1963 beauty contest, 1965 and 1969 fetes
+    │   ├── houses-and-places/ # Photos/documents about particular houses:
+    │   │   ├── index.md       #   section introduction + contents table
+    │   │   ├── golden-point-farm.md
+    │   │   ├── mens-institute.md
+    │   │   ├── walters-hall-caravan-site.md
+    │   │   └── auction-1912.md         # 1912 auction particulars, transcribed
     │   ├── other-articles/    # One-off articles by other contributors:
     │   │   ├── index.md       #   section introduction + contents table
     │   │   ├── monkton-and-the-war.md # Andy Kershaw: Monkton's WW2 defences

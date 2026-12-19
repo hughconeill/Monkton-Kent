@@ -67,6 +67,14 @@ It’s remembered that a familiar part of daily village life would be the visits
 
 People often ask about the “SEAMARK”. What was it? Where was it? The Seamark ROAD! obelisk, about 30 feet high, on the brow of the hill on Seamark Road (but now covered over by Thanet Earth) was built in1791 by Trinity House to replace a windmill (taken down in about 1782, but it ended up in nearby Sarre as the predecessor of the present mill) which had stood on the spot for many years, as a marine navigation aid, of brick construction. This was demolished about 1922, and Charles Igglesden wrote in 1932 that the inscribed foundation stone can still be seen in the rock garden of Monkton Court.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698482/KW10a-seamark-obelisk-1923_yha1ya.jpg
+:alt: Sepia photograph of the Seamark, a tall brick obelisk, with a ladder against it
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698482/KW10a-seamark-obelisk-1923_yha1ya.jpg
+:figclass: photo-thumb
+
+The Seamark, Seamark Road, 1923. *From Karen Wolstenhulme's archive.*
+```
+
 ## Deported!
 
 NEWSPAPER REPORT – “Landowners Greed Sparked Rural Revolt.” 1830 ‘Swing Riots’ started at Lower Hardres in Kent, wanting higher wages and an end to the threshing machine. Troops were sent in to end the riots. 19 were sentenced to death; 738 transported to Tasmania/Australia; 644 imprisoned; 7 fined; 1 whipped; 800 acquitted or bound over to keep the peace.”

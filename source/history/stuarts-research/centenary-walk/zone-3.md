@@ -70,6 +70,30 @@ Living here in the 70’s & ‘80’s was Alice DAWSON (buried in Monkton Church
 
 *Dates from c1874.*
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698583/KW41b-the-street-colour-postcard_nhrxvl.jpg
+:alt: Colour postcard of The Street with the chapel, white fences and a large tree
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698583/KW41b-the-street-colour-postcard_nhrxvl.jpg
+:figclass: photo-thumb
+
+The Street, Monkton, Thanet, showing the Methodist Chapel and beyond. Colour postcard. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
+:alt: Colour postcard of The Street with white fences and houses
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
+:figclass: photo-thumb
+
+The Street, Monkton, Thanet: the road by the Methodist Chapel. Colour postcard. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
+:alt: Colour postcard of a village street with a horse and cart and people walking
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
+:figclass: photo-thumb
+
+Monkton, Thanet: the road by the Methodist Chapel, with a horse and cart; the stationer T. Pointer is leaning on the fence. Published by T. Pointer; stamped 7-Mar-1904 (the date is hard to read). *From Karen Wolstenhulme's archive.*
+```
+
 The land for the building of the Chapel belonged to “Golden Point Farm” next door, possibly by St Dunstan’s Blind Association (owners of “Golden Point Farm”).
 
 About 1971, a group of ladies from the village set up the “Monday Birds”, and they met at the Methodist Chapel once a month. It was an antidote to the men-only MENS INSTITUTE on the other side of the road. Some of the ladies involved were Julie COOK, Jackie PLUCKROSE, Marjorie CULLY, Beryl JAKEMAN, Jean FULLER, Nellie TAYLOR and Pat KIRKE.
@@ -100,9 +124,36 @@ During the late 1870s, the Reverend Ewan Maclachlan was among the first minister
 
 With every blessing - Lauraine Lee. (2026)
 
+(golden-point-farm)=
 ## Right: “Golden Point Farm” (also “Vulcan Villa”)
 
 It was a Market Garden small holding of 30 acres farmed by Clarence ‘Clary’ DAWS. “Golden Point Farm” was owned by St Dunstan’s Blind Association, a charity for WW1 blind veterans. Mr PINK was just such a blind veteran and he was a familiar figure in the village selling eggs from his chicken farm. The small holding had chickens, pigs and also arable crops. Clary was a valuable source of early employment for the youngsters of the village, getting their first taste of work at an early age, and having some cash to spend on treats. There used to be a well in the back garden, used by several of the villagers, but its location is not known.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698567/KW29a-golden-point-farm-1928_hrrcj6.jpg
+:alt: A woman and two girls at the gate and front door of a house
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698567/KW29a-golden-point-farm-1928_hrrcj6.jpg
+:figclass: photo-thumb
+
+"Golden Point", 1928: Betty Clegg (née Carlton, born 1920) with her mother and younger sister Mary. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698529/KW29b-golden-point-farm-betty_unbf9u.jpg
+:alt: A woman and a young girl at the door of a house
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698529/KW29b-golden-point-farm-betty_unbf9u.jpg
+:figclass: photo-thumb
+
+Golden Point Farm. Betty left Monkton when she was 13. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698542/KW30-golden-point-farm-hens-1929_hkxtw3.jpg
+:alt: A young man with a bucket feeding hens beside a hen house
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698542/KW30-golden-point-farm-hens-1929_hkxtw3.jpg
+:figclass: photo-thumb
+
+The back garden of Golden Point, with cousin Joe feeding the hens, 1929. *From Karen Wolstenhulme's archive.*
+```
+
+See also [Golden Point Farm](../../houses-and-places/golden-point-farm.md) in Houses & Places.
 
 - **1903 Kelly’s Directory** – named “Vulcan Villa” - W DOORNE
 - **1911 census** – named “Vulcan Villa” – William DOORNE (b1829) retired carpenter. + Servant Annie (b1863) HALES.
@@ -168,6 +219,7 @@ Doreen DAW was a well-known village personality, largely from her job as the car
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – J.W. KNIGHT.
 - **1994 Parish Council “Centenary Celebrations”** – J.W. KNIGHT.
 
+(delce-cottages)=
 ## Left: #1, #2, #3 “Delce Cottages” and #4 “The Old Post Office”
 
 *Dates from 1766 – 1799. Grade II listed in 1986.*
@@ -248,6 +300,7 @@ Having very limited facilities themselves, Monkton School have used the Village 
 
 An old Conveyance Certificate dated 1922 from Mr H.T. Willett of Parsonage Farm to Mr A.W. Miller of Monkton Rd Farm AND Others – sold for £4 11s 4d (=£4.56p) – a piece of land SW of the public highway leading from Canterbury to Minster, and bought the year before from the Ecclesiastical Commissioners for England, forming part of the Drove Field. A ‘Prohibition’ notice says: “No building or any other erection shall be erected on the paid piece or parcel of land EXCEPT A VILLAGE HALL, and no such building erected thereon shall at any time be used except for the purposes of ENTERTAINMENTS, DANCES, CONCERTS and other events usually held in a Village Hall for the benefit and enjoyment of the residents in the village of Monkton”. Interesting to speculate that our Village Hall could have been built near Monkton Church?
 
+(mens-institute)=
 ## Left: “Men’s Institute”
 
 In the early 1900’s, to raise funds for the Men’s Institute, a posh garden party was suggested. It was held in the grounds of “Monkton Hall”, owned by Viscount MOLESWORTH, and their committee of ladies consisted of Viscountess MOLESWORTH, Mrs PATRY (ref. “Patry’s Cottages” on the site of “Barnside”???), Mrs Val SMITH, Mrs W.W. WILLIAMS (wife of the vicar), Mrs F de B COLLARD, Mrs H.T. WILLETT and Mrs BEVAN. There were live pets, a rifle range, a conjuror, refreshments, illuminated Chinese lanterns in the evening and music from the Buffs Army Band.
@@ -265,6 +318,24 @@ In the mid 1970’s, it was used by the Monkton Playgroup Under 5’s, registere
 Another initiative for the Men’s Institute was the “Mother & Toddler” group every Wednesday afternoon led by Heather GUNTON & Kim GILLIES.
 
 *Apologies for any other helpers who started this invaluable daily provision for Monkton village families yet are unnamed here.*
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698574/KW49a-mens-institute-building-site_zwkcck.jpg
+:alt: A small brick building surrounded by building materials
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698574/KW49a-mens-institute-building-site_zwkcck.jpg
+:figclass: photo-thumb
+
+The former Men's Institute building, now the Playgroup next to the Village Hall, on its building site. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698574/KW49b-mens-institute-front_kwdpkh.jpg
+:alt: A small brick building with a little boy in the doorway
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698574/KW49b-mens-institute-front_kwdpkh.jpg
+:figclass: photo-thumb
+
+The Men's Institute, with a little boy in the doorway; Delce Cottages and the old Monkton Post Office are on the left. *From Karen Wolstenhulme's archive.*
+```
+
+See also [The Men's Institute](../../houses-and-places/mens-institute.md) in Houses & Places.
 
 ## Right: “School House”
 
@@ -414,6 +485,7 @@ I’m guessing that these include #1, “Waggon Cottage”, and “Cherry Tree C
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – J Seymore.
 - **1994 Parish Council “Centenary Celebrations”** – Philip Bowman.
 
+(waggon-cottage)=
 ## #2 “Parsonage Cottages” (“Waggon Cottage”)
 
 *Dates from 1740.*
@@ -427,6 +499,29 @@ In the late ‘60’s, Bernard COLE made 2 cottages into 1 for Londoner Mr ELSTR
 Parish Council chairman Robin TAPSALL (b1945) also lived here. Between 1961 – 62 he was a wrestler, known as “Young Robby”.
 
 Renowned British artist Gilbert RUMBOLD (1896 – 1974) has made drawings of this traditional old cottage – in a style that he has used in many other paintings of old village buildings.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
+:alt: Pen-and-ink drawing of the front of Waggon Cottage, dated 1741 on the gable
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
+:figclass: photo-thumb
+
+"Waggon Cottage · Monkton · Kent": pen-and-ink drawing by Gilbert Rumbold. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
+:alt: Pen-and-ink drawing of the beamed interior of Waggon Cottage with an inglenook fireplace
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
+:figclass: photo-thumb
+
+Inside Waggon Cottage: pen-and-ink drawing by Gilbert Rumbold. *From Karen Wolstenhulme's archive.*
+```
+
+```{admonition} Update, December 2026
+:class: note
+
+Waggon Cottage is now known as Cherry Tree Cottage (compare the next entry). See
+[Gilbert Rumbold and Waggon Cottage](../../other-articles/gilbert-rumbold-waggon-cottage.md).
+```
 
 - **1973 Parish Council “Monkton Guide” census** – R Alstrom.
 - **1977 Parish Council “Silver Jubilee Souvenir Guide”** – R Barnes.

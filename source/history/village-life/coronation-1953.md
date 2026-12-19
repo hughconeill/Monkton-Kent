@@ -7,9 +7,9 @@ handwritten note on the page; the newspaper's name and date aren't on the
 cutting. The caption is transcribed as printed. The contrast of the scan has
 been lifted slightly; nothing has been added.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW45-coronation-carnival-1953.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698582/KW45-coronation-carnival-1953_osjo1c.jpg
 :alt: A long line of villagers in fancy dress and costume in the carnival procession
-:target: https://res.cloudinary.com/monkton/image/upload/KW45-coronation-carnival-1953.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698582/KW45-coronation-carnival-1953_osjo1c.jpg
 :figclass: photo-thumb
 
 Monkton's carnival procession for the Coronation, 1953.

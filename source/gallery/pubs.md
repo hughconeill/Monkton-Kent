@@ -84,36 +84,36 @@ The former 'Royal Exchange Inn' at Monkton, an old staging post. See Michael Dav
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW21a-white-stag-1990.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698538/KW21a-white-stag-1990_xjzjlj.jpg
 :alt: The White Stag pub from the front, with a car parked outside
-:target: https://res.cloudinary.com/monkton/image/upload/KW21a-white-stag-1990.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698538/KW21a-white-stag-1990_xjzjlj.jpg
 ```
 ^^^
 The White Stag, 1990.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW21b-white-stag-1990-2.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698503/KW21b-white-stag-1990-2_iukjlw.jpg
 :alt: The White Stag pub from across the road
-:target: https://res.cloudinary.com/monkton/image/upload/KW21b-white-stag-1990-2.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698503/KW21b-white-stag-1990-2_iukjlw.jpg
 ```
 ^^^
 The White Stag, 1990.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW21c-white-stag-painting.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698524/KW21c-white-stag-painting_sfpkin.jpg
 :alt: Painting of the front of the White Stag
-:target: https://res.cloudinary.com/monkton/image/upload/KW21c-white-stag-painting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698524/KW21c-white-stag-painting_sfpkin.jpg
 ```
 ^^^
 A painting of the White Stag, Monkton (photograph of the painting, probably around 1990).
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW19c-white-stag-pub-sign.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698493/KW19c-white-stag-pub-sign_abb9nb.jpg
 :alt: The White Stag pub sign: a white stag on a black panel
-:target: https://res.cloudinary.com/monkton/image/upload/KW19c-white-stag-pub-sign.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698493/KW19c-white-stag-pub-sign_abb9nb.jpg
 ```
 ^^^
 The White Stag pub sign.

@@ -66,9 +66,9 @@ The Hornby 00 gauge Country Post Office model kit, based on Monkton's Village Sh
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW19a-post-office-white-stag-1988.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698550/KW19a-post-office-white-stag-1988_ug3vc4.jpg
 :alt: Colour postcard of The Street with the post office and the White Stag
-:target: https://res.cloudinary.com/monkton/image/upload/KW19a-post-office-white-stag-1988.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698550/KW19a-post-office-white-stag-1988_ug3vc4.jpg
 ```
 ^^^
 Monkton Village Post Office and the White Stag, The Street. Colour postcard "exclusive to Monkton Village Stores", photo by A. R. Townsend, stamped 20-Feb-1988.

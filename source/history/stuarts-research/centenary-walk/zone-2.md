@@ -163,6 +163,22 @@ There was no gap between the pub and the smithy, so horses needing to get to the
 
 The buildings were opposite the pub and established in the early 1950’s. They were a successful Maidstone based company of engineers and farming services - agricultural engineers. A Smithy was built at the back of the business, and blacksmith Fred Harrison moved there when his Smithy next to the pub opposite, was demolished. They lost their dealership contract with John Deere and closed down soon afterwards. Then it was bought by DOWNFAST DEMOLITION and later sold for a housing development.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698553/KW04b-drake-and-fletcher-advert_dhpa0n.jpg
+:alt: Newspaper advertisement for Drake & Fletcher, Monkton, telephone Monkton 233
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698553/KW04b-drake-and-fletcher-advert_dhpa0n.jpg
+:figclass: photo-thumb
+
+Newspaper advertisement: Drake & Fletcher Ltd, Monkton (telephone Monkton 233) – "complete service for Kent farmers". *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698560/KW04a-drake-and-fletcher-vigzol-advert_hc1fuk.jpg
+:alt: Newspaper advertisement: Change to Vigzol for good, Drake & Fletcher, Monkton
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698560/KW04a-drake-and-fletcher-vigzol-advert_hc1fuk.jpg
+:figclass: photo-thumb
+
+Newspaper advertisement: "Change to Vigzol for good" – Drake & Fletcher of Monkton, distributors in East Kent. *From Karen Wolstenhulme's archive.*
+```
+
 ## Left: “Village Shop And Post Office”
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1786112649/Monkton_Post_Office_bofbhz.png
@@ -381,6 +397,7 @@ It’s thought the Mystery Houses #7 & #8 “Walters Hall Cottages” were demol
 - **1911 census** – Ernest Jesse IRELAND (b1866) & wife Rosa (b1870) IRELAND. Also 8 children :- Ellen 19; Emily 14; Frederick 12; Annie 10; Samuel 9; Celia 7; Edward 4; Frank 2, IRELAND.
 - **1939 census** – Elizabeth WRAIGHT (b1887) & Elizabeth WRAIGHT (b1909). + Isabel CURTIS nee Wraight (b1916) convalescent.
 
+(walters-hall-caravan-site)=
 ## Left: “Walters Hall Caravan Site” (now “Foxhunter Park”)
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1793643671/MNK_102_AerialFoxhunters_ffqveq.png
@@ -415,6 +432,8 @@ Popular animals at the Park were Harvey the Cockatoo (1980-2005), Ringo the flam
 It had a £1m Mediterranean water feature garden with koi carp added in the ‘80’s, that was opened by entertainers Don Estelle and Windsor Davies from the TV series “It Ain’t Half Hot Mum!”
 
 There was a 1998 Channel 4 reality TV programme called “Holiday Park” that was an intriguing insight into the Park and its owner Colin Saunders. The Park also featured in a Channel 4 tv show “Four in a Bed” in October 2015 with a couple that lived on the Park.
+
+For postcards of the caravan site in the 1960s and 1970s, see [Walters Hall Caravan Site](../../houses-and-places/walters-hall-caravan-site.md) in Houses & Places.
 
 ```{admonition} 1901 census – entries not yet matched to a house
 :class: note

@@ -231,6 +231,22 @@ In a 1964 newspaper article in the Thanet Times, the headlines are “Automation
 
 There were hop fields as far as the railway line. “Walters Hall Farm” (Vinson’s / Baxter’s) worked the last hop-garden in Thanet. Originally dried using a coal fire but then updated in the 1960’s with oil fired heating – hence the specially designed louvre ventilated roof on the kilns. One of their hop bags is on display at the Guiness Factory Museum in Dublin.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698524/KW42a-oast-houses-walters-hall-frith_e5b2vb.jpg
+:alt: Two oast houses beside a lane
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698524/KW42a-oast-houses-walters-hall-frith_e5b2vb.jpg
+:figclass: photo-thumb
+
+Oast House, Monkton (the Walters Hall oasts). Frith's postcard. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698542/KW42b-oast-houses-walters-hall-115839_oaqbuw.jpg
+:alt: An oast house beside a tree-lined lane
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698542/KW42b-oast-houses-walters-hall-115839_oaqbuw.jpg
+:figclass: photo-thumb
+
+Oast houses, Monkton (the Walters Hall oasts). Postcard. *From Karen Wolstenhulme's archive.*
+```
+
 Paul RAMMELT (1918 – 2008) was the head hop man at Walters Hall Farm.
 
 INTERNET MEMORY from Francis Frith Collection photos. “The Smell of Drying Hops”. I remember standing in the oast house with my neighbour Mr Rammelt and my dad Eddie Styles, smelling the marvellous aroma of the hops as they were being dried. It is a smell that brings back many happy memories and stories about the hop fields.”

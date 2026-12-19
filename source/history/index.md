@@ -10,6 +10,7 @@ Village history and reminiscence that will be added to as available.
 | [**Terry Marsh's Memories**](terry-marshs-memories/index.md) — Terry Marsh's two Monkton News series, now complete: *Monkton Memories*, his recollections of growing up in the village, and *A Farming Life*, his working life on local farms from 1976 onwards. |
 | [**Farming**](farming/index.md) — Farming and hop growing around Monkton: W. A. Deighton's "Hopping in Kent", newspaper cuttings on hop picking at Walters Hall Farm from hand picking to the 1964 hop-picking machine, and farm news from 1957 – a record-breaking Guernsey cow and Christmas turkey plucking. |
 | [**Village Life**](village-life/index.md) — Fetes, festivals and celebrations from old newspaper cuttings: the May Queen of 1950, the 1953 Coronation carnival, the 1963 Flower Show Beauty Queen contest and fetes in 1965 and 1969. |
+| [**Houses & Places**](houses-and-places/index.md) — Old photographs, postcards and documents about particular houses and places: Golden Point Farm, the Men's Institute, the Walters Hall Caravan Site (now Foxhunter Park), and a 1912 auction of cottages in Monkton Street and Church Row. |
 | [**Other Articles**](other-articles/index.md) — One-off articles on Monkton's history by other contributors, including Andy Kershaw's account of the village's wartime defences, Michael David Mirams's history of the village, and Gilbert Rumbold's drawings of Waggon Cottage. |
 
 {.toc-heading}
@@ -22,6 +23,7 @@ stuarts-research/index
 terry-marshs-memories/index
 farming/index
 village-life/index
+houses-and-places/index
 other-articles/index
 origins
 ```

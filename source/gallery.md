@@ -79,7 +79,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :::{grid-item-card} 🏡 Streets & Houses
 :link: gallery/streets-and-houses
 :link-type: doc
-:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW28b-monkton-pointer-horse-and-cart.jpg
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
 :img-alt: Monkton, Thanet: a colour postcard of the street with a horse and cart
 
 17 postcards and photographs of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark.
@@ -88,7 +88,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :::{grid-item-card} 🏕️ Foxhunter Park
 :link: gallery/foxhunter-park
 :link-type: doc
-:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW16c-walters-hall-caravan-site-14493.jpg
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698513/KW16c-walters-hall-caravan-site-14493_dvzapx.jpg
 :img-alt: Caravans among the trees at Walters Hall Caravan Site
 
 15 postcards of Walters Hall Caravan Site in the 1960s and the Foxhunter Park it became.
@@ -210,30 +210,30 @@ Inside Waggon Cottage: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbert
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW04a-drake-and-fletcher-vigzol-advert.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698560/KW04a-drake-and-fletcher-vigzol-advert_hc1fuk.jpg
 :alt: Newspaper advertisement: Change to Vigzol for good, Drake & Fletcher, Monkton
-:target: https://res.cloudinary.com/monkton/image/upload/KW04a-drake-and-fletcher-vigzol-advert.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698560/KW04a-drake-and-fletcher-vigzol-advert_hc1fuk.jpg
 ```
 ^^^
 Newspaper advertisement for Drake & Fletcher Ltd of Monkton, near Ramsgate: "Change to Vigzol for good", the finest lubricant for cars and tractors.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW04b-drake-and-fletcher-advert.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698553/KW04b-drake-and-fletcher-advert_dhpa0n.jpg
 :alt: Newspaper advertisement for Drake & Fletcher, Monkton, telephone Monkton 233
-:target: https://res.cloudinary.com/monkton/image/upload/KW04b-drake-and-fletcher-advert.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698553/KW04b-drake-and-fletcher-advert_dhpa0n.jpg
 ```
 ^^^
 Newspaper advertisement for Drake & Fletcher Ltd (telephone Monkton 233): "complete service for Kent farmers" – repairs, servicing, engineering, sprayers and tractors.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW47-auction-particulars-1912.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698576/KW47-auction-particulars-1912_ils0jx.jpg
 :alt: Printed page of auction particulars with lots in Minster, Monkton Street and Church Row
-:target: https://res.cloudinary.com/monkton/image/upload/KW47-auction-particulars-1912.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698576/KW47-auction-particulars-1912_ils0jx.jpg
 ```
 ^^^
-Particulars from an auction booklet of freehold properties, 25-Apr-1912 (William Cole): a plantation in Minster, a carpenter's shop and cottages in Monkton Street, the six cottages of Church Row, Monkton, and Doorne's Cottages.
+Particulars from an auction booklet of freehold properties, 25-Apr-1912 (William Cole): a plantation in Minster, a carpenter's shop and cottages in Monkton Street, the six cottages of Church Row, Monkton, and Doorne's Cottages. See {doc}`The 1912 Property Auction <history/houses-and-places/auction-1912>`.
 :::
 
 ::::

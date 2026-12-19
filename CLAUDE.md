@@ -189,6 +189,25 @@ without Sphinx warnings/errors and renders as expected.
   "Monkton Street 1916"). Postcards that are just photos go in the gallery
   folders; newspaper cuttings with text go in History (Village Life:
   `coronation-1953.md`; the 1969 fete is on `fete-and-flower-show.md`).
+- `source/history/houses-and-places/` ("Houses & Places", Version 4) holds
+  pages about particular houses/places built from Karen's photos and
+  documents: `golden-point-farm.md`, `mens-institute.md`,
+  `walters-hall-caravan-site.md` (the caravan-site postcards) and
+  `auction-1912.md` (transcribed 1912 auction particulars – Lot 2 is Delce
+  Cottages/Old Post Office, Lot 3 Church Row). They link into the Centenary
+  Mile Walk with `{ref}` to MyST targets placed before Stuart's headings
+  (`(golden-point-farm)=`, `(mens-institute)=`, `(delce-cottages)=`,
+  `(waggon-cottage)=`, `(church-row-cottages)=`,
+  `(walters-hall-caravan-site)=`); the PDF converter skips these target
+  lines. On Stuart's pages (which are in a PDF volume) link out with plain
+  Markdown links, not `{doc}` – the converter doesn't understand roles.
+  Karen's photos are also embedded in the Centenary Walk where a house had
+  none (oasts, Drake & Fletchers, Methodist Chapel, Golden Point, Men's
+  Institute, Waggon Cottage, Parsonage Farm, The Drove) and the Seamark
+  photo in Special Stories, with captions ending *From Karen Wolstenhulme's
+  archive.* Waggon Cottage is now Cherry Tree Cottage (user, Dec 2026) –
+  noted in an "Update" box on zone 3 without merging Stuart's separate
+  "Cherry Tree Cottage (?)" entry.
 - `source/mailing-list.md` embeds a Brevo sign-up form as an `<iframe>` inside
   a ```` ```{raw} html ```` block (the iframe was chosen over Brevo's HTML embed so
   Brevo's CSS/JS can't clash with Furo, and form edits made in Brevo show up

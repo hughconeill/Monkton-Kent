@@ -48,9 +48,9 @@ Aerial view of Monkton in 2025, with the church in the foreground.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW40-aerial-monkton-street-2003.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698712/KW40-aerial-monkton-street-2003_yllfd6.jpg
 :alt: Newspaper aerial photograph of Monkton Street and the fields around it
-:target: https://res.cloudinary.com/monkton/image/upload/KW40-aerial-monkton-street-2003.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698712/KW40-aerial-monkton-street-2003_yllfd6.jpg
 ```
 ^^^
 "Monkton Street, Monkton": aerial view from Parsonage Fields to Monkton School. *Isle of Thanet Gazette*, 18-Jul-2003.

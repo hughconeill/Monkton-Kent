@@ -113,6 +113,9 @@ _BULLET = re.compile(r"^(\s*)-\s+(.*)$")
 _NUMBERED = re.compile(r"^(\s*)(\d+(?:\.\d+)?)\.\s+(.*)$")
 _FENCE_OPEN = re.compile(r"^```\{(\w+)\}\s*(.*)$")
 _ATTRS_BLOCK = re.compile(r"^\{\.[\w-]+\}\s*$")
+# A MyST link target line, e.g. `(waggon-cottage)=`, put before a heading so
+# other pages can {ref} it - nothing to print.
+_TARGET = re.compile(r"^\([\w.-]+\)=$")
 _OPTION = re.compile(r"^:(\w+):\s*(.*)$")
 
 
@@ -153,6 +156,10 @@ def parse_markdown(text):
         stripped = line.strip()
 
         if not stripped:
+            i += 1
+            continue
+
+        if _TARGET.match(stripped):
             i += 1
             continue
 

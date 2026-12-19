@@ -111,117 +111,117 @@ Monkton church with its west tower of flint, viewed from the south-east. See Mic
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW04c-church-nw-pointer-postcard.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698481/KW04c-church-nw-pointer-postcard_qmacpw.jpg
 :alt: Monkton church tower and porch from the north-west churchyard
-:target: https://res.cloudinary.com/monkton/image/upload/KW04c-church-nw-pointer-postcard.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698481/KW04c-church-nw-pointer-postcard_qmacpw.jpg
 ```
 ^^^
 St Mary Magdalene Church, Monkton, from the north-west of the churchyard: the west door, tower and porch. Postcard published by T. Pointer, stationer, of Birchington-on-Sea.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW06a-church-watercolour-1807-petrie.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698561/KW06a-church-watercolour-1807-petrie_jc7t94.jpg
 :alt: Watercolour of the church tower and north side, seen past the churchyard
-:target: https://res.cloudinary.com/monkton/image/upload/KW06a-church-watercolour-1807-petrie.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698561/KW06a-church-watercolour-1807-petrie_jc7t94.jpg
 ```
 ^^^
 The tower, porch and north side of the church, seen from the cottages. Photograph of a watercolour of 1807 by H. Petrie, FSA.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW06b-church-interior-postcard-1906.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698529/KW06b-church-interior-postcard-1906_g7zkqn.jpg
 :alt: The church interior looking down the aisle between the pews to the altar
-:target: https://res.cloudinary.com/monkton/image/upload/KW06b-church-interior-postcard-1906.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698529/KW06b-church-interior-postcard-1906_g7zkqn.jpg
 ```
 ^^^
 The church interior, looking along the pews towards the altar. Postcard stamped 20-Dec-1906.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW06c-church-nw-view-1861-saunders.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698503/KW06c-church-nw-view-1861-saunders_dgjnjv.jpg
 :alt: Drawing of the church from the north-west, with the tower, porch and graves
-:target: https://res.cloudinary.com/monkton/image/upload/KW06c-church-nw-view-1861-saunders.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698503/KW06c-church-nw-view-1861-saunders_dgjnjv.jpg
 ```
 ^^^
 N.W. view of Monkton Church: the tower, porch and churchyard. Copy of a picture dated 18-Sep-1861, by William F. Saunders.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW12a-church-from-road-frith.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698512/KW12a-church-from-road-frith_pjr73c.jpg
 :alt: The church seen from the road over the churchyard wall, with trees
-:target: https://res.cloudinary.com/monkton/image/upload/KW12a-church-from-road-frith.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698512/KW12a-church-from-road-frith_pjr73c.jpg
 ```
 ^^^
 Monkton Parish Church from the road: the north wall, east end and tower. Frith's postcard.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW12b-church-interior-postcard.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698482/KW12b-church-interior-postcard_xyfxoq.jpg
 :alt: The church interior looking up the nave to the east window
-:target: https://res.cloudinary.com/monkton/image/upload/KW12b-church-interior-postcard.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698482/KW12b-church-interior-postcard_xyfxoq.jpg
 ```
 ^^^
 Parish Church, Monkton: the interior, with the pews and the chancel up to the altar. Postcard.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW13a-church-and-stocks-1923.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698508/KW13a-church-and-stocks-1923_bktirp.jpg
 :alt: Dark postcard of the church behind the churchyard wall, with the stocks
-:target: https://res.cloudinary.com/monkton/image/upload/KW13a-church-and-stocks-1923.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698508/KW13a-church-and-stocks-1923_bktirp.jpg
 ```
 ^^^
 Monkton Church & Stocks. Postcard stamped 15-Oct-1923.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW13b-church-and-stocks-colour-bicycle.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698547/KW13b-church-and-stocks-colour-bicycle_bo2hpc.jpg
 :alt: Colour postcard of the church behind its wall, with the stocks and a bicycle
-:target: https://res.cloudinary.com/monkton/image/upload/KW13b-church-and-stocks-colour-bicycle.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698547/KW13b-church-and-stocks-colour-bicycle_bo2hpc.jpg
 ```
 ^^^
 "Minster, Monkton Church, showing Ancient Stocks". Colour postcard with a bicycle in the foreground, stamped 7-Oct-1903 (the date is hard to read).
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW13c-church-ne-view.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698537/KW13c-church-ne-view_poqsip.jpg
 :alt: The church from the north-east, with the tower at the far end
-:target: https://res.cloudinary.com/monkton/image/upload/KW13c-church-ne-view.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698537/KW13c-church-ne-view_poqsip.jpg
 ```
 ^^^
 Monkton Church from the north-east: the east end, north side, porch and tower, with graves in the foreground.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW13d-church-se-view-c1910.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698494/KW13d-church-se-view-c1910_ms2ubv.jpg
 :alt: The church from the south-east, with gravestones in front
-:target: https://res.cloudinary.com/monkton/image/upload/KW13d-church-se-view-c1910.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698494/KW13d-church-se-view-c1910_ms2ubv.jpg
 ```
 ^^^
 Monkton Church from the south-east: the east end, south side and tower, with graves in the foreground. Around 1910.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW14a-church-and-stocks-colour.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698556/KW14a-church-and-stocks-colour_wg2ttf.jpg
 :alt: Colour postcard of the church, the stocks and the churchyard wall between two trees
-:target: https://res.cloudinary.com/monkton/image/upload/KW14a-church-and-stocks-colour.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698556/KW14a-church-and-stocks-colour_wg2ttf.jpg
 ```
 ^^^
 The Church & Stocks, Monkton, Thanet. Colour postcard.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW37-church-nw-view-scaffolding.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698571/KW37-church-nw-view-scaffolding_bxwvn2.jpg
 :alt: The church from the north-west with many gravestones in front
-:target: https://res.cloudinary.com/monkton/image/upload/KW37-church-nw-view-scaffolding.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698571/KW37-church-nw-view-scaffolding_bxwvn2.jpg
 ```
 ^^^
 Monkton Church from the north-west, with many gravestones and scaffolding along the path. Postcard "Parish Church, Monkton".
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW41a-church-drawing-tony-coates-2015.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698577/KW41a-church-drawing-tony-coates-2015_levusm.jpg
 :alt: Pencil drawing of the church with a large tree in the churchyard
-:target: https://res.cloudinary.com/monkton/image/upload/KW41a-church-drawing-tony-coates-2015.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698577/KW41a-church-drawing-tony-coates-2015_levusm.jpg
 ```
 ^^^
 St Mary Magdalene, Monkton: drawing by Tony Coates, 2015.

@@ -43,6 +43,14 @@ The initial plan for a Sports Field was to put it on the land next to Major HEDL
 
 *Now seen as a self-build of 16 houses – built over 5 years in the 1980’s. But “Parsonage Farmhouse” remains, designated in 1972 as a Grade II listed building.*
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698586/KW35a-parsonage-farm-aerial_myobj0.jpg
+:alt: Aerial colour photograph of Parsonage Farm, its buildings and oast houses
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698586/KW35a-parsonage-farm-aerial_myobj0.jpg
+:figclass: photo-thumb
+
+Parsonage Farm and its oast houses from the air (date unknown). *From Karen Wolstenhulme's archive.*
+```
+
 Pre-1884 the Farm was owned by Ambrose and Mary COLLARD, before they sold it to the WILLETTS.
 
 - 1839 James White; 1847 James White; 1851 James White; 1867 William & John White; 1890 Geoffrey Clutton; 1890 William John Bartlett; 1929 Henry Thomas Willett; 1955 Trevor Willett; 1967 Trevor Willett.
@@ -342,6 +350,14 @@ The 1901 census was very poorly listed! It’s usually listed in house order, so
 
 ## Left: “The Drove”
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698567/KW28c-the-drove_cjh22c.jpg
+:alt: Colour postcard of a path through an avenue of tall trees
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698567/KW28c-the-drove_cjh22c.jpg
+:figclass: photo-thumb
+
+The Drove, Monkton, Thanet: an avenue of trees. Colour postcard. *From Karen Wolstenhulme's archive.*
+```
+
 ### “Thatched Cottage”
 
 - **1973 Parish Council “Monkton Guide” census** – Miss M Sykes.
@@ -585,10 +601,15 @@ The 1901 census was very poorly listed! It’s usually listed in house order, so
 
 ```
 
+(church-row-cottages)=
 ## Left: “Church Row Cottages”
 
 ```{note}
 At one time there were 6 individual cottages, but some have been combined over the years.
+```
+
+```{seealso}
+The six Church Row cottages were sold as Lot 3 of a property auction in April 1912 – see [The 1912 Property Auction](../../houses-and-places/auction-1912.md). The tenants it names match the 1911 census below.
 ```
 
 - **1911 census** – #1 “Church Row Cottages” - James FULLER (b1866) gardener & wife Ellen Eliza (b1874) FULLER. Also children :- Reginald 9; Albert 7; Edward 4; Lillian 3; and Edwin 9mth, FULLER.

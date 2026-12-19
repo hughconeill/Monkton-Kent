@@ -67,9 +67,9 @@ same family, but that isn't confirmed.
 *Newspaper cutting: one photograph with the heading "FETE TIME" and a
 caption. The year 1969 is a handwritten note on the cutting.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW44-fete-time-1969.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698585/KW44-fete-time-1969_wmhrho.jpg
 :alt: Guests seated on chairs on a lawn at a fete, with children in fancy dress and a vintage car behind them
-:target: https://res.cloudinary.com/monkton/image/upload/KW44-fete-time-1969.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698585/KW44-fete-time-1969_wmhrho.jpg
 :figclass: photo-thumb
 
 The opening of the fete at Monkton Court Farm, 1969. C.9710

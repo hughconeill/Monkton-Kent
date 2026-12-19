@@ -5,7 +5,8 @@
 Gilbert Rumbold illustrated the quintessential *Savoy Cocktail Book* in the
 early 1930s in a 'lively and colourful' Art Deco style. In later life he lived
 in Thanet, and he made two pen-and-ink drawings of Waggon Cottage in Monkton,
-shown below.
+shown below. Waggon Cottage, one of the Parsonage Cottages on Monkton Street,
+is now known as Cherry Tree Cottage.
 
 ## The artist
 
@@ -47,9 +48,22 @@ Waggon Cottage · Monkton · Kent: the frontage, with the date 1741 on the gable
 WAGGON COTTAGE · MONKTON · KENT: the beamed interior, with an inglenook fireplace, a cartwheel used as decoration, a bentwood rocking chair and an armchair. Signed *Gilbert Rumbold* (lower right).
 ```
 
-Waggon Cottage appears elsewhere on the site as the home of Robin Tapsell,
-chairman of the Parish Council from 1999 (see Stuart's
+## The cottage today
+
+Waggon Cottage is now known as **Cherry Tree Cottage**. Its history – the
+waggoner and wheelwright Charlie Woodcock who lived there in the 1960s, the
+two cottages made into one by Bernard Cole, and its later owners – is in
+Stuart's {ref}`Centenary Mile Walk <waggon-cottage>` (#2 "Parsonage
+Cottages"), where these drawings also appear. It was also the home of Robin
+Tapsell, chairman of the Parish Council from 1999 (see Stuart's
 [Parish Council Chairmen](../stuarts-research/parish-council-chairmen.md)).
+
+```{admonition} Conflicting evidence
+:class: warning
+
+Stuart's entry says the cottage "dates from 1740"; Rumbold's drawing shows
+the date 1741 on the gable end.
+```
 
 ## Credits
 
