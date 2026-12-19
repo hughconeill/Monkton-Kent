@@ -38,9 +38,9 @@ The Seamark, 1923. Two people stand beside it and one is climbing a ladder again
 The rest of the second sentence was lost at a page break in the printout.
 The forum post was illustrated with the same photograph as above.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85e-seamark-os-map-1923.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707769/KW85e-seamark-os-map-1923_kq7mzb.jpg
 :alt: Part of a 1923 Ordnance Survey map with an arrow labelled Seamark
-:target: https://res.cloudinary.com/monkton/image/upload/KW85e-seamark-os-map-1923.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707769/KW85e-seamark-os-map-1923_kq7mzb.jpg
 :figclass: photo-thumb
 
 The Seamark's position on the 1923 Ordnance Survey map, from the forum thread: in open fields north of Monkton and west of Plumstone Farm, between Monkton, Acol and Minster.

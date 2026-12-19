@@ -151,9 +151,9 @@ Albert BURTON operated the “Forge” with the help of various good tradesmen e
 
 In a 1966 Isle of Thanet newspaper article on Monkton, Fred HARRISON says : “I still shoe about 40 horses a month, although these are now mainly riding horses as opposed to the old-fashioned cart-horses”.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63j-fred-harrison-blacksmith-1966.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707709/KW63j-fred-harrison-blacksmith-1966_kuulj4.jpg
 :alt: A blacksmith holding up a grey horse's hoof to shoe it
-:target: https://res.cloudinary.com/monkton/image/upload/KW63j-fred-harrison-blacksmith-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707709/KW63j-fred-harrison-blacksmith-1966_kuulj4.jpg
 :figclass: photo-thumb
 
 Fred Harrison shoeing a 15-year-old grey cart-horse at his forge, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*

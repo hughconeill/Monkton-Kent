@@ -120,9 +120,9 @@ The White Stag pub sign.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW65a-new-inn-monkton-street-1970.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707741/KW65a-new-inn-monkton-street-1970_s3ltxb.jpg
 :alt: Cottages and the New Inn sign along Monkton Street
-:target: https://res.cloudinary.com/monkton/image/upload/KW65a-new-inn-monkton-street-1970.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707741/KW65a-new-inn-monkton-street-1970_s3ltxb.jpg
 ```
 ^^^
 The New Inn and cottages in Monkton Street, 1970. Thanet Times, photo Bruce Seatle. See {doc}`Focus on Monkton, 1970 </history/village-life/focus-on-monkton-1970>`.

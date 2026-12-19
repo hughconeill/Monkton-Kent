@@ -77,9 +77,9 @@ children's outing to the London Zoo.
 "Last year's May Queen" in the second photograph is presumably the retiring
 Queen, Janet Attwell, named in the report, but the caption doesn't name her.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW50-may-queen-1950-cutting.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707762/KW50-may-queen-1950-cutting_g1x3cp.jpg
 :alt: The whole newspaper report of the 1950 May Queen, with its photographs
-:target: https://res.cloudinary.com/monkton/image/upload/KW50-may-queen-1950-cutting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707762/KW50-may-queen-1950-cutting_g1x3cp.jpg
 :figclass: photo-thumb
 
 The whole cutting as it is in Karen's archive (click to enlarge).

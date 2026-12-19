@@ -16,25 +16,25 @@ captions are the newspaper's own photograph reference numbers.
 
 ## The school
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW76b-church-of-england-school-frith.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707700/KW76b-church-of-england-school-frith_otjhjk.jpg
 :alt: A black-and-white postcard of the brick school building behind a wall
-:target: https://res.cloudinary.com/monkton/image/upload/KW76b-church-of-england-school-frith.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707700/KW76b-church-of-england-school-frith_otjhjk.jpg
 :figclass: photo-thumb
 
 Church of England School, Monkton. Frith's postcard MKN.6, 1960s.
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW75b-monkton-school-1991.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707699/KW75b-monkton-school-1991_yzxxqo.jpg
 :alt: Colour photograph of the brick school building beside the road
-:target: https://res.cloudinary.com/monkton/image/upload/KW75b-monkton-school-1991.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707699/KW75b-monkton-school-1991_yzxxqo.jpg
 :figclass: photo-thumb
 
 Monkton School in 1991, before its new extension.
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW76a-school-cake.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707713/KW76a-school-cake_zf48ep.jpg
 :alt: A round iced cake decorated with a painting of the school
-:target: https://res.cloudinary.com/monkton/image/upload/KW76a-school-cake.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707713/KW76a-school-cake_zf48ep.jpg
 :figclass: photo-thumb
 
 A celebration cake with a painting of "Monkton C.E. Primary School" on top. The occasion and date aren't known.
@@ -45,9 +45,9 @@ A celebration cake with a painting of "Monkton C.E. Primary School" on top. The 
 *Newspaper cutting: one photograph with its caption. The year is a
 handwritten note on the page; the newspaper isn't named.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW66a-infants-christmas-play-1974.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707712/KW66a-infants-christmas-play-1974_ocu5iy.jpg
 :alt: Young children in costume performing a nativity play
-:target: https://res.cloudinary.com/monkton/image/upload/KW66a-infants-christmas-play-1974.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707712/KW66a-infants-christmas-play-1974_ocu5iy.jpg
 :figclass: photo-thumb
 
 Pupils of Monkton Infants School perform their Christmas play. E5656
@@ -61,9 +61,9 @@ Pupils of Monkton Infants School perform their Christmas play. E5656
 
 ### Where smallest is best for the pupils
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW67b-rob-weaver-headmaster-1981.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707748/KW67b-rob-weaver-headmaster-1981_rqsu3j.jpg
 :alt: A man standing in front of the school, with the pupils and staff gathered behind him
-:target: https://res.cloudinary.com/monkton/image/upload/KW67b-rob-weaver-headmaster-1981.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707748/KW67b-rob-weaver-headmaster-1981_rqsu3j.jpg
 :figclass: photo-thumb
 
 Mr. Rob Weaver, headmaster, presents — Monkton School.
@@ -119,9 +119,9 @@ Association (Primary).
 Last week Adscene peeped into the classrooms at Monkton for a look at the
 village school which has been saved.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW67a-school-computer-1981.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707698/KW67a-school-computer-1981_ha5i5i.jpg
 :alt: Two boys at an early computer, with a television set as its screen
-:target: https://res.cloudinary.com/monkton/image/upload/KW67a-school-computer-1981.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707698/KW67a-school-computer-1981_ha5i5i.jpg
 :figclass: photo-thumb
 
 The age of computer at the school. From left to right: Jane Lawrence, Timothy Turner, Andrew Pluckrose and David Edwards.
@@ -222,17 +222,17 @@ Said Mr. Weaver: "I look forward to a period of stability for the school when
 the name of Monkton becomes famous for its sound educational values and
 practices rather than threatened closure."
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW67c-school-music-rehearsal-1981.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707737/KW67c-school-music-rehearsal-1981_gcmh3a.jpg
 :alt: Children with drums and other percussion instruments in a classroom
-:target: https://res.cloudinary.com/monkton/image/upload/KW67c-school-music-rehearsal-1981.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707737/KW67c-school-music-rehearsal-1981_gcmh3a.jpg
 :figclass: photo-thumb
 
 Children at Monkton School rehearse their part in the Thanet Music Schools Concert which is being held at the Winter Gardens, Margate, tonight (Tuesday). Pictured, right, Ian Jenner (9) gets down to some work with the aid of a specially-prepared cassette tape.
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW67-school-that-would-not-die-1981-page.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707774/KW67-school-that-would-not-die-1981-page_miiwrx.jpg
 :alt: The whole newspaper page with the article and photographs
-:target: https://res.cloudinary.com/monkton/image/upload/KW67-school-that-would-not-die-1981-page.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707774/KW67-school-that-would-not-die-1981-page_miiwrx.jpg
 :figclass: photo-thumb
 
 The whole page (click to enlarge).
@@ -247,9 +247,9 @@ facing page.
 
 *Isle of Thanet Gazette, 2-Aug-1991 (a handwritten note on the cutting).*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW75a-olive-gray-retires-1991.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707730/KW75a-olive-gray-retires-1991_lxf09d.jpg
 :alt: Newspaper cutting with a photograph of a teacher surrounded by children holding flowers
-:target: https://res.cloudinary.com/monkton/image/upload/KW75a-olive-gray-retires-1991.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707730/KW75a-olive-gray-retires-1991_lxf09d.jpg
 :figclass: photo-thumb
 
 The cutting. Photograph caption: "Primary pupils say it with flowers." TU1461/30

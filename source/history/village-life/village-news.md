@@ -12,9 +12,9 @@ reference numbers.
 *Margate News. Handwritten note on the page: "1931 Margate News item 31 Jan
 '31". Text only.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW66b-margate-news-1931-cutting.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707693/KW66b-margate-news-1931-cutting_axsujy.jpg
 :alt: A short newspaper column headed MONKTON with three paragraphs
-:target: https://res.cloudinary.com/monkton/image/upload/KW66b-margate-news-1931-cutting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707693/KW66b-margate-news-1931-cutting_axsujy.jpg
 :figclass: photo-thumb
 
 The cutting, with Karen's note.
@@ -47,9 +47,9 @@ cut out.
 
 *Handwritten note: "1971". The newspaper isn't named on the cutting.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW66c-sponsored-walk-1971.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707725/KW66c-sponsored-walk-1971_ictq2p.jpg
 :alt: A group of young people walking along a road
-:target: https://res.cloudinary.com/monkton/image/upload/KW66c-sponsored-walk-1971.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707725/KW66c-sponsored-walk-1971_ictq2p.jpg
 :figclass: photo-thumb
 
 Young villagers set out on a sponsored walk from Monkton to Canterbury on Sunday to raise cash for the village hall fund. D.4305
@@ -73,9 +73,9 @@ photograph, so that corner is blank.
 aren't on the cutting; Karen's inventory files it with cuttings of the 1960s,
 but the contest it names is for 1972.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW58b-linda-walker-1972.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707724/KW58b-linda-walker-1972_oreowi.jpg
 :alt: A young woman with long dark hair sitting in a wicker chair
-:target: https://res.cloudinary.com/monkton/image/upload/KW58b-linda-walker-1972.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707724/KW58b-linda-walker-1972_oreowi.jpg
 :figclass: photo-thumb
 
 Linda Walker, of Seamark Close, a contender for the title of "Miss Rediffusion 1972".

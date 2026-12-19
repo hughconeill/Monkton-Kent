@@ -142,9 +142,9 @@ Henry COLLARD was a surveyor, who once lived at “Abbey Farm” in Minster and 
 
 Major HEDLEY (1908-1987) was a well-known character in the village, infamous for his dangerous driving skills. His family had a very early interest in the 1813 “Hedley’s Puffing Billy” steam engine. And later they had a family soap business in Newcastle that was the originator of the Fairy Liquid brand. It was bought by Proctor & Gamble in 1930.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63c-major-hedley-1966.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707701/KW63c-major-hedley-1966_db24ni.jpg
 :alt: Head-and-shoulders portrait of a man in a tweed jacket and tie
-:target: https://res.cloudinary.com/monkton/image/upload/KW63c-major-hedley-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707701/KW63c-major-hedley-1966_db24ni.jpg
 :figclass: photo-thumb
 
 Major E. Hedley, parish councillor and vicar's warden, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
@@ -406,9 +406,9 @@ Docker Hill Farm, on the Monkton Marshes. Home for the LOVE family in the 1930�
 
 Docker Hill – a shepherds’ cottage – Mr Alfred ‘Bill’ BAX (1876 – 1973 : aged 97). A shepherd with a family of 12. He later lived at #6 “Monkton Hall Cottages” in the 1973 census. His son was Richard BAX (1873-1967) a farm labourer, who worked at “Monkton Pastures?(Parsonage?) Farm” for 50+ years till his retirement aged 70.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63g-alfie-bax-1966.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707690/KW63g-alfie-bax-1966_n3qpv3.jpg
 :alt: An elderly man smoking a pipe
-:target: https://res.cloudinary.com/monkton/image/upload/KW63g-alfie-bax-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707690/KW63g-alfie-bax-1966_n3qpv3.jpg
 :figclass: photo-thumb
 
 "Alfie Bax … one of the oldest residents of Monkton. He is 90 not out" – Isle of Thanet Gazette, 1966, photo Malcolm Sivier. Probably the Alfred 'Bill' Bax of this entry (see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md)). *From Karen Wolstenhulme's archive.*
@@ -476,17 +476,17 @@ According to Ted NORRIS in 1991, who worked his whole life at the Farm, the Farm
 
 It was a model farm – and nothing was wasted. Dairy herd of short horns, a flock of Thanet Down sheep, a breed that the Farm developed. Shepherd was Mr PETLEY. Waggoner was Mr Eddie FINCH, Mr W. ‘Billie’ ANDREWS was the 2nd mate.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW54-thanet-down-rams-1957.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
 :alt: A man trimming a ram's feet beside a hurdle pen of sheep, with a sheepdog lying nearby
-:target: https://res.cloudinary.com/monkton/image/upload/KW54-thanet-down-rams-1957.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
 :figclass: photo-thumb
 
 Mr J. W. Smith of Monkton Court Farm trimming the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo – see [Farm News from 1957](../../farming/farm-news-1957.md). *From Karen Wolstenhulme's archive.*
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63f-turkey-plucking-1966.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707734/KW63f-turkey-plucking-1966_p0eipm.jpg
 :alt: Women in a plucking shed with turkeys hanging up
-:target: https://res.cloudinary.com/monkton/image/upload/KW63f-turkey-plucking-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707734/KW63f-turkey-plucking-1966_p0eipm.jpg
 :figclass: photo-thumb
 
 Women farmhands plucking turkeys at Michael Smith's turkey farm, 1966. Isle of Thanet Gazette, photo Malcolm Sivier. *From Karen Wolstenhulme's archive.*

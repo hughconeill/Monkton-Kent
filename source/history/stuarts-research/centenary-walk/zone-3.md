@@ -234,17 +234,17 @@ By the 1850’s, after Rowland Hill’s Penny Postage Bill (1839), the postal se
 
 When the Village Post Office and Store closed in the 1990’s, Bernard COLE set up a small Post Office operation in the grounds of his building business next to the original C18th site.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85d-old-post-office-post-box-ian-giles.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707770/KW85d-old-post-office-post-box-ian-giles_mwyfai.jpg
 :alt: Close-up of the red wooden post box with its slot and enamel notice, framed by ivy
-:target: https://res.cloudinary.com/monkton/image/upload/KW85d-old-post-office-post-box-ian-giles.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707770/KW85d-old-post-office-post-box-ian-giles_mwyfai.jpg
 :figclass: photo-thumb
 
 The post box at the Old Post Office. Photo: Ian Giles. *From Karen Wolstenhulme's archive.*
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85a-old-post-office-door-and-post-box.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707720/KW85a-old-post-office-door-and-post-box_pzhbnj.jpg
 :alt: A white-painted cottage with a red front door and a red post box set in the wall beside it
-:target: https://res.cloudinary.com/monkton/image/upload/KW85a-old-post-office-door-and-post-box.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707720/KW85a-old-post-office-door-and-post-box_pzhbnj.jpg
 :figclass: photo-thumb
 
 The front door of the Old Post Office, with the post box in the wall. Photo from the RamsgateHistory.com forum, 2010. *From Karen Wolstenhulme's archive.*
@@ -299,9 +299,9 @@ Bernard J. COLE was born here on 25th Feb. 1922. After Monkton School he was app
 
 George GORE Snr started making coffins in 1924 and was one of the subjects of a 1966 Isle of Thanet Gazette article about Monkton. He’s made about 1,500 coffins over a career of 42 years, and each one takes about 5 hours to complete. He also played violin in the Methodist Chapel.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63b-george-gore-coffin-maker-1966.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707714/KW63b-george-gore-coffin-maker-1966_p6mi9g.jpg
 :alt: A man leaning over a wooden coffin in his workshop
-:target: https://res.cloudinary.com/monkton/image/upload/KW63b-george-gore-coffin-maker-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707714/KW63b-george-gore-coffin-maker-1966_p6mi9g.jpg
 :figclass: photo-thumb
 
 George Gore at work on a coffin, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
@@ -595,9 +595,9 @@ Is this #2 ??? 1911 census - Harry MARSH (b1880) cowman & wife Alice (b1881) MAR
 Several villagers remember that opposite here was where Fred ROLFE (b1888), the village cobbler, used to live, at # “Glenfred”. They particularly recall that they could knock on the back door and with their hard earnt pennies buy sweets, fizzy pop and single cigarettes from him and his wife. In a newspaper article from 1966 that featured him and Monkton Village, he was still working at the age of 78!
 ## #5 “Parsonage Cottages”
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63i-frederick-rolfe-shoe-repairer-1966.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707705/KW63i-frederick-rolfe-shoe-repairer-1966_iyaxx2.jpg
 :alt: An elderly man in a cap and glasses mending a shoe
-:target: https://res.cloudinary.com/monkton/image/upload/KW63i-frederick-rolfe-shoe-repairer-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707705/KW63i-frederick-rolfe-shoe-repairer-1966_iyaxx2.jpg
 :figclass: photo-thumb
 
 Frederick Rolfe, the village shoe-repairer, aged 78, in 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*

@@ -165,9 +165,9 @@ The Men's Institute, with a little boy standing in the doorway. Delce Cottages a
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63h-alstrom-wheelhouse-interior-1966.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707719/KW63h-alstrom-wheelhouse-interior-1966_zhjeuk.jpg
 :alt: A man seated by a large inglenook fireplace in a beamed room
-:target: https://res.cloudinary.com/monkton/image/upload/KW63h-alstrom-wheelhouse-interior-1966.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707719/KW63h-alstrom-wheelhouse-interior-1966_zhjeuk.jpg
 ```
 ^^^
 Inside Mr. Alstrom's "wheelhouse", two 1740 cottages joined together, 1966 – probably Waggon Cottage, now Cherry Tree Cottage. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.

@@ -97,7 +97,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :::{grid-item-card} 🏫 School
 :link: gallery/school
 :link-type: doc
-:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW76b-church-of-england-school-frith.jpg
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707700/KW76b-church-of-england-school-frith_otjhjk.jpg
 :img-alt: Church of England School, Monkton, Frith's postcard
 
 8 photographs of the village school and its pupils, from the 1960s to 1991.
@@ -106,7 +106,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :::{grid-item-card} 🗺️ Maps
 :link: gallery/maps
 :link-type: doc
-:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85i-map-ordnance-survey-1881.jpg
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 :img-alt: The 1881 Ordnance Survey map of Monkton
 
 5 old maps of Monkton, from 1769 to 1923.
@@ -255,36 +255,36 @@ Particulars from an auction booklet of freehold properties, 25-Apr-1912 (William
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71d-jonathon-cole-2018.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707706/KW71d-jonathon-cole-2018_bbmm6w.jpg
 :alt: A man in a dark suit standing beside a black hearse
-:target: https://res.cloudinary.com/monkton/image/upload/KW71d-jonathon-cole-2018.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707706/KW71d-jonathon-cole-2018_bbmm6w.jpg
 ```
 ^^^
 Jonathon Cole of W.S. Cole & Son, 2018. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71a-jonathon-cole-young.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707684/KW71a-jonathon-cole-young_cogsbq.jpg
 :alt: A young boy in a shirt, tie and tank top
-:target: https://res.cloudinary.com/monkton/image/upload/KW71a-jonathon-cole-young.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707684/KW71a-jonathon-cole-young_cogsbq.jpg
 ```
 ^^^
 Young Jonathon Cole. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71b-jonathon-cole-young-man.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707684/KW71b-jonathon-cole-young-man_cjdymw.jpg
 :alt: A young man in a raincoat and tie holding a book
-:target: https://res.cloudinary.com/monkton/image/upload/KW71b-jonathon-cole-young-man.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707684/KW71b-jonathon-cole-young-man_cjdymw.jpg
 ```
 ^^^
 Jonathon Cole as a young man. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71c-jonathon-cole-with-baby.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707685/KW71c-jonathon-cole-with-baby_dhibdv.jpg
 :alt: A young man holding a small child
-:target: https://res.cloudinary.com/monkton/image/upload/KW71c-jonathon-cole-with-baby.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707685/KW71c-jonathon-cole-with-baby_dhibdv.jpg
 ```
 ^^^
 Jonathon Cole holding a young child. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.

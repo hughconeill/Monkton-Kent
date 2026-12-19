@@ -33,9 +33,9 @@ The caption doesn't name the farm or say what was being picked. The hops in
 the basket suggest hop picking, probably at Walters Hall Farm, but the
 cutting doesn't say so.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW56b-hop-picking-1956-cutting.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707730/KW56b-hop-picking-1956-cutting_jy5web.jpg
 :alt: The whole newspaper cutting with the photograph of Susie and Diane
-:target: https://res.cloudinary.com/monkton/image/upload/KW56b-hop-picking-1956-cutting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707730/KW56b-hop-picking-1956-cutting_jy5web.jpg
 :figclass: photo-thumb
 
 The whole cutting as it is in Karen's archive (click to enlarge).
@@ -83,9 +83,9 @@ printed. The original print is dark and grainy, and the picture is a single
 composite of several scenes in angled frames, so it has been kept as one
 image.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW52-hop-picking-by-hand-cutting.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707755/KW52-hop-picking-by-hand-cutting_cvy3wf.jpg
 :alt: The whole newspaper cutting about hop picking by hand
-:target: https://res.cloudinary.com/monkton/image/upload/KW52-hop-picking-by-hand-cutting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707755/KW52-hop-picking-by-hand-cutting_cvy3wf.jpg
 :figclass: photo-thumb
 
 The whole cutting as it is in Karen's archive (click to enlarge).
@@ -187,17 +187,17 @@ printed. The tractor in the first photograph is a Massey Ferguson,
 registration 998 KP. Mr. W. Norris is probably the hop foreman Bill Norris
 pictured in [Hopping in Kent](hopping-in-kent.md).
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW51a-hop-fields-1964-cutting-1.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707759/KW51a-hop-fields-1964-cutting-1_tsmep8.jpg
 :alt: The first part of the 1964 Thanet Times cutting
-:target: https://res.cloudinary.com/monkton/image/upload/KW51a-hop-fields-1964-cutting-1.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707759/KW51a-hop-fields-1964-cutting-1_tsmep8.jpg
 :figclass: photo-thumb
 
 The whole cutting as it is in Karen's archive, part 1 (click to enlarge).
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW51b-hop-fields-1964-cutting-2.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707737/KW51b-hop-fields-1964-cutting-2_p4xju8.jpg
 :alt: The second part of the 1964 Thanet Times cutting
-:target: https://res.cloudinary.com/monkton/image/upload/KW51b-hop-fields-1964-cutting-2.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707737/KW51b-hop-fields-1964-cutting-2_p4xju8.jpg
 :figclass: photo-thumb
 
 Part 2.

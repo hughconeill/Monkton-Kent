@@ -14,9 +14,9 @@ after the captions are the newspaper's own photograph reference numbers.*
 
 ### Secret tunnel links church and farmhouse
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW65a-new-inn-monkton-street-1970.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707741/KW65a-new-inn-monkton-street-1970_s3ltxb.jpg
 :alt: The New Inn with its Fremlins sign and cottages along Monkton Street
-:target: https://res.cloudinary.com/monkton/image/upload/KW65a-new-inn-monkton-street-1970.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707741/KW65a-new-inn-monkton-street-1970_s3ltxb.jpg
 :figclass: photo-thumb
 
 The New Inn (with its Fremlins sign) and cottages in Monkton Street. This photograph has no caption.
@@ -55,9 +55,9 @@ A short walk from the school is the village store and post office run by Mr.
 and Mrs. Peter Osborne. Mr. Osborne also runs another shop at Nonnington. Mr.
 and Mrs. Osborne are comparative new-comers to the village.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW65b-mrs-osborne-post-office-1970.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707695/KW65b-mrs-osborne-post-office-1970_no8060.jpg
 :alt: A woman standing at the door of the village store and post office
-:target: https://res.cloudinary.com/monkton/image/upload/KW65b-mrs-osborne-post-office-1970.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707695/KW65b-mrs-osborne-post-office-1970_no8060.jpg
 :figclass: photo-thumb
 
 Mrs. Osborne and her husband, Peter, run the village store and post office. D2346.
@@ -118,17 +118,17 @@ Mr. Haynes' white-painted home was once licensed to sell drinks, and was a
 popular resting place for travellers. Today it is again a popular stopping
 place for tourists, but this time armed with cameras.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW65c-horse-and-rider-oasthouses-1970.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707707/KW65c-horse-and-rider-oasthouses-1970_jrckwh.jpg
 :alt: A horse and rider on the road passing oast houses
-:target: https://res.cloudinary.com/monkton/image/upload/KW65c-horse-and-rider-oasthouses-1970.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707707/KW65c-horse-and-rider-oasthouses-1970_jrckwh.jpg
 :figclass: photo-thumb
 
 A breath of the countryside as a horse and rider pass the oasthouses at Monkton. D. 2344
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW65-focus-on-monkton-1970-page.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707756/KW65-focus-on-monkton-1970-page_clhlvy.jpg
 :alt: The whole newspaper page, with the article, three photographs and advertisements
-:target: https://res.cloudinary.com/monkton/image/upload/KW65-focus-on-monkton-1970-page.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707756/KW65-focus-on-monkton-1970-page_clhlvy.jpg
 :figclass: photo-thumb
 
 The whole page (click to enlarge).

@@ -12,45 +12,45 @@ Click on the image to open the photograph full-screen, click the **back** button
 :gutter: 3
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85f-map-andrews-dury-herbert-1769.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707762/KW85f-map-andrews-dury-herbert-1769_kuqufm.jpg
 :alt: Extract of an 18th-century county map showing Monkton above the marshes
-:target: https://res.cloudinary.com/monkton/image/upload/KW85f-map-andrews-dury-herbert-1769.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707762/KW85f-map-andrews-dury-herbert-1769_kuqufm.jpg
 ```
 ^^^
 Andrews, Dury and Herbert map, 1769. Centre for Kentish Studies. See {doc}`Historic Maps, 1769–1881 </history/houses-and-places/historic-maps>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85g-map-hasted-1778.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707750/KW85g-map-hasted-1778_x75qmt.jpg
 :alt: Extract of an 18th-century map of the Monkton area
-:target: https://res.cloudinary.com/monkton/image/upload/KW85g-map-hasted-1778.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707750/KW85g-map-hasted-1778_x75qmt.jpg
 ```
 ^^^
 Hasted map, 1778. Centre for Kentish Studies. See {doc}`Historic Maps, 1769–1881 </history/houses-and-places/historic-maps>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85h-map-ordnance-survey-1877.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707732/KW85h-map-ordnance-survey-1877_llhmaq.jpg
 :alt: Extract of a black-and-white Ordnance Survey map
-:target: https://res.cloudinary.com/monkton/image/upload/KW85h-map-ordnance-survey-1877.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707732/KW85h-map-ordnance-survey-1877_llhmaq.jpg
 ```
 ^^^
 Ordnance Survey First Edition, 1877. © Landmark Information Group Ltd and Crown copyright. See {doc}`Historic Maps, 1769–1881 </history/houses-and-places/historic-maps>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85i-map-ordnance-survey-1881.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 :alt: Extract of a hand-coloured Ordnance Survey map of Monkton village
-:target: https://res.cloudinary.com/monkton/image/upload/KW85i-map-ordnance-survey-1881.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 ```
 ^^^
 Ordnance Survey six-inch map, 1881. Centre for Kentish Studies. See {doc}`Historic Maps, 1769–1881 </history/houses-and-places/historic-maps>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85e-seamark-os-map-1923.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707769/KW85e-seamark-os-map-1923_kq7mzb.jpg
 :alt: Part of a 1923 Ordnance Survey map with an arrow labelled Seamark
-:target: https://res.cloudinary.com/monkton/image/upload/KW85e-seamark-os-map-1923.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707769/KW85e-seamark-os-map-1923_kq7mzb.jpg
 ```
 ^^^
 The Seamark's position on the 1923 Ordnance Survey map. See {doc}`The Seamark </history/houses-and-places/seamark>`.

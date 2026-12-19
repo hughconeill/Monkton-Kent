@@ -13,9 +13,9 @@ Cole, born there in 1922, built many of the village's houses – see Stuart's
 {ref}`Centenary Mile Walk <delce-cottages>` and his
 [Bernard Cole Interviews](../stuarts-research/bernard-cole-interviews.md).
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW71a-jonathon-cole-young.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707684/KW71a-jonathon-cole-young_cogsbq.jpg
 :alt: A young boy in a shirt, tie and tank top
-:target: https://res.cloudinary.com/monkton/image/upload/KW71a-jonathon-cole-young.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707684/KW71a-jonathon-cole-young_cogsbq.jpg
 :figclass: photo-thumb
 
 Young Jonathon Cole.
@@ -38,9 +38,9 @@ having to quickly remove overalls and change into frock coat and top hat to
 direct a funeral. Today, the business is purely funerals which is just as
 well as I wouldn't have time to incorporate building work too!
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW71c-jonathon-cole-with-baby.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707685/KW71c-jonathon-cole-with-baby_dhibdv.jpg
 :alt: A young man holding a small child
-:target: https://res.cloudinary.com/monkton/image/upload/KW71c-jonathon-cole-with-baby.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707685/KW71c-jonathon-cole-with-baby_dhibdv.jpg
 :figclass: photo-thumb
 
 Jonathon Cole holding a young child.
@@ -75,9 +75,9 @@ prior to the funeral, it is now a rare occurrence. I am increasingly
 frustrated for the families by the delays which seem to have become the norm
 when paperwork required prior to a funeral is not forthcoming!
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW71b-jonathon-cole-young-man.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707684/KW71b-jonathon-cole-young-man_cjdymw.jpg
 :alt: A young man in a raincoat and tie holding a book
-:target: https://res.cloudinary.com/monkton/image/upload/KW71b-jonathon-cole-young-man.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707684/KW71b-jonathon-cole-young-man_cjdymw.jpg
 :figclass: photo-thumb
 
 Jonathon Cole as a young man.
@@ -99,9 +99,9 @@ meet the individual needs of those we support.
 
 *Jonathon Cole*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW71d-jonathon-cole-2018.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707706/KW71d-jonathon-cole-2018_bbmm6w.jpg
 :alt: A man in a dark suit standing beside a black hearse
-:target: https://res.cloudinary.com/monkton/image/upload/KW71d-jonathon-cole-2018.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707706/KW71d-jonathon-cole-2018_bbmm6w.jpg
 :figclass: photo-thumb
 
 Jonathon Cole today (2018).

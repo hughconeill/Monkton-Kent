@@ -14,9 +14,9 @@ marked (?) and letters that are cut off are in [ ].
 
 ## Andrews, Dury and Herbert, 1769
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85f-map-andrews-dury-herbert-1769.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707762/KW85f-map-andrews-dury-herbert-1769_kuqufm.jpg
 :alt: Extract of an 18th-century county map showing Monkton, Monkton Court and Monkton Street above the marshes
-:target: https://res.cloudinary.com/monkton/image/upload/KW85f-map-andrews-dury-herbert-1769.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707762/KW85f-map-andrews-dury-herbert-1769_kuqufm.jpg
 :figclass: photo-thumb
 
 Andrews, Dury and Herbert map, 1769, for Monkton. Here's History Kent (image ref. A-D_Monkton); Centre for Kentish Studies.
@@ -28,9 +28,9 @@ drawn at the west end of the street.
 
 ## Hasted, 1778
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85g-map-hasted-1778.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707750/KW85g-map-hasted-1778_x75qmt.jpg
 :alt: Extract of an 18th-century map of the Monkton area
-:target: https://res.cloudinary.com/monkton/image/upload/KW85g-map-hasted-1778.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707750/KW85g-map-hasted-1778_x75qmt.jpg
 :figclass: photo-thumb
 
 Hasted map, 1778, for Monkton, from Edward Hasted's *History and Topographical Survey of the County of Kent*. Here's History Kent (image ref. Hasted_Monkton); Centre for Kentish Studies.
@@ -42,9 +42,9 @@ part of a district name, too cut off to read in this extract.
 
 ## Ordnance Survey First Edition, 1877
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85h-map-ordnance-survey-1877.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707732/KW85h-map-ordnance-survey-1877_llhmaq.jpg
 :alt: Extract of a black-and-white Ordnance Survey map with the church, Monkton Court and Walters Hall
-:target: https://res.cloudinary.com/monkton/image/upload/KW85h-map-ordnance-survey-1877.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707732/KW85h-map-ordnance-survey-1877_llhmaq.jpg
 :figclass: photo-thumb
 
 Ordnance Survey First Edition, 1:10,560 (six inches to the mile), 1877. From old-maps.co.uk (2003); © Landmark Information Group Ltd and Crown copyright.
@@ -58,9 +58,9 @@ low-resolution web copy, so its smaller lettering is hard to read.
 
 ## Ordnance Survey six-inch map, 1881
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85i-map-ordnance-survey-1881.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 :alt: Extract of a hand-coloured Ordnance Survey map of Monkton village with orchards south of the street
-:target: https://res.cloudinary.com/monkton/image/upload/KW85i-map-ordnance-survey-1881.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 :figclass: photo-thumb
 
 Ordnance Survey six-inch map, 1881, for Monkton (hand-coloured). Here's History Kent (image ref. 6inch_Monkton); Centre for Kentish Studies.

@@ -35,25 +35,25 @@ found online.
 > anyone know the exact significance of this box as it quite often attracts
 > interest from "postal enthusiasts"
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85a-old-post-office-door-and-post-box.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707720/KW85a-old-post-office-door-and-post-box_pzhbnj.jpg
 :alt: A white-painted cottage with a red front door and a red post box set in the wall beside it
-:target: https://res.cloudinary.com/monkton/image/upload/KW85a-old-post-office-door-and-post-box.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707720/KW85a-old-post-office-door-and-post-box_pzhbnj.jpg
 :figclass: photo-thumb
 
 The front door of the Old Post Office, with the post box in the wall to its left. Photo from the forum thread.
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85b-old-post-office-sign.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707716/KW85b-old-post-office-sign_cwwcno.jpg
 :alt: A sign reading The Old Post Office on the cottage wall
-:target: https://res.cloudinary.com/monkton/image/upload/KW85b-old-post-office-sign.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707716/KW85b-old-post-office-sign_cwwcno.jpg
 :figclass: photo-thumb
 
 The Old Post Office sign. Photo from the forum thread.
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85c-old-post-office-enamel-notice.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707726/KW85c-old-post-office-enamel-notice_n2ue6u.jpg
 :alt: The red wooden post box with its white enamel notice
-:target: https://res.cloudinary.com/monkton/image/upload/KW85c-old-post-office-enamel-notice.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707726/KW85c-old-post-office-enamel-notice_n2ue6u.jpg
 :figclass: photo-thumb
 
 The post box and its enamel notice. Photo from the forum thread.
@@ -76,9 +76,9 @@ the printout.
 
 ## Photograph by Ian Giles
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85d-old-post-office-post-box-ian-giles.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707770/KW85d-old-post-office-post-box-ian-giles_mwyfai.jpg
 :alt: Close-up of the red wooden post box with its slot and enamel notice, framed by ivy
-:target: https://res.cloudinary.com/monkton/image/upload/KW85d-old-post-office-post-box-ian-giles.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707770/KW85d-old-post-office-post-box-ian-giles_mwyfai.jpg
 :figclass: photo-thumb
 
 The post box. Photo: Ian Giles (labelled "Monkton by Ian Giles, close", with the handwritten note "The Old Post Office").

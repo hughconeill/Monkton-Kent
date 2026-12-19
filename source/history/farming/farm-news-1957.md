@@ -46,9 +46,9 @@ pints). Stuart also names the owner as Trevor WILLETT; the cutting has
 "T. Willett and Son".
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW55-gore-street-top-1957-cutting.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707743/KW55-gore-street-top-1957-cutting_uqw3ok.jpg
 :alt: The whole newspaper cutting about Gore Street Top
-:target: https://res.cloudinary.com/monkton/image/upload/KW55-gore-street-top-1957-cutting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707743/KW55-gore-street-top-1957-cutting_uqw3ok.jpg
 :figclass: photo-thumb
 
 The whole cutting as it is in Karen's archive (click to enlarge).
@@ -83,9 +83,9 @@ On the cutting, the weighing photograph overlaps the bottom-right corner of
 the plucking-shed photograph, so that corner is blank in the plucking-shed
 picture here.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW53-turkey-plucking-1957-cutting.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707747/KW53-turkey-plucking-1957-cutting_sxskne.jpg
 :alt: The whole newspaper cutting with the two turkey-plucking photographs
-:target: https://res.cloudinary.com/monkton/image/upload/KW53-turkey-plucking-1957-cutting.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707747/KW53-turkey-plucking-1957-cutting_sxskne.jpg
 :figclass: photo-thumb
 
 The whole cutting as it is in Karen's archive (click to enlarge).
@@ -96,9 +96,9 @@ The whole cutting as it is in Karen's archive (click to enlarge).
 *Newspaper cutting: one photograph with a caption. The year is a handwritten
 note on the page; the newspaper and headline aren't on the cutting.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW54-thanet-down-rams-1957.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
 :alt: A man trimming a ram's feet beside a hurdle pen of sheep on the marshes, with a sheepdog lying nearby
-:target: https://res.cloudinary.com/monkton/image/upload/KW54-thanet-down-rams-1957.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
 :figclass: photo-thumb
 
 These Thanet Down rams cast anxious looks at Mr. J. W. Smith, of Monkton Court Farm, as he trims their feet on Sarre Marshes in preparation for market. The shepherd's dog keeps a watchful eye on the flock, whose strain originated on the farm some 40 years ago. [Sunbeam photo.
