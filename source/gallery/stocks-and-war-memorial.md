@@ -1,6 +1,6 @@
 # Stocks & War Memorial
 
-The village stocks and the war memorial, which stand together just outside the churchyard walls. Back to the main [Gallery](../gallery.md).
+The village stocks and the war memorial, which stand together just outside the churchyard walls. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -54,6 +54,78 @@ The Stocks, Monkton. Tinted drawing by Frederick Adcock.
 ```
 ^^^
 Monkton village stocks, standing outside the churchyard walls. See Michael David Mirams's {doc}`Monkton Village </history/other-articles/monkton-village>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW08a-stocks-two-men.jpg
+:alt: Two men sitting in the stocks in front of a wall
+:target: https://res.cloudinary.com/monkton/image/upload/KW08a-stocks-two-men.jpg
+```
+^^^
+Two men sitting in the stocks. Sepia postcard, "The Stocks at Monkton".
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW08b-stocks-overgrown-maidstone-museum.jpg
+:alt: The stocks among long grass and weeds
+:target: https://res.cloudinary.com/monkton/image/upload/KW08b-stocks-overgrown-maidstone-museum.jpg
+```
+^^^
+Close-up of the stocks, overgrown. Copyright Maidstone Museum.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW08c-old-stocks-postcard-1931.jpg
+:alt: Dark postcard of the stocks under trees
+:target: https://res.cloudinary.com/monkton/image/upload/KW08c-old-stocks-postcard-1931.jpg
+```
+^^^
+"The Old Stocks, Monkton". Postcard dated 16-Jul-1931, sent by Belinda on holiday in Minster.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW08d-stocks-framed-postcard-1910.jpg
+:alt: Postcard with a printed frame showing a man sitting in the stocks
+:target: https://res.cloudinary.com/monkton/image/upload/KW08d-stocks-framed-postcard-1910.jpg
+```
+^^^
+The Stocks, Monkton: one man sitting in the stocks. Postcard dated 6-Oct-1910, from May to Harry.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW09a-stocks-overgrown-maidstone-museum-2.jpg
+:alt: The stocks among long grass, from another angle
+:target: https://res.cloudinary.com/monkton/image/upload/KW09a-stocks-overgrown-maidstone-museum-2.jpg
+```
+^^^
+The stocks, overgrown, from a different angle. Copyright Maidstone Museum.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW09b-stocks-good-old-annual.jpg
+:alt: A group of men in matching outfits and boaters around the stocks, with a banjo and accordion
+:target: https://res.cloudinary.com/monkton/image/upload/KW09b-stocks-good-old-annual.jpg
+```
+^^^
+"Ye Olde Stocks at Monkton – The Good Old Annual": a group in matching outfits, with a banjo and an accordion, around the stocks.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW11-stocks-church-wall-sepia.jpg
+:alt: The stocks in front of the churchyard wall, with the church tower behind
+:target: https://res.cloudinary.com/monkton/image/upload/KW11-stocks-church-wall-sepia.jpg
+```
+^^^
+The Stocks, Monkton: the stocks overgrown, with the church wall and tower behind. Sepia postcard.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW12c-stocks-workman-1911.jpg
+:alt: Faded postcard of a workman sitting in the stocks
+:target: https://res.cloudinary.com/monkton/image/upload/KW12c-stocks-workman-1911.jpg
+```
+^^^
+The Stocks, Monkton: a workman in the stocks with his lunchbox. Faded sepia postcard dated 4-Nov-1911 (contrast lifted to bring out the picture).
 :::
 
 ::::

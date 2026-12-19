@@ -1,13 +1,13 @@
-# Fete and Flower Show, 1963–1965
+# Fetes and Flower Show, 1963–1969
 
-**Two newspaper cuttings**
+**Three newspaper cuttings**
 
-Two local-paper cuttings from the 1960s, transcribed as printed. Neither shows
+Three local-paper cuttings from the 1960s, transcribed as printed. None shows
 the newspaper's name or date; the year is a handwritten note on each. The
 numbers after the captions are the newspaper's own photograph reference
-numbers. In the scans of the photographs, the newspaper's dot-screen pattern
-has been filtered out and the contrast lifted slightly; nothing has been
-added.
+numbers. In the scans of the photographs, the contrast has been lifted
+slightly (and, on the first two, the newspaper's dot-screen pattern filtered
+out); nothing has been added.
 
 ## Six chosen for Minster Queen final, 1963
 
@@ -61,6 +61,26 @@ The cutting doesn't say who Mr. Michael Smith was. Stuart's list of
 [Parish Council Chairmen](../stuarts-research/parish-council-chairmen.md) has a
 Michael Jeffrey Smith of Monkton Court as chairman in 1976, so it may be the
 same family, but that isn't confirmed.
+
+## Fete Time, 1969
+
+*Newspaper cutting: one photograph with the heading "FETE TIME" and a
+caption. The year 1969 is a handwritten note on the cutting.*
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW44-fete-time-1969.jpg
+:alt: Guests seated on chairs on a lawn at a fete, with children in fancy dress and a vintage car behind them
+:target: https://res.cloudinary.com/monkton/image/upload/KW44-fete-time-1969.jpg
+:figclass: photo-thumb
+
+The opening of the fete at Monkton Court Farm, 1969. C.9710
+```
+
+The Isle of Thanet Gazette Bimbo Club was there when Mrs. F. J. Cornford
+opened a fete at Monkton Court Farm, Monkton, on Wednesday. C.9710
+
+The caption doesn't name anyone else in the picture. Karen Wolstenhulme's
+notes identify some of the seated guests as the Rev. Gower-Smith and Major
+Hedley.
 
 ## Credits
 

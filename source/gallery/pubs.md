@@ -1,6 +1,6 @@
 # Pubs
 
-Monkton's pubs: the New Inn (now the White Stag) and the former Royal Exchange coaching inn. Back to the main [Gallery](../gallery.md).
+Monkton's pubs: the New Inn (now the White Stag) and the former Royal Exchange coaching inn. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -81,6 +81,42 @@ The “Royal Exchange”, a former coaching inn (old photograph). See {doc}`Zone
 ```
 ^^^
 The former 'Royal Exchange Inn' at Monkton, an old staging post. See Michael David Mirams's {doc}`Monkton Village </history/other-articles/monkton-village>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW21a-white-stag-1990.jpg
+:alt: The White Stag pub from the front, with a car parked outside
+:target: https://res.cloudinary.com/monkton/image/upload/KW21a-white-stag-1990.jpg
+```
+^^^
+The White Stag, 1990.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW21b-white-stag-1990-2.jpg
+:alt: The White Stag pub from across the road
+:target: https://res.cloudinary.com/monkton/image/upload/KW21b-white-stag-1990-2.jpg
+```
+^^^
+The White Stag, 1990.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW21c-white-stag-painting.jpg
+:alt: Painting of the front of the White Stag
+:target: https://res.cloudinary.com/monkton/image/upload/KW21c-white-stag-painting.jpg
+```
+^^^
+A painting of the White Stag, Monkton (photograph of the painting, probably around 1990).
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW19c-white-stag-pub-sign.jpg
+:alt: The White Stag pub sign: a white stag on a black panel
+:target: https://res.cloudinary.com/monkton/image/upload/KW19c-white-stag-pub-sign.jpg
+```
+^^^
+The White Stag pub sign.
 :::
 
 ::::

@@ -1,6 +1,6 @@
 # Farming & Hops
 
-Photographs of farming around Monkton: haystacks, Terry Marsh's combines and tractors, the hop harvest at Walters Hall Farm (including the hop-picking machine of 1964), a record-breaking cow and turkey plucking in 1957. Back to the main [Gallery](../gallery.md).
+Photographs of farming around Monkton: haystacks, Terry Marsh's combines and tractors, the hop harvest at Walters Hall Farm (including the hop-picking machine of 1964), a record-breaking cow and turkey plucking in 1957. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -216,6 +216,33 @@ Turkey plucking in a shed on a Monkton farm, 1957. See {doc}`Farm News from 1957
 ```
 ^^^
 Mrs. I. Bing watches as a turkey tops the 30-lb. mark, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW35a-parsonage-farm-aerial.jpg
+:alt: Aerial colour photograph of Parsonage Farm, its buildings and oast houses
+:target: https://res.cloudinary.com/monkton/image/upload/KW35a-parsonage-farm-aerial.jpg
+```
+^^^
+Aerial view of Parsonage Farm and its oast houses.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW42a-oast-houses-walters-hall-frith.jpg
+:alt: Two oast houses beside a lane
+:target: https://res.cloudinary.com/monkton/image/upload/KW42a-oast-houses-walters-hall-frith.jpg
+```
+^^^
+Oast House, Monkton (the Walters Hall oasts). Frith's postcard.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW42b-oast-houses-walters-hall-115839.jpg
+:alt: An oast house beside a tree-lined lane
+:target: https://res.cloudinary.com/monkton/image/upload/KW42b-oast-houses-walters-hall-115839.jpg
+```
+^^^
+Oast houses, Monkton (the Walters Hall oasts). Postcard 115839.
 :::
 
 ::::

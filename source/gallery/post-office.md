@@ -1,6 +1,6 @@
 # Post Office
 
-Monkton's Village Shop and Post Office, and the Hornby model kit based on it. Back to the main [Gallery](../gallery.md).
+Monkton's Village Shop and Post Office, and the Hornby model kit based on it. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -63,6 +63,15 @@ The Hornby 00 gauge Country Post Office model kit, based on Monkton's Village Sh
 ```
 ^^^
 The Hornby 00 gauge Country Post Office model kit, based on Monkton's Village Shop and Post Office. See {doc}`Zone 2 </history/stuarts-research/centenary-walk/zone-2>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW19a-post-office-white-stag-1988.jpg
+:alt: Colour postcard of The Street with the post office and the White Stag
+:target: https://res.cloudinary.com/monkton/image/upload/KW19a-post-office-white-stag-1988.jpg
+```
+^^^
+Monkton Village Post Office and the White Stag, The Street. Colour postcard "exclusive to Monkton Village Stores", photo by A. R. Townsend, stamped 20-Feb-1988.
 :::
 
 ::::

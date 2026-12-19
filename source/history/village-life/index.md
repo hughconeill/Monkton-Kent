@@ -19,7 +19,8 @@ page).
 | | |
 |---|---|
 | [**The Monkton May Queen, 1950**](may-queen-1950.md) | More than 60 village children in fancy dress, the crowning of eleven-year-old Linda Court by the wife of the Bishop of Dover, maypole dancing, a choir burlesque with a crown of vegetables, and tea and a concert at the Village Hall. |
-| [**Fete and Flower Show, 1963–1965**](fete-and-flower-show.md) | The first heat of the Minster and Monkton Flower Show Beauty Queen contest in 1963, and the opening of the Monkton Church Fete at Monkton Court in 1965. |
+| [**Coronation Carnival, 1953**](coronation-1953.md) | Monkton's "Mayor and Corporation, plus the Mace Bearer" lead the village's carnival procession for the Coronation. |
+| [**Fetes and Flower Show, 1963–1969**](fete-and-flower-show.md) | The first heat of the Minster and Monkton Flower Show Beauty Queen contest in 1963, the opening of the Monkton Church Fete at Monkton Court in 1965, and a fete at Monkton Court Farm in 1969. |
 
 {.toc-heading}
 Table of Contents
@@ -28,5 +29,6 @@ Table of Contents
 :maxdepth: 1
 
 may-queen-1950
-fete-and-flower-show
+coronation-1953
+Fetes and Flower Show <fete-and-flower-show>
 ```

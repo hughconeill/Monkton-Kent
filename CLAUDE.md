@@ -178,6 +178,17 @@ without Sphinx warnings/errors and renders as expected.
   shared by:** Karen Wolstenhulme, from her archive…", as on
   `hopping-in-kent.md`), and `credits.md`'s Karen section lists what her
   archive has given — extend that list as more of her material goes up.
+  Karen's scans arrive as numbered files (`Karen_NN…`) plus
+  `Karen_inventory.docx`, whose Word-numbered list (count numbered
+  paragraphs only; an unnumbered paragraph after #4 belongs to #4) gives
+  each item's description — use it for captions. Her images are named
+  `KWNN<letter>-<slug>` (NN = inventory number, letter = sub-item), e.g.
+  `KW28b-monkton-pointer-horse-and-cart`. Images already on the site are
+  not re-added (e.g. #5's engravings, #10's Post Office and Monkton Village
+  115844, #14's Church & Stocks, #42's thatched-cottage card = the site's
+  "Monkton Street 1916"). Postcards that are just photos go in the gallery
+  folders; newspaper cuttings with text go in History (Village Life:
+  `coronation-1953.md`; the 1969 fete is on `fete-and-flower-show.md`).
 - `source/mailing-list.md` embeds a Brevo sign-up form as an `<iframe>` inside
   a ```` ```{raw} html ```` block (the iframe was chosen over Brevo's HTML embed so
   Brevo's CSS/JS can't clash with Furo, and form edits made in Brevo show up
@@ -231,7 +242,7 @@ without Sphinx warnings/errors and renders as expected.
   `Version_3`): `gallery.md` has a "Folders" grid of `:link:` cards (with an
   `:img-top:` thumbnail and a photo count — update the count when adding),
   then "Other photographs"; each folder is a page in `source/gallery/`
-  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials and Monkton in 2025), listed in
+  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials, Monkton Street in 2003 and Monkton in 2025; `streets-and-houses.md`: old postcards/photos of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute, the Seamark; `foxhunter-park.md`: postcards of Walters Hall Caravan Site / Foxhunter Park), listed in
   a hidden toctree at the bottom of `gallery.md`. New photos go in the
   matching folder page, or "Other photographs" if none fits. On folder
   pages, `{doc}` links in captions must be absolute (`/church/war-memorial`)

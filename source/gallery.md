@@ -19,7 +19,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1787689452/Stuart_Church_ff7yif.jpg
 :img-alt: St Mary Magdalene church today
 
-11 photographs, engravings and drawings of the church and churchyard.
+24 photographs, postcards, engravings and drawings of the church and churchyard.
 :::
 
 :::{grid-item-card} 🌾 Farming & Hops
@@ -28,7 +28,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796848916/Hop02-hop-alleys-monkton_aoctul.jpg
 :img-alt: An alley of hops at Monkton
 
-23 photographs of haystacks, combines and tractors, the hop harvest at Walters Hall Farm, and farm news from 1957.
+26 photographs of haystacks, combines and tractors, the hop harvest and oast houses at Walters Hall Farm, Parsonage Farm from the air, and farm news from 1957.
 :::
 
 :::{grid-item-card} 🍺 Pubs
@@ -37,7 +37,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1792342488/Ginger_NewInn_dmdiqx.png
 :img-alt: Ginger the cart horse in the New Inn, 1951
 
-8 photographs of the New Inn / White Stag and the Royal Exchange.
+12 photographs of the New Inn / White Stag and the Royal Exchange.
 :::
 
 :::{grid-item-card} 📮 Post Office
@@ -46,7 +46,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1786112649/Monkton_Post_Office_bofbhz.png
 :img-alt: The old post office
 
-6 photographs of the Village Shop and Post Office and its Hornby model.
+7 photographs of the Village Shop and Post Office and its Hornby model.
 :::
 
 :::{grid-item-card} 🕊️ Stocks & War Memorial
@@ -55,7 +55,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1793643622/War_Memorial_1_reduced_rc0tic.jpg
 :img-alt: Monkton war memorial
 
-5 photographs and drawings of the village stocks and the war memorial.
+13 photographs, postcards and drawings of the village stocks and the war memorial.
 :::
 
 :::{grid-item-card} ✈️ Aerial Views
@@ -64,7 +64,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1793644914/Monkton_aerial_2025_wq9mkc.jpg
 :img-alt: Aerial view of Monkton, 2025
 
-4 photographs of Monkton from the air, including Foxhunter Park and the village in 2025.
+5 photographs of Monkton from the air, including Foxhunter Park, Monkton Street in 2003 and the village in 2025.
 :::
 
 :::{grid-item-card} 🎉 Village Life
@@ -73,7 +73,25 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :img-alt: The Monkton May Queen and her attendants, 1950
 
-4 photographs of village occasions: the May Queen of 1950, a 1963 beauty contest and the 1965 Church Fete.
+6 photographs of village occasions: the May Queen of 1950, the 1953 Coronation carnival, a 1963 beauty contest and fetes in 1965 and 1969.
+:::
+
+:::{grid-item-card} 🏡 Streets & Houses
+:link: gallery/streets-and-houses
+:link-type: doc
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW28b-monkton-pointer-horse-and-cart.jpg
+:img-alt: Monkton, Thanet: a colour postcard of the street with a horse and cart
+
+17 postcards and photographs of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark.
+:::
+
+:::{grid-item-card} 🏕️ Foxhunter Park
+:link: gallery/foxhunter-park
+:link-type: doc
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW16c-walters-hall-caravan-site-14493.jpg
+:img-alt: Caravans among the trees at Walters Hall Caravan Site
+
+15 postcards of Walters Hall Caravan Site in the 1960s and the Foxhunter Park it became.
 :::
 
 ::::
@@ -191,6 +209,33 @@ Waggon Cottage, Monkton: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbe
 Inside Waggon Cottage: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbert Rumbold and Waggon Cottage <history/other-articles/gilbert-rumbold-waggon-cottage>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW04a-drake-and-fletcher-vigzol-advert.jpg
+:alt: Newspaper advertisement: Change to Vigzol for good, Drake & Fletcher, Monkton
+:target: https://res.cloudinary.com/monkton/image/upload/KW04a-drake-and-fletcher-vigzol-advert.jpg
+```
+^^^
+Newspaper advertisement for Drake & Fletcher Ltd of Monkton, near Ramsgate: "Change to Vigzol for good", the finest lubricant for cars and tractors.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW04b-drake-and-fletcher-advert.jpg
+:alt: Newspaper advertisement for Drake & Fletcher, Monkton, telephone Monkton 233
+:target: https://res.cloudinary.com/monkton/image/upload/KW04b-drake-and-fletcher-advert.jpg
+```
+^^^
+Newspaper advertisement for Drake & Fletcher Ltd (telephone Monkton 233): "complete service for Kent farmers" – repairs, servicing, engineering, sprayers and tractors.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW47-auction-particulars-1912.jpg
+:alt: Printed page of auction particulars with lots in Minster, Monkton Street and Church Row
+:target: https://res.cloudinary.com/monkton/image/upload/KW47-auction-particulars-1912.jpg
+```
+^^^
+Particulars from an auction booklet of freehold properties, 25-Apr-1912 (William Cole): a plantation in Minster, a carpenter's shop and cottages in Monkton Street, the six cottages of Church Row, Monkton, and Doorne's Cottages.
+:::
+
 ::::
 
 ```{toctree}
@@ -203,4 +248,6 @@ gallery/post-office
 gallery/stocks-and-war-memorial
 gallery/aerial-views
 gallery/village-life
+gallery/streets-and-houses
+gallery/foxhunter-park
 ```

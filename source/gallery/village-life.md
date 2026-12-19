@@ -1,6 +1,6 @@
 # Village Life
 
-Photographs of village occasions in Monkton: the May Queen of 1950, the 1963 Flower Show Beauty Queen contest and the 1965 Church Fete. Back to the main [Gallery](../gallery.md).
+Photographs of village occasions in Monkton: the May Queen of 1950, the Coronation carnival of 1953, the 1963 Flower Show Beauty Queen contest and the Church Fete and other fetes of 1965 and 1969. Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -35,7 +35,7 @@ Last year's May Queen arriving for the ceremony, 1950. Photo: Sunbeam Photo, Ltd
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694541/VL03-1963-beauty-queen-heat-six-chosen_mhgw2t.jpg
 ```
 ^^^
-The six winners of the first heat of the Minster and Monkton Flower Show Beauty Queen contest, 1963. See {doc}`Fete and Flower Show </history/village-life/fete-and-flower-show>`.
+The six winners of the first heat of the Minster and Monkton Flower Show Beauty Queen contest, 1963. See See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`..
 :::
 
 :::{grid-item-card}
@@ -44,7 +44,25 @@ The six winners of the first heat of the Minster and Monkton Flower Show Beauty 
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694555/VL04-1965-church-fete-moment-of-charm_jj6g0k.jpg
 ```
 ^^^
-Bouquets for the guests at the opening of the Monkton Church Fete at Monkton Court, 1965. See {doc}`Fete and Flower Show </history/village-life/fete-and-flower-show>`.
+Bouquets for the guests at the opening of the Monkton Church Fete at Monkton Court, 1965. See See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`..
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW45-coronation-carnival-1953.jpg
+:alt: Villagers in fancy dress in the carnival procession
+:target: https://res.cloudinary.com/monkton/image/upload/KW45-coronation-carnival-1953.jpg
+```
+^^^
+Monkton's "Mayor and Corporation, plus the Mace Bearer" lead the Coronation carnival procession, 1953. See {doc}`Coronation Carnival, 1953 </history/village-life/coronation-1953>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW44-fete-time-1969.jpg
+:alt: Guests seated on a lawn at a fete, with children in fancy dress behind
+:target: https://res.cloudinary.com/monkton/image/upload/KW44-fete-time-1969.jpg
+```
+^^^
+Mrs. F. J. Cornford opens a fete at Monkton Court Farm, with the Isle of Thanet Gazette Bimbo Club, 1969. See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`.
 :::
 
 ::::
