@@ -31,17 +31,17 @@ Jon Temple, ?-Jun-2005.
 
 Neither drawing is dated.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/WC01-waggon-cottage-exterior-rumbold.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
 :alt: Pen-and-ink drawing of the front of Waggon Cottage, with the date 1741 on the gable end, a signpost and a farm waggon beside the house
-:target: https://res.cloudinary.com/monkton/image/upload/WC01-waggon-cottage-exterior-rumbold.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
 :figclass: photo-thumb
 
 Waggon Cottage · Monkton · Kent: the frontage, with the date 1741 on the gable end, a "Waggon Cottage" signpost and a farm waggon beside the house. Signed *Gilbert Rumbold* (lower right).
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/WC02-waggon-cottage-interior-rumbold.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
 :alt: Pen-and-ink drawing of a beamed room with an inglenook fireplace, a cartwheel on the wall, a bentwood rocking chair and an armchair
-:target: https://res.cloudinary.com/monkton/image/upload/WC02-waggon-cottage-interior-rumbold.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
 :figclass: photo-thumb
 
 WAGGON COTTAGE · MONKTON · KENT: the beamed interior, with an inglenook fireplace, a cartwheel used as decoration, a bentwood rocking chair and an armchair. Signed *Gilbert Rumbold* (lower right).
@@ -50,3 +50,9 @@ WAGGON COTTAGE · MONKTON · KENT: the beamed interior, with an inglenook firepl
 Waggon Cottage appears elsewhere on the site as the home of Robin Tapsell,
 chairman of the Parish Council from 1999 (see Stuart's
 [Parish Council Chairmen](../stuarts-research/parish-council-chairmen.md)).
+
+## Credits
+
+- **Drawings:** Gilbert Rumbold
+- **Notes on the artist:** collated from emails from Peter Spenceley and Jon Temple
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

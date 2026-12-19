@@ -7,6 +7,8 @@ social life: the May Queen and maypole dancing, church fetes, flower-show
 beauty contests and other village occasions. More stories of village life
 are in Stuart's [Special Stories](../stuarts-research/special-stories.md) and
 Terry Marsh's [Monkton Memories](../terry-marshs-memories/monkton-memories/index.md).
+The cuttings so far come from Karen Wolstenhulme's archive of Monkton
+photographs, newspaper clippings and articles (see [Credits](../../credits.md)).
 
 If you have photographs or cuttings of village events, or can put names to
 people in these pictures, please get in touch (see the [About](../../about.md)

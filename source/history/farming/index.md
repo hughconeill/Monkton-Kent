@@ -15,6 +15,10 @@ Terry Marsh's series [A Farming Life](../terry-marshs-memories/farming-life/inde
 More farming photographs are in the [Farming & Hops](../../gallery/farming-and-hops.md)
 folder of the Gallery.
 
+The articles and newspaper cuttings in this section come from Karen
+Wolstenhulme's archive of Monkton photographs, newspaper clippings and
+articles (see [Credits](../../credits.md)).
+
 ## In this section
 
 | | |

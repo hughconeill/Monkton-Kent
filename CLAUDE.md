@@ -172,6 +172,12 @@ without Sphinx warnings/errors and renders as expected.
   disagrees with another page (e.g. Gore Street Top's milk yield vs
   Stuart's Special Stories), use a "Conflicting evidence" admonition.
   New cuttings on farming or village events go in these sections.
+  Version 4 is mainly material from Karen Wolstenhulme's archive (all the
+  Version 4 cuttings and the Rumbold drawings so far): each such page ends
+  with a `## Credits` bullet list (text/photographs, then "**Found and
+  shared by:** Karen Wolstenhulme, from her archive…", as on
+  `hopping-in-kent.md`), and `credits.md`'s Karen section lists what her
+  archive has given — extend that list as more of her material goes up.
 - `source/mailing-list.md` embeds a Brevo sign-up form as an `<iframe>` inside
   a ```` ```{raw} html ```` block (the iframe was chosen over Brevo's HTML embed so
   Brevo's CSS/JS can't clash with Furo, and form edits made in Brevo show up

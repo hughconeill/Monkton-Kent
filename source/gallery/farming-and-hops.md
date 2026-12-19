@@ -129,90 +129,90 @@ Ronald Harris (left), chief hop operator and Brian London, chief drier, prepare 
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop14-hand-picking-walters-hall-composite.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694556/Hop14-hand-picking-walters-hall-composite_v5rgxk.jpg
 :alt: A composite newspaper picture of hop pickers at work in the hop garden
-:target: https://res.cloudinary.com/monkton/image/upload/Hop14-hand-picking-walters-hall-composite.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694556/Hop14-hand-picking-walters-hall-composite_v5rgxk.jpg
 ```
 ^^^
 Hop picking by hand at Walters Hall Farm, before the hop-picking machine arrived in 1963 (newspaper composite picture). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop15-1956-susie-and-diane-rosecamp.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694540/Hop15-1956-susie-and-diane-rosecamp_ok4tub.jpg
 :alt: Susie, a large shaggy dog, sitting on a hop bin beside two-year-old Diane Rosecamp
-:target: https://res.cloudinary.com/monkton/image/upload/Hop15-1956-susie-and-diane-rosecamp.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop15-1956-susie-and-diane-rosecamp_ok4tub.jpg
 ```
 ^^^
 Susie keeps a watchful eye on two-year-old Diane Rosecamp, one of the youngest pickers, 28-Sep-1956. See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop09-1964-tractor-platform-cutting-bines.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694540/Hop09-1964-tractor-platform-cutting-bines_co3urx.jpg
 :alt: A man standing high on a platform among the hop bines, above a tractor
-:target: https://res.cloudinary.com/monkton/image/upload/Hop09-1964-tractor-platform-cutting-bines.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop09-1964-tractor-platform-cutting-bines_co3urx.jpg
 ```
 ^^^
 Cutting down the bines from a platform on a tractor, Walters Hall Farm, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop10-1964-oast-house-load-to-machine-shed.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694540/Hop10-1964-oast-house-load-to-machine-shed_emwnbx.jpg
 :alt: A tractor and trailer of hop bines passing an oast house
-:target: https://res.cloudinary.com/monkton/image/upload/Hop10-1964-oast-house-load-to-machine-shed.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop10-1964-oast-house-load-to-machine-shed_emwnbx.jpg
 ```
 ^^^
 A load of bines on its way to the machine shed, past the oast house, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop11-1964-attaching-bines-to-track-feeder.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694539/Hop11-1964-attaching-bines-to-track-feeder_hgi1eo.jpg
 :alt: Two men hanging hop bines on the moving track that feeds the machine
-:target: https://res.cloudinary.com/monkton/image/upload/Hop11-1964-attaching-bines-to-track-feeder.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Hop11-1964-attaching-bines-to-track-feeder_hgi1eo.jpg
 ```
 ^^^
 Attaching the bines to the moving track feeder of the hop-picking machine, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop12-1964-hop-stripper-in-operation.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694540/Hop12-1964-hop-stripper-in-operation_dutu8a.jpg
 :alt: The large hop-stripping machine at work inside the shed
-:target: https://res.cloudinary.com/monkton/image/upload/Hop12-1964-hop-stripper-in-operation.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop12-1964-hop-stripper-in-operation_dutu8a.jpg
 ```
 ^^^
 The huge hop-stripper in operation, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Hop13-1964-removing-leaf-and-stalk.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694555/Hop13-1964-removing-leaf-and-stalk_zmjkxf.jpg
 :alt: Workers leaning over a mass of picked hops, removing leaf and stalk by hand
-:target: https://res.cloudinary.com/monkton/image/upload/Hop13-1964-removing-leaf-and-stalk.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/Hop13-1964-removing-leaf-and-stalk_zmjkxf.jpg
 ```
 ^^^
 Workers remove any remaining leaf or stalk after the machine has stripped the hops, 1964. Photo: Bruce Seatle (Thanet Times). See {doc}`Hop Picking at Walters Hall Farm </history/farming/walters-hall-hops>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Farm01-1957-gore-street-top-heinrich-bartel.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/Farm01-1957-gore-street-top-heinrich-bartel_ijsems.jpg
 :alt: Herdsman Heinrich Bartel, in a white coat, beside the Guernsey cow Gore Street Top
-:target: https://res.cloudinary.com/monkton/image/upload/Farm01-1957-gore-street-top-heinrich-bartel.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/Farm01-1957-gore-street-top-heinrich-bartel_ijsems.jpg
 ```
 ^^^
 Herdsman Heinrich Bartel with Gore Street Top, the Gore Street Farm Guernsey that set a national one-day milk record, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Farm02-1957-turkey-plucking-shed.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694539/Farm02-1957-turkey-plucking-shed_qsueg3.jpg
 :alt: Women in a farm shed holding up plucked turkeys
-:target: https://res.cloudinary.com/monkton/image/upload/Farm02-1957-turkey-plucking-shed.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Farm02-1957-turkey-plucking-shed_qsueg3.jpg
 ```
 ^^^
 Turkey plucking in a shed on a Monkton farm, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Farm03-1957-mrs-bing-weighing-turkey.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694539/Farm03-1957-mrs-bing-weighing-turkey_tlumd7.jpg
 :alt: Mrs I. Bing looking up at a plucked turkey hanging from a spring scale
-:target: https://res.cloudinary.com/monkton/image/upload/Farm03-1957-mrs-bing-weighing-turkey.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Farm03-1957-mrs-bing-weighing-turkey_tlumd7.jpg
 ```
 ^^^
 Mrs. I. Bing watches as a turkey tops the 30-lb. mark, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.

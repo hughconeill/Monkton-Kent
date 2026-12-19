@@ -70,7 +70,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :::{grid-item-card} 🎉 Village Life
 :link: gallery/village-life
 :link-type: doc
-:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/VL01-1950-may-queen-and-attendants.jpg
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :img-alt: The Monkton May Queen and her attendants, 1950
 
 4 photographs of village occasions: the May Queen of 1950, a 1963 beauty contest and the 1965 Church Fete.
@@ -174,18 +174,18 @@ Remains of anti-tank rails located near Monkton recreation ground. Photo: Andy K
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/WC01-waggon-cottage-exterior-rumbold.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
 :alt: Pen-and-ink drawing of the front of Waggon Cottage, dated 1741 on the gable
-:target: https://res.cloudinary.com/monkton/image/upload/WC01-waggon-cottage-exterior-rumbold.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
 ```
 ^^^
 Waggon Cottage, Monkton: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbert Rumbold and Waggon Cottage <history/other-articles/gilbert-rumbold-waggon-cottage>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/WC02-waggon-cottage-interior-rumbold.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
 :alt: Pen-and-ink drawing of the beamed interior of Waggon Cottage with an inglenook fireplace
-:target: https://res.cloudinary.com/monkton/image/upload/WC02-waggon-cottage-interior-rumbold.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
 ```
 ^^^
 Inside Waggon Cottage: pen-and-ink drawing by Gilbert Rumbold. See {doc}`Gilbert Rumbold and Waggon Cottage <history/other-articles/gilbert-rumbold-waggon-cottage>`.

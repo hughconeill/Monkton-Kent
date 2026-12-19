@@ -14,9 +14,9 @@ added.
 *Newspaper cutting. Handwritten notes on the page: "1963" and "1963 Minster
 Monkton Flower Show".*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/VL03-1963-beauty-queen-heat-six-chosen.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694541/VL03-1963-beauty-queen-heat-six-chosen_mhgw2t.jpg
 :alt: Six smiling young women in 1960s dresses standing in a row, arm in arm
-:target: https://res.cloudinary.com/monkton/image/upload/VL03-1963-beauty-queen-heat-six-chosen.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/VL03-1963-beauty-queen-heat-six-chosen_mhgw2t.jpg
 :figclass: photo-thumb
 
 Six pretty girls who were the winners of the first heat of Minster and Monkton Flower Show Beauty Queen contest held in Minster Parish Hall on Saturday. They are (left to right) Pamela Taylor, Valerie Baker, Pamela Fright, Maureen Razzell, Maureen Harding and Heather Bowles. B.381
@@ -44,9 +44,9 @@ be staged at Minster Parish Hall on 22 June.
 *Newspaper cutting: one photograph with a caption, which is printed inside
 the bottom-right corner of the photograph.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/VL04-1965-church-fete-moment-of-charm.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694555/VL04-1965-church-fete-moment-of-charm_jj6g0k.jpg
 :alt: Two small girls and a small boy holding bouquets, with two women bending down to take them, in a garden
-:target: https://res.cloudinary.com/monkton/image/upload/VL04-1965-church-fete-moment-of-charm.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/VL04-1965-church-fete-moment-of-charm_jj6g0k.jpg
 :figclass: photo-thumb
 
 Angela Lane, Joanna Smith and Kevin Christian present bouquets at the opening of the Monkton Church Fete, 1965. B.6699
@@ -61,3 +61,8 @@ The cutting doesn't say who Mr. Michael Smith was. Stuart's list of
 [Parish Council Chairmen](../stuarts-research/parish-council-chairmen.md) has a
 Michael Jeffrey Smith of Monkton Court as chairman in 1976, so it may be the
 same family, but that isn't confirmed.
+
+## Credits
+
+- **Text and photographs:** newspaper cuttings (newspaper names and dates not shown)
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

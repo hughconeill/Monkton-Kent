@@ -21,9 +21,9 @@ been added.
 printed at the top of the cutting; the newspaper's name and a headline aren't
 on it.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop15-1956-susie-and-diane-rosecamp.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694540/Hop15-1956-susie-and-diane-rosecamp_ok4tub.jpg
 :alt: Susie, a large shaggy dog, sitting on a hop bin beside two-year-old Diane Rosecamp
-:target: https://res.cloudinary.com/monkton/image/upload/Hop15-1956-susie-and-diane-rosecamp.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop15-1956-susie-and-diane-rosecamp_ok4tub.jpg
 :figclass: photo-thumb
 
 Susie keeps a watchful eye on one of the youngest pickers, two-year-old Diane Rosecamp, who has been helping her grandmother, Mrs. H. Rammelt, of Delham Cottages, Monkton. \[G.3598.
@@ -39,9 +39,9 @@ cutting doesn't say so.
 cutting. From the text, it was printed before the hop-picking machine came
 to the farm in 1963 (see the 1964 article below).*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop14-hand-picking-walters-hall-composite.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694556/Hop14-hand-picking-walters-hall-composite_v5rgxk.jpg
 :alt: A composite newspaper picture of several scenes of hop pickers at work in the hop garden
-:target: https://res.cloudinary.com/monkton/image/upload/Hop14-hand-picking-walters-hall-composite.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694556/Hop14-hand-picking-walters-hall-composite_v5rgxk.jpg
 :figclass: photo-thumb
 
 A composite picture of scenes in the hop garden at Walters Hall Farm.
@@ -91,25 +91,25 @@ countryside is housed in a large shed at Walter's Hall Farm, Monkton.
 It is a hop-picking machine of Belgian make, which was installed on the farm
 last year.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop09-1964-tractor-platform-cutting-bines.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694540/Hop09-1964-tractor-platform-cutting-bines_co3urx.jpg
 :alt: A man standing high on a platform among the hop bines, above a tractor registered 998 KP
-:target: https://res.cloudinary.com/monkton/image/upload/Hop09-1964-tractor-platform-cutting-bines.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop09-1964-tractor-platform-cutting-bines_co3urx.jpg
 :figclass: photo-thumb
 
 On an elevated platform attached to a tractor, the bines are cut down and loaded for transport to the hop machine. B.4270 *Photo: Bruce Seatle.*
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop10-1964-oast-house-load-to-machine-shed.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694540/Hop10-1964-oast-house-load-to-machine-shed_emwnbx.jpg
 :alt: A tractor and trailer of hop bines passing an oast house
-:target: https://res.cloudinary.com/monkton/image/upload/Hop10-1964-oast-house-load-to-machine-shed.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop10-1964-oast-house-load-to-machine-shed_emwnbx.jpg
 :figclass: photo-thumb
 
 The oast-house makes a picturesque background as a load is taken to the machine shed. B.4273 *Photo: Bruce Seatle.*
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop11-1964-attaching-bines-to-track-feeder.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694539/Hop11-1964-attaching-bines-to-track-feeder_hgi1eo.jpg
 :alt: Two men hanging hop bines on the moving track that feeds the machine
-:target: https://res.cloudinary.com/monkton/image/upload/Hop11-1964-attaching-bines-to-track-feeder.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Hop11-1964-attaching-bines-to-track-feeder_hgi1eo.jpg
 :figclass: photo-thumb
 
 Attaching the bines to the moving track feeder. B.4272 *Photo: Bruce Seatle.*
@@ -139,17 +139,17 @@ into the rotary picking fingers. The bine continues out of the machine minus
 hops and leaves and is automatically dropped into a trailer ready for
 burning.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop12-1964-hop-stripper-in-operation.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694540/Hop12-1964-hop-stripper-in-operation_dutu8a.jpg
 :alt: The large hop-stripping machine at work inside the shed
-:target: https://res.cloudinary.com/monkton/image/upload/Hop12-1964-hop-stripper-in-operation.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/Hop12-1964-hop-stripper-in-operation_dutu8a.jpg
 :figclass: photo-thumb
 
 The huge hop-stripper in operation. B.4269 *Photo: Bruce Seatle.*
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Hop13-1964-removing-leaf-and-stalk.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694555/Hop13-1964-removing-leaf-and-stalk_zmjkxf.jpg
 :alt: Workers leaning over a mass of picked hops, removing leaf and stalk by hand
-:target: https://res.cloudinary.com/monkton/image/upload/Hop13-1964-removing-leaf-and-stalk.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/Hop13-1964-removing-leaf-and-stalk_zmjkxf.jpg
 :figclass: photo-thumb
 
 After the machine has stripped the hops from the bines, workers remove any remaining leaf or stalk. B.4721 *Photo: Bruce Seatle.*
@@ -170,3 +170,8 @@ for B.4271, since the others run from B.4269 to B.4273; it is left as
 printed. The tractor in the first photograph is a Massey Ferguson,
 registration 998 KP. Mr. W. Norris is probably the hop foreman Bill Norris
 pictured in [Hopping in Kent](hopping-in-kent.md).
+
+## Credits
+
+- **Text and photographs:** newspaper cuttings; the 1964 *Thanet Times* article by Allen Kingsland, photographs by Bruce Seatle (newspaper names and dates otherwise not shown on the cuttings)
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

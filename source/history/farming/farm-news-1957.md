@@ -13,9 +13,9 @@ contrast lifted slightly; nothing has been added.
 
 *Newspaper cutting. The headline isn't on the cutting.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Farm01-1957-gore-street-top-heinrich-bartel.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694541/Farm01-1957-gore-street-top-heinrich-bartel_ijsems.jpg
 :alt: Herdsman Heinrich Bartel, in a white coat, standing beside the Guernsey cow Gore Street Top
-:target: https://res.cloudinary.com/monkton/image/upload/Farm01-1957-gore-street-top-heinrich-bartel.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/Farm01-1957-gore-street-top-heinrich-bartel_ijsems.jpg
 :figclass: photo-thumb
 
 Herdsman Heinrich Bartel with Gore Street Top. \[G.4025
@@ -51,17 +51,17 @@ pints). Stuart also names the owner as Trevor WILLETT; the cutting has
 *Newspaper cutting: two photographs with a caption. The headline isn't on the
 cutting, and the caption doesn't name the farm.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Farm02-1957-turkey-plucking-shed.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694539/Farm02-1957-turkey-plucking-shed_qsueg3.jpg
 :alt: Women in a farm shed holding up plucked turkeys
-:target: https://res.cloudinary.com/monkton/image/upload/Farm02-1957-turkey-plucking-shed.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Farm02-1957-turkey-plucking-shed_qsueg3.jpg
 :figclass: photo-thumb
 
 Plucking turkeys in the shed. G.5785
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Farm03-1957-mrs-bing-weighing-turkey.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694539/Farm03-1957-mrs-bing-weighing-turkey_tlumd7.jpg
 :alt: Mrs I. Bing looking up at a plucked turkey hanging from a spring scale
-:target: https://res.cloudinary.com/monkton/image/upload/Farm03-1957-mrs-bing-weighing-turkey.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Farm03-1957-mrs-bing-weighing-turkey_tlumd7.jpg
 :figclass: photo-thumb
 
 Mrs. I. Bing weighing one of the birds. G.5786
@@ -74,3 +74,8 @@ pictures were taken at a plucking shed on a Monkton farm.
 On the cutting, the weighing photograph overlaps the bottom-right corner of
 the plucking-shed photograph, so that corner is blank in the plucking-shed
 picture here.
+
+## Credits
+
+- **Text and photographs:** newspaper cuttings (newspaper names and dates not shown)
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

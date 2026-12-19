@@ -9,17 +9,17 @@ Wolferston.*
 
 ## MONKTON MAY QUEEN
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/VL01-1950-may-queen-and-attendants.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :alt: The May Queen in white with her crown, surrounded by girl attendants in white dresses and flower wreaths, pages, a choirboy with a banner and the vicar
-:target: https://res.cloudinary.com/monkton/image/upload/VL01-1950-may-queen-and-attendants.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :figclass: photo-thumb
 
 The new Queen and her Attendants. *Photo: Sunbeam Photo, Ltd.*
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/VL02-1950-last-years-may-queen.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694540/VL02-1950-last-years-may-queen_uicvpj.jpg
 :alt: A girl in a long white dress with a long train walks across a garden, followed by attendants, watched by a seated crowd
-:target: https://res.cloudinary.com/monkton/image/upload/VL02-1950-last-years-may-queen.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694540/VL02-1950-last-years-may-queen_uicvpj.jpg
 :figclass: photo-thumb
 
 Last year's May Queen arriving for the ceremony. *Photo: Sunbeam Photo, Ltd.*
@@ -76,3 +76,9 @@ children's outing to the London Zoo.
 
 "Last year's May Queen" in the second photograph is presumably the retiring
 Queen, Janet Attwell, named in the report, but the caption doesn't name her.
+
+## Credits
+
+- **Text:** newspaper cutting (newspaper name and date not shown)
+- **Photographs:** Sunbeam Photo, Ltd.
+- **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))
