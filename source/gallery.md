@@ -109,7 +109,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 :img-alt: The 1881 Ordnance Survey map of Monkton
 
-6 old maps of Monkton, from the medieval map of Thanet to 1923.
+7 old maps of Monkton, from the medieval map of Thanet to 1923.
 :::
 
 ::::

@@ -197,7 +197,9 @@ without Sphinx warnings/errors and renders as expected.
   as "The whole cutting … (click to enlarge)". Village Life also has
   `monkton-1966.md` (Isle of Thanet Gazette feature), `focus-on-monkton-1970.md`
   (Thanet Times), `monkton-school.md` (1974–1991) and `village-news.md`
-  (1931, 1971, 1972 short cuttings) and `golden-jubilee-2002.md` (the
+  (1931, 1971, 1972 and 1987 short cuttings), `down-memory-lane.md`
+  (Monkton News census articles 1851–1901 and "An Ancient Highway"),
+  `silver-jubilee-1977.md` and `golden-jubilee-2002.md` (the
   Parish Council's 2002 booklet – its parish-information page and the
   contact names/addresses/phone numbers are deliberately left out for
   privacy); Farming's `farm-news-1957.md` has the
@@ -211,7 +213,8 @@ without Sphinx warnings/errors and renders as expected.
   `auction-1912.md` (transcribed 1912 auction particulars – Lot 2 is Delce
   Cottages/Old Post Office, Lot 3 Church Row), `old-post-office.md` (the
   rare post box), `seamark.md`, `historic-maps.md` (the medieval *Mappa
-  Thaneti Insule* of about 1414, then 1769–1881) and
+  Thaneti Insule* of about 1414, then 1769–1881, including an 1840s engraved
+  Isle of Thanet map) and
   `stocks-on-film-1937.md`. They link into the Centenary
   Mile Walk with `{ref}` to MyST targets placed before Stuart's headings
   (`(golden-point-farm)=`, `(mens-institute)=`, `(delce-cottages)=`,

@@ -39,7 +39,9 @@ docs-site/
     │   │   ├── monkton-1966.md         # Isle of Thanet Gazette feature, 1966
     │   │   ├── focus-on-monkton-1970.md # Thanet Times feature, 1970
     │   │   ├── monkton-school.md       # school cuttings/photos, 1974-1991
-    │   │   ├── village-news.md         # short cuttings, 1931-1972
+    │   │   ├── village-news.md         # short cuttings, 1931-1987
+    │   │   ├── down-memory-lane.md     # Monkton News census articles; Dun Street
+    │   │   ├── silver-jubilee-1977.md  # maypole dancing, Jubilee Committee letter
     │   │   └── golden-jubilee-2002.md  # Parish Council Jubilee booklet articles
     │   ├── houses-and-places/ # Photos/documents about particular houses:
     │   │   ├── index.md       #   section introduction + contents table
@@ -49,7 +51,7 @@ docs-site/
     │   │   ├── auction-1912.md         # 1912 auction particulars, transcribed
     │   │   ├── old-post-office.md      # the rare wooden post box
     │   │   ├── seamark.md
-    │   │   ├── historic-maps.md        # maps of c.1414, 1769, 1778, 1877, 1881
+    │   │   ├── historic-maps.md        # maps of c.1414, 1769, 1778, c.1846, 1877, 1881
     │   │   └── stocks-on-film-1937.md  # British Pathé film of the stocks
     │   ├── other-articles/    # One-off articles by other contributors:
     │   │   ├── index.md       #   section introduction + contents table

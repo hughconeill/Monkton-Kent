@@ -1,10 +1,10 @@
-# Village News, 1931–1972
+# Village News, 1931–1987
 
-**Three short newspaper cuttings**
+**Four short newspaper cuttings**
 
-Three short cuttings from Karen Wolstenhulme's archive, transcribed as
-printed. None shows its own date; the years are handwritten notes on the
-pages. The numbers after the captions are the newspaper's own photograph
+Four short cuttings from Karen Wolstenhulme's archive, transcribed as
+printed. Most don't show their own date; the years are handwritten notes on
+the pages. The numbers after the captions are the newspaper's own photograph
 reference numbers.
 
 ## Monkton news, 1931
@@ -97,6 +97,46 @@ The right-hand edge of the caption is torn off on the cutting; the missing
 letters have been filled in where the word is certain. Seamark Close is in
 Monkton (its postal town is Ramsgate), named after the Seamark – see
 {doc}`The Seamark </history/houses-and-places/seamark>`.
+
+## A new link road planned, 1987
+
+*A letter to the Monkton News (page 9, Letters to the Editor; issue date not
+shown) from a resident of Seamark Close, enclosing a cutting from the Thanet
+Extra of 22-May-1987. The letter isn't signed; the sender's house number is
+left out here.*
+
+> Dear Monkton News Team,
+>
+> I came across this story in the Thanet Extra dated 22nd May 1987. Yes, I
+> hoard!
+>
+> It may be of amusing interest if you are short on items for a future
+> publication. I believe this road should have been completed by 2002.
+
+### New Link Road Planned For 'Backwoods' Thanet
+
+The economic future of Thanet - one of the country's employment blackspots - has been given a major boost.
+
+The County Council has unveiled a multi-million pound scheme to 'drive' a vital new road link into the heart of the island.
+
+The project is to replace the narrow A253 Manston Road with an £11 million duel carriageway.
+
+If the scheme gets Government approval, the new highway will run from the Lord of the Manor on the outskirts of Ramsgate to the Monkton roundabout.
+
+Here, it will link up to the notoriously dangerous Thanet Way, which the Department of Transport has already agreed to 'dual' at a cost of £29 million.
+
+It will benefit both the expanding ferry complex at Ramsgate and teh £6 million civilian airport development at Manston, which was announced last week.
+
+County surveyor Mike Cottell described the road upgrading as "a logical and necessary extention to the Thanet Way improvements." He said the A253, alongside Manston airport, was "substandard in terms of width, alignment and construction." "For it to remain in this state when the A299 Thanet Way had been dualled; the Harbour access road constructed; and the Lord of the Manor junction improved, would be a nonsense."
+
+The new dual carriageway will roughly follow the line of the existing A253 until about half a mile before Cliffsend Village, where it will detour across Ministry of Defence land and emerge to link up at the Lord of the Manor.
+
+Ramsgate county Cllr Derrick Molock, who lives at Cliffsend, said: "I welcome the relief this scheme will give to Cliffsend. The stretch to be dualled is a particularly awkward part of the road network leading into Thanet, because it is winding, too narrow and frequently heavily congested. In view of all the expansion plans for our area, it is a natural extension of the Thanet Way into Ramsgate."
+
+Transcribed as printed, including "duel carriageway", "teh" and "extention".
+The dual carriageway past Monkton was built in 1995, when its construction
+uncovered part of the medieval Dun Street – see "An Ancient Highway" in
+{doc}`Down Memory Lane <down-memory-lane>`.
 
 ## Credits
 

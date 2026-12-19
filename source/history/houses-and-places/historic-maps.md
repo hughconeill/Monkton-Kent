@@ -3,8 +3,9 @@
 **Old maps showing Monkton over nearly 500 years**
 
 All from Karen Wolstenhulme's archive: a copy of a medieval map of Thanet,
-and four map extracts printed from two websites in 2003–05 (Kent County
-Council's *Here's History Kent* and old-maps.co.uk). Each of the four later maps shows the same long street running east–west along the
+an engraved map of the island from the 1840s, and four map extracts printed
+from two websites in 2003–05 (Kent County Council's *Here's History Kent*
+and old-maps.co.uk). Each of the four later maps shows the same long street running east–west along the
 edge of the higher ground, with the marshes and the River Stour to the south.
 Read in order, they show the village gaining a school, a chapel and a post
 office during the 1800s.
@@ -90,6 +91,33 @@ Hasted map, 1778, for Monkton, from Edward Hasted's *History and Topographical S
 **Names on the map:** Monkton, Court Lodge, [Gor]e Street, Hoo, Iden,
 Sheriffs Hope, Watch[ester], Marshes. The large letters across the map are
 part of a district name, too cut off to read in this extract.
+
+## The Isle of Thanet, about 1846–50
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW90d-isle-of-thanet-map-1840s.jpg
+:alt: An engraved 19th-century map of the Isle of Thanet with vignettes of Ramsgate Harbour and the North Foreland lighthouse
+:target: https://res.cloudinary.com/monkton/image/upload/KW90d-isle-of-thanet-map-1840s.jpg
+:figclass: photo-thumb
+
+*Isle of Thanet*, an engraved map of the mid-1800s, with the island's motto and vignettes of Ramsgate Harbour and the North Foreland lighthouse. Monkton is in the south-west, below St Nicholas. Click to enlarge.
+```
+
+A decorative engraved map of the whole island, of the kind published in
+county atlases in the 1830s–50s; the maker isn't shown on the copy. It shows
+the railway from Canterbury to Ramsgate, which opened in 1846, so it dates
+from about then or a little later. Under the title is the monkish rhyme in
+praise of Thanet, *Insula rotunda Tanatos, quam circuit unda, fertilis et
+munda, nulli est in orbe secunda* ("Thanet, a round island which the waves
+surround, fertile and clean, second to none in the world").
+
+**Names around Monkton:** Monkton, Monkton Court, Monkton Street, Gore
+Street, Hoo, Iden, Sherriffs Court, Mark F[arm], Plucks Gutter, the River
+Stour, Minster Level, and Sarr or Sarre. The road along the top of the
+village is labelled **"(Anciently Dun Strete)"** – the Dun Street of the
+medieval map above (see "An Ancient Highway" in
+{doc}`Down Memory Lane </history/village-life/down-memory-lane>`). The railway
+runs just south of the village, with no station at Monkton; the nearest is
+Minster.
 
 ## Ordnance Survey First Edition, 1877
 
