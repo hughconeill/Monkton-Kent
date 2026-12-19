@@ -146,4 +146,22 @@ Major E. Hedley, parish councillor and vicar's warden, 1966. See {doc}`Let's Tak
 Keith Irwin, manager of the caravan site, in the Foxhunter's Club, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW87c-jubilee-party-2002.jpg
+:alt: A large group of children and adults holding balloons in front of a marquee hung with Union flags
+:target: https://res.cloudinary.com/monkton/image/upload/KW87c-jubilee-party-2002.jpg
+```
+^^^
+The Golden Jubilee party on the Sports Field, June 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW87d-jubilee-party-cake-2002.jpg
+:alt: A group of women and a man cutting a cake under a striped awning
+:target: https://res.cloudinary.com/monkton/image/upload/KW87d-jubilee-party-cake-2002.jpg
+```
+^^^
+Cutting the cake at the Jubilee party, 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.
+:::
+
 ::::

@@ -83,7 +83,10 @@ Seamark Close, in Monkton, takes its name from it too.
 Stuart's Special Stories says the Seamark was demolished "about 1922", but the
 photograph in Karen's archive is dated 1923, and the forum thread shows it on
 the 1923 Ordnance Survey map (maps were often revised some years before they
-were printed, so the map alone doesn't show it was still standing).
+were printed, so the map alone doesn't show it was still standing). Monkton
+Parish Council's 2002 Golden Jubilee booklet gives "about 1926", and
+describes it as "a concrete and stone obelisk" rather than brick (see
+{doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`).
 ```
 
 **Sources:**

@@ -28,7 +28,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796848916/Hop02-hop-alleys-monkton_aoctul.jpg
 :img-alt: An alley of hops at Monkton
 
-30 photographs of haystacks, combines and tractors, the hop harvest and oast houses at Walters Hall Farm, Parsonage Farm from the air, farm news from 1957 and farmers of the 1960s.
+31 photographs of haystacks, combines and tractors, the hop harvest and oast houses at Walters Hall Farm, Parsonage Farm from the air, farm news from 1957 and farmers of the 1960s.
 :::
 
 :::{grid-item-card} 🍺 Pubs
@@ -37,7 +37,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1792342488/Ginger_NewInn_dmdiqx.png
 :img-alt: Ginger the cart horse in the New Inn, 1951
 
-13 photographs of the New Inn / White Stag and the Royal Exchange.
+14 photographs and drawings of the New Inn / White Stag and the Royal Exchange.
 :::
 
 :::{grid-item-card} 📮 Post Office
@@ -73,7 +73,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :img-alt: The Monkton May Queen and her attendants, 1950
 
-15 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966.
+17 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966, and the 2002 Golden Jubilee.
 :::
 
 :::{grid-item-card} 🏡 Streets & Houses
@@ -109,7 +109,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797707745/KW85i-map-ordnance-survey-1881_lbr37o.jpg
 :img-alt: The 1881 Ordnance Survey map of Monkton
 
-5 old maps of Monkton, from 1769 to 1923.
+6 old maps of Monkton, from the medieval map of Thanet to 1923.
 :::
 
 ::::

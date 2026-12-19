@@ -29,7 +29,8 @@ Markdown and lives in the `source/` folder.
   chairmen since 1894); a "Farming" section (W. A. Deighton's "Hopping
   in Kent" and old newspaper cuttings on hop picking and farm life); a
   "Village Life" section (newspaper cuttings on the May Queen, fetes,
-  flower shows, the village school and newspaper features on the village); a "Houses & Places" section (photographs and documents
+  flower shows, the village school, newspaper features on the village and the
+  2002 Golden Jubilee booklet); a "Houses & Places" section (photographs and documents
   about particular houses and places, old maps, the Seamark and the
   Old Post Office); an "Other Articles" section for one-off
   articles by other contributors (Andy Kershaw's history of Monkton's

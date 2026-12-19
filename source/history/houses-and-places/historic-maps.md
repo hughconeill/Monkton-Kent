@@ -1,16 +1,67 @@
-# Historic Maps, 1769–1881
+# Historic Maps, 1414–1881
 
-**Four map extracts showing Monkton over 110 years**
+**Old maps showing Monkton over nearly 500 years**
 
-Four map extracts from Karen Wolstenhulme's archive, printed from two
-websites in 2003–05: Kent County Council's *Here's History Kent* and
-old-maps.co.uk. Each shows the same long street running east–west along the
+All from Karen Wolstenhulme's archive: a copy of a medieval map of Thanet,
+and four map extracts printed from two websites in 2003–05 (Kent County
+Council's *Here's History Kent* and old-maps.co.uk). Each of the four later maps shows the same long street running east–west along the
 edge of the higher ground, with the marshes and the River Stour to the south.
 Read in order, they show the village gaining a school, a chapel and a post
 office during the 1800s.
 
 The names on each map are listed below each one; uncertain readings are
 marked (?) and letters that are cut off are in [ ].
+
+## The map of Thanet, about 1414
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW90b-mappa-thaneti-insule.jpg
+:alt: An old pictorial map of the Isle of Thanet, with each parish church drawn as a picture, the sea around it and a boat at the bottom
+:target: https://res.cloudinary.com/monkton/image/upload/KW90b-mappa-thaneti-insule.jpg
+:figclass: photo-thumb
+
+*Mappa Thaneti Insule* ("map of the Isle of Thanet"). Monkton – "Monketon" – is at the lower right, drawn as a square battlemented tower with two round openings, next to "Serreves Hope" (Sheriff's Hope). Click to enlarge.
+```
+
+The oldest map in Karen Wolstenhulme's collection is an engraved copy, marked
+"Pl. II" (from a book that hasn't been identified), of the medieval *Mappa
+Thaneti Insule*. The original is usually attributed to Thomas of Elmham, a
+monk of St Augustine's Abbey, Canterbury, who drew it for his history of the
+abbey in about 1414.
+
+The map is drawn with **east at the top** – *Oriens* at the top, *Occidens*
+(west) at the bottom, *Aquilo* (north) on the left and *Auster* (south) on the
+right – so Monkton, in the south-west of the island, is at the **lower
+right**, labelled **"Monketon."**, just above the Wantsum channel that then
+separated Thanet from the mainland. Sarre ("Særre") is at the bottom, with a
+ferry boat crossing the Wantsum.
+
+**The winding line** across the middle of the island is the course of
+Queen Domneva's deer. The story, retold in the 1966 Isle of Thanet Gazette
+feature, is that King Egbert promised her as much land for her abbey at
+Minster "as a deer could run in one course". The deer – drawn on the left,
+labelled *Cursus cerve* – runs from the north coast past "Wode cherche"
+(Woodchurch) and ends at "Serreves Hope", Sheriff's Hope near Monkton. The
+land to the south of it became Minster's.
+
+**The churches** are each drawn as a picture of a church tower, and no two
+are quite alike. Some have tall spires topped with crosses, like St John's
+(Margate), St Lawrence and Minster; some have stepped, pointed roofs, like St
+Peter's, Birchington and Woodchurch; and some – St Nicholas, St Giles at Sarre
+and Monkton – have flat, battlemented towers. In the bottom-left corner, on
+the far side of the Wantsum, are the two spires of Reculver. In a flat island
+surrounded by water, these distinctive outlines were the landmarks a sailor
+used to fix his position: Kent's Historic Environment Record names St
+Nicholas-at-Wade church and the Reculver towers as the bearings ships took
+alongside the Seamark, and Reculver's twin towers were later kept by Trinity
+House as a sea-mark (see {doc}`The Seamark <seamark>`).
+
+**Names on the map** (as they appear, from top to bottom): Sci Petri (St
+Peter's), Sci Iohannis (St John's, Margate), Salmestone, Sci Lauretii (St
+Lawrence), Stonore (Stonar), Wode cherche, Aldelond, Monstru … Pet et Pauli and
+Menstre (Minster, with notes on the founding of its abbey),
+LIBERT BARONIA, Kingesto, Berchington, Clyve, Plum sted banc, Omn Scorum (All
+Saints), Sci Nicholai (St Nicholas), Monketon, Dunstrete, Serreves Hope, Sci
+Egidii (St Giles, Sarre), Særre and Reculuere (Reculver).
 
 ## Andrews, Dury and Herbert, 1769
 

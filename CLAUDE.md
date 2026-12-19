@@ -197,7 +197,10 @@ without Sphinx warnings/errors and renders as expected.
   as "The whole cutting … (click to enlarge)". Village Life also has
   `monkton-1966.md` (Isle of Thanet Gazette feature), `focus-on-monkton-1970.md`
   (Thanet Times), `monkton-school.md` (1974–1991) and `village-news.md`
-  (1931, 1971, 1972 short cuttings); Farming's `farm-news-1957.md` has the
+  (1931, 1971, 1972 short cuttings) and `golden-jubilee-2002.md` (the
+  Parish Council's 2002 booklet – its parish-information page and the
+  contact names/addresses/phone numbers are deliberately left out for
+  privacy); Farming's `farm-news-1957.md` has the
   Thanet Down rams. Not reproduced, by decision: the two British Pathé
   "layout only" stocks stills (watermarked, need a licence – the
   stocks-on-film page links to the free film instead).
@@ -207,7 +210,8 @@ without Sphinx warnings/errors and renders as expected.
   `walters-hall-caravan-site.md` (the caravan-site postcards),
   `auction-1912.md` (transcribed 1912 auction particulars – Lot 2 is Delce
   Cottages/Old Post Office, Lot 3 Church Row), `old-post-office.md` (the
-  rare post box), `seamark.md`, `historic-maps.md` (1769–1881) and
+  rare post box), `seamark.md`, `historic-maps.md` (the medieval *Mappa
+  Thaneti Insule* of about 1414, then 1769–1881) and
   `stocks-on-film-1937.md`. They link into the Centenary
   Mile Walk with `{ref}` to MyST targets placed before Stuart's headings
   (`(golden-point-farm)=`, `(mens-institute)=`, `(delce-cottages)=`,
@@ -226,7 +230,8 @@ without Sphinx warnings/errors and renders as expected.
   archive.* Waggon Cottage is now Cherry Tree Cottage (user, Dec 2026) –
   noted in an "Update" box on zone 3 without merging Stuart's separate
   "Cherry Tree Cottage (?)" entry. Other Articles also has
-  `jonathon-cole-50-years.md` (Minster Matters, 2018 – the magazine spells
+  `royal-engineers-1940.md` (only the Monkton passage of a web memoir is
+  quoted), `jonathon-cole-50-years.md` (Minster Matters, 2018 – the magazine spells
   him "Jonathon", the rest of the site "Jonathan"; not harmonised) and
   `david-cawley-address.md` (author/date/place unknown, marked "Still to be
   confirmed"; `church/bells.md` links to it).

@@ -281,4 +281,13 @@ Trevor Willett of Monkton Pastures Farm, one of the biggest cattle farmers in Mo
 A horse and rider pass the oasthouses at Monkton, 1970. Thanet Times, photo Bruce Seatle. See {doc}`Focus on Monkton, 1970 </history/village-life/focus-on-monkton-1970>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW90-oast-house-c1960-frith.jpg
+:alt: Two oast houses with white cowls beside a lane
+:target: https://res.cloudinary.com/monkton/image/upload/KW90-oast-house-c1960-frith.jpg
+```
+^^^
+Monkton, Oast House, about 1960 (the Walters Hall oasts). Frith's photograph M257013.
+:::
+
 ::::
