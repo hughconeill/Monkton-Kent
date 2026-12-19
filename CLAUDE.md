@@ -215,6 +215,11 @@ without Sphinx warnings/errors and renders as expected.
   any page in the printable volumes — the converter only understands
   `{figure}`.
 
+- `temp/` (top level, git-ignored, created Dec 2026) is the drop folder where the
+  user puts incoming material (Word documents, scans, photos) for new pages. Read
+  from it, but never commit its contents or reference it from `source/` —
+  images used on the site go to Cloudinary or `source/_static/images/`.
+
 ## Editorial conventions (from `README.md` / `PROJECT-BRIEF.md`)
 
 - **Citations**: the project's original convention (from `PROJECT-BRIEF.md`) was a

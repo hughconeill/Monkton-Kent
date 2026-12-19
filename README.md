@@ -12,6 +12,7 @@ docs-site/
 ├── requirements.txt      # Python dependencies
 ├── Makefile / make.bat   # Build commands
 ├── scripts/              # build_book.py - the printable PDF volumes (see its README.md)
+├── temp/                 # git-ignored drop folder for incoming material (not published)
 └── source/
     ├── conf.py           # Sphinx configuration
     ├── index.md          # Home page
