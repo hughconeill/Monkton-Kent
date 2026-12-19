@@ -8,9 +8,9 @@ interest are transcribed below as printed, including the original spellings
 (for example "Fresian", "devided", "intered", "Hmpshire", "naively"); a few
 slips are noted in square brackets. The booklet's pages aren't numbered.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW87a-golden-jubilee-booklet-2002-cover.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797710394/KW87a-golden-jubilee-booklet-2002-cover_frvmlq.jpg
 :alt: Booklet cover with a crown in a laurel wreath, the number 50 and the words The Queen's Golden Jubilee
-:target: https://res.cloudinary.com/monkton/image/upload/KW87a-golden-jubilee-booklet-2002-cover.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710394/KW87a-golden-jubilee-booklet-2002-cover_frvmlq.jpg
 :figclass: photo-thumb
 
 The cover of the booklet.
@@ -93,9 +93,9 @@ These houses were built under the original Thanet Rural District Council whose o
 
 ## The Two Monkton Pubs
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW87b-royal-exchange-and-white-stag-drawings.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797710387/KW87b-royal-exchange-and-white-stag-drawings_qaa4hb.jpg
 :alt: Line drawings of the Royal Exchange, a cottage marked with a cross, and the White Stag pub
-:target: https://res.cloudinary.com/monkton/image/upload/KW87b-royal-exchange-and-white-stag-drawings.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710387/KW87b-royal-exchange-and-white-stag-drawings_qaa4hb.jpg
 :figclass: photo-thumb
 
 "The Two Monkton Pubs": drawings of the Royal Exchange (marked "X The Royal Exchange") and the White Stag, from the booklet.
@@ -216,17 +216,17 @@ It signified the end of a great day, in which most of the villagers of Monkton c
 
 God Save The Queen
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW87c-jubilee-party-2002.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797710388/KW87c-jubilee-party-2002_zmgwjb.jpg
 :alt: A large group of children and adults holding balloons in front of a marquee hung with Union flags
-:target: https://res.cloudinary.com/monkton/image/upload/KW87c-jubilee-party-2002.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710388/KW87c-jubilee-party-2002_zmgwjb.jpg
 :figclass: photo-thumb
 
 "June 10th 2002, Jubilee Day, Party Time, Monkton Sports Field." The date is as printed in the booklet; the article above gives the celebration as Tuesday 4 June.
 ```
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW87d-jubilee-party-cake-2002.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797710390/KW87d-jubilee-party-cake-2002_vriwmz.jpg
 :alt: A group of women and a man behind a table cutting a cake under a striped awning
-:target: https://res.cloudinary.com/monkton/image/upload/KW87d-jubilee-party-cake-2002.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710390/KW87d-jubilee-party-cake-2002_vriwmz.jpg
 :figclass: photo-thumb
 
 Cutting the cake at the Jubilee party, 2002.

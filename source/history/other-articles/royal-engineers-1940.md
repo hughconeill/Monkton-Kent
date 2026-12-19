@@ -28,9 +28,9 @@ when a German invasion was expected, the section moved on to the outskirts of
 Maidstone, and the memoir follows the company through the winter of 1940–41
 and on to Hythe and Hawkhurst.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW90c-spitfire-in-bombed-hangar-1940.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797710393/KW90c-spitfire-in-bombed-hangar-1940_fdx5ae.jpg
 :alt: A damaged Spitfire inside a wrecked hangar
-:target: https://res.cloudinary.com/monkton/image/upload/KW90c-spitfire-in-bombed-hangar-1940.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710393/KW90c-spitfire-in-bombed-hangar-1940_fdx5ae.jpg
 :figclass: photo-thumb
 
 A Spitfire in a bomb-damaged hangar, from the same web page. The page doesn't caption the photograph or say where it was taken, so it may be a general wartime picture rather than Manston.

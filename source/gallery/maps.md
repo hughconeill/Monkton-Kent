@@ -57,9 +57,9 @@ The Seamark's position on the 1923 Ordnance Survey map. See {doc}`The Seamark </
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW90b-mappa-thaneti-insule.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797710399/KW90b-mappa-thaneti-insule_jvy9uh.jpg
 :alt: An old pictorial map of the Isle of Thanet with each church drawn as a tower
-:target: https://res.cloudinary.com/monkton/image/upload/KW90b-mappa-thaneti-insule.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710399/KW90b-mappa-thaneti-insule_jvy9uh.jpg
 ```
 ^^^
 *Mappa Thaneti Insule*, the medieval map of Thanet (about 1414), engraved copy. Monkton ("Monketon") is the battlemented tower at the lower right. See {doc}`Historic Maps, 1414–1881 </history/houses-and-places/historic-maps>`.

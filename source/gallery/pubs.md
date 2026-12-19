@@ -129,9 +129,9 @@ The New Inn and cottages in Monkton Street, 1970. Thanet Times, photo Bruce Seat
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW87b-royal-exchange-and-white-stag-drawings.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797710387/KW87b-royal-exchange-and-white-stag-drawings_qaa4hb.jpg
 :alt: Line drawings of the Royal Exchange and the White Stag
-:target: https://res.cloudinary.com/monkton/image/upload/KW87b-royal-exchange-and-white-stag-drawings.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710387/KW87b-royal-exchange-and-white-stag-drawings_qaa4hb.jpg
 ```
 ^^^
 "The Two Monkton Pubs": drawings of the Royal Exchange and the White Stag, 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.

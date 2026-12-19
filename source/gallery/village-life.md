@@ -147,18 +147,18 @@ Keith Irwin, manager of the caravan site, in the Foxhunter's Club, 1966. See {do
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW87c-jubilee-party-2002.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797710388/KW87c-jubilee-party-2002_zmgwjb.jpg
 :alt: A large group of children and adults holding balloons in front of a marquee hung with Union flags
-:target: https://res.cloudinary.com/monkton/image/upload/KW87c-jubilee-party-2002.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710388/KW87c-jubilee-party-2002_zmgwjb.jpg
 ```
 ^^^
 The Golden Jubilee party on the Sports Field, June 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW87d-jubilee-party-cake-2002.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797710390/KW87d-jubilee-party-cake-2002_vriwmz.jpg
 :alt: A group of women and a man cutting a cake under a striped awning
-:target: https://res.cloudinary.com/monkton/image/upload/KW87d-jubilee-party-cake-2002.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710390/KW87d-jubilee-party-cake-2002_vriwmz.jpg
 ```
 ^^^
 Cutting the cake at the Jubilee party, 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.

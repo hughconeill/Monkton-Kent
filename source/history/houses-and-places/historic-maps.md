@@ -14,9 +14,9 @@ marked (?) and letters that are cut off are in [ ].
 
 ## The map of Thanet, about 1414
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW90b-mappa-thaneti-insule.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797710399/KW90b-mappa-thaneti-insule_jvy9uh.jpg
 :alt: An old pictorial map of the Isle of Thanet, with each parish church drawn as a picture, the sea around it and a boat at the bottom
-:target: https://res.cloudinary.com/monkton/image/upload/KW90b-mappa-thaneti-insule.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710399/KW90b-mappa-thaneti-insule_jvy9uh.jpg
 :figclass: photo-thumb
 
 *Mappa Thaneti Insule* ("map of the Isle of Thanet"). Monkton – "Monketon" – is at the lower right, drawn as a square battlemented tower with two round openings, next to "Serreves Hope" (Sheriff's Hope). Click to enlarge.
