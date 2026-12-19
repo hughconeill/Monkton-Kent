@@ -227,4 +227,13 @@ Monkton Church from the north-west, with many gravestones and scaffolding along 
 St Mary Magdalene, Monkton: drawing by Tony Coates, 2015.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63e-church-1966.jpg
+:alt: St Mary Magdalene Church behind its wall, with bare trees
+:target: https://res.cloudinary.com/monkton/image/upload/KW63e-church-1966.jpg
+```
+^^^
+The church in February 1966, just re-opened after repairs for death watch beetle. Isle of Thanet Gazette, photo Malcolm Sivier. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
 ::::

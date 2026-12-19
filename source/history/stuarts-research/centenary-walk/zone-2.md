@@ -99,7 +99,6 @@ Ginger the cart horse in the public bar of the New Inn, 1951.
 Landlord Mr H MILLS pours Ginger a pint, 26 October 1951.
 ```
 
-
 It later became the “White Stag” in the 1960’s, and briefly in recent times the “Olive Tree”, “the Stag”, and then “The New Stag” – and in 2026 it is presently closed. Originally a small beer house from after the Napoleonic Wars (1815). The Duke of Wellington’s Beer Act of 1830 enabled any householder, for just 2 guineas a year (£2 5p : – : a guinea=21 shillings), to retail only beer between 4am and 10pm. It was naively believed that these ‘Tom & Jerry’ shops would wean the social drinker from the rotgut of spirits to ‘wholesome’ beer. In practice tipplers became just as soaked on beer as they ever did on gin, and ‘beer shops’ acquired a reputation as disorderly houses. In 1872 it was formerly named “The New Inn”.
 
 The pub has belonged to a succession of breweries including Flints of Canterbury, Fremlins, and Shepherd Neame of Faversham.
@@ -143,6 +142,7 @@ The local constabulary, Ken JONES from Monkton, and Bob SMITH from Minster (name
 - ???1986 Mike HODGSON
 - **1994 Parish Council “Centenary Celebrations”** – A.J. Martin.
 
+(forge)=
 ## Left: “Forge” / ‘Smithy’ (demolished)
 
 In the present car park of “The White Stag” pub, on the right-hand side, old photographs show that here was the site of the ‘Smithy’, where Fred Harrison in the 1950’s was the renowned farrier and blacksmith – a very important person in an agricultural village where horses were kept for ploughing, leisure riding, pulling carts, and transport to nearby towns. Farm and cart tracks came before the tarmac roads we experience today.
@@ -150,6 +150,14 @@ In the present car park of “The White Stag” pub, on the right-hand side, old
 Albert BURTON operated the “Forge” with the help of various good tradesmen e.g. Mssr McNALLY, father & son; Ted BINGHAM; J. APPLETON; and Fred HARRISON.
 
 In a 1966 Isle of Thanet newspaper article on Monkton, Fred HARRISON says : “I still shoe about 40 horses a month, although these are now mainly riding horses as opposed to the old-fashioned cart-horses”.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63j-fred-harrison-blacksmith-1966.jpg
+:alt: A blacksmith holding up a grey horse's hoof to shoe it
+:target: https://res.cloudinary.com/monkton/image/upload/KW63j-fred-harrison-blacksmith-1966.jpg
+:figclass: photo-thumb
+
+Fred Harrison shoeing a 15-year-old grey cart-horse at his forge, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 When Drake & Fletcher built their engineering business opposite the pub and smithy, a smithy was built at the rear of their premises, and the original smithy demolished in favour of the pub car park you see now.
 
@@ -197,7 +205,6 @@ Monkton Post Office (Frith’s postcard).
 The Shop & Post Office, right, next to the New Inn.
 ```
 
-
 Shop first mentioned in the 1881 census, run by grocer and master baker John LAMB. In 1882 Kelly Directory John LAMB is listed as Post Office receiver. John LAMB was the 1st Parish Council chairman from 1894-99. He died in 1900, is buried in the Monkton churchyard, and he has a plaque in the Methodist Chapel for his service.
 
 When Percy JARVIS shouted at some robbers in his Shop one time, it was heard in the pub next door, and they all came out running to catch the thief!
@@ -239,7 +246,6 @@ The Hornby model – back.
 
 The Hornby model. More views in the [Gallery](../../../gallery.md).
 ```
-
 
 - **1881 census** – John LAMB.
 - **1882 Kelly’s Directory** – John LAMB – Post Office receiver.
@@ -306,7 +312,6 @@ The mystery house – rear view.
 
 Aerial view looking south, showing the mystery house (date unknown).
 ```
-
 
 ## Left: #1 “Walters Hall Cottages”
 
@@ -415,7 +420,6 @@ Foxhunter Park from the air, looking north (date unknown).
 
 Foxhunter Park with caravans and tents (date unknown).
 ```
-
 
 When the caravan site was started in the early 1950’s by Harry RADCLIFFE, the first caravan to be installed there was by Mrs FORD, whose late husband was the Postmaster General of Peru! During the years after WW2, caravan parks met a growing demand for cheaper holidays and were very popular.
 

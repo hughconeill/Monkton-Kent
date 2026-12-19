@@ -15,6 +15,8 @@ published here, has moved to the new [Farming](../farming/index.md) section.
 | [**Monkton Village in Thanet and Its Wartime Military History**](monkton-and-the-war.md) | Andy Kershaw on Monkton's defences in the Second World War: the Home Guard platoon, trenches, pillboxes and anti-tank rails, the bombing decoy site, and the secret auxiliary unit codenamed "Gherkin". |
 | [**Monkton Village**](monkton-village.md) | Michael David Mirams on the village's history, from its founding as a monks' farmstead in 961 and the Domesday survey to the church, the stocks, the old houses and the 'Royal Exchange' coaching inn. (From a book chapter – details of the book to be confirmed.) |
 | [**Gilbert Rumbold and Waggon Cottage**](gilbert-rumbold-waggon-cottage.md) | Two pen-and-ink drawings of Waggon Cottage (dated 1741 on its gable) by Gilbert Rumbold, illustrator of the *Savoy Cocktail Book*, with a school friend's memories of the artist in his Broadstairs days. |
+| [**Jonathon Cole: 50 Years at W.S. Cole & Son**](jonathon-cole-50-years.md) | Jonathon Cole looks back on fifty years in the Monkton family firm of builders and undertakers (from *Minster Matters*, 2018). |
+| [**An Address for David Cawley**](david-cawley-address.md) | A tribute to the Reverend David Cawley, priest, church historian and bell-ringer, who found the bells that made Monkton's ring of six. |
 
 {.toc-heading}
 Table of Contents
@@ -25,4 +27,6 @@ Table of Contents
 Monkton and the War <monkton-and-the-war>
 monkton-village
 Rumbold's Waggon Cottage <gilbert-rumbold-waggon-cottage>
+Jonathon Cole: 50 Years <jonathon-cole-50-years>
+Address for David Cawley <david-cawley-address>
 ```

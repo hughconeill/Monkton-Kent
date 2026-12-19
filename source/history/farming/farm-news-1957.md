@@ -1,9 +1,9 @@
 # Farm News from 1957
 
-**Two newspaper cuttings**
+**Three newspaper cuttings**
 
-Two stories from Monkton farms that made the local paper in 1957. They are
-transcribed as printed. Neither cutting shows the newspaper's name or date;
+Three stories from Monkton farms that made the local paper in 1957. They are
+transcribed as printed. None of the cuttings shows the newspaper's name or date;
 the year is a handwritten note on each. The numbers after the captions are
 the newspaper's own photograph reference numbers. In the scans of the
 photographs, the newspaper's dot-screen pattern has been filtered out and the
@@ -46,6 +46,14 @@ pints). Stuart also names the owner as Trevor WILLETT; the cutting has
 "T. Willett and Son".
 ```
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW55-gore-street-top-1957-cutting.jpg
+:alt: The whole newspaper cutting about Gore Street Top
+:target: https://res.cloudinary.com/monkton/image/upload/KW55-gore-street-top-1957-cutting.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive (click to enlarge).
+```
+
 ## Turkey plucking
 
 *Newspaper cutting: two photographs with a caption. The headline isn't on the
@@ -75,7 +83,35 @@ On the cutting, the weighing photograph overlaps the bottom-right corner of
 the plucking-shed photograph, so that corner is blank in the plucking-shed
 picture here.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW53-turkey-plucking-1957-cutting.jpg
+:alt: The whole newspaper cutting with the two turkey-plucking photographs
+:target: https://res.cloudinary.com/monkton/image/upload/KW53-turkey-plucking-1957-cutting.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive (click to enlarge).
+```
+
+## Thanet Down rams on Sarre Marshes
+
+*Newspaper cutting: one photograph with a caption. The year is a handwritten
+note on the page; the newspaper and headline aren't on the cutting.*
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW54-thanet-down-rams-1957.jpg
+:alt: A man trimming a ram's feet beside a hurdle pen of sheep on the marshes, with a sheepdog lying nearby
+:target: https://res.cloudinary.com/monkton/image/upload/KW54-thanet-down-rams-1957.jpg
+:figclass: photo-thumb
+
+These Thanet Down rams cast anxious looks at Mr. J. W. Smith, of Monkton Court Farm, as he trims their feet on Sarre Marshes in preparation for market. The shepherd's dog keeps a watchful eye on the flock, whose strain originated on the farm some 40 years ago. [Sunbeam photo.
+```
+
+The Thanet Down was the breed Monkton Court Farm developed: Bernard Cole and
+Ted Norris both remembered its flock of Thanet Down sheep (see Stuart's
+{ref}`Centenary Mile Walk <monkton-court-farm>`). If the strain began "some
+40 years" before 1957, that is about 1917; a guide to Thanet farms in Karen's
+archive lists J. W. Smith at Monkton Court Farm in 1929 and 1967. In the scan, the contrast has been lifted slightly; nothing
+has been added.
+
 ## Credits
 
-- **Text and photographs:** newspaper cuttings (newspaper names and dates not shown)
+- **Text and photographs:** newspaper cuttings (newspaper names and dates not shown); the rams photograph by Sunbeam Photo, Ltd
 - **Found and shared by:** Karen Wolstenhulme, from her archive of Monkton photographs, newspaper clippings and articles (see [Credits](../../credits.md))

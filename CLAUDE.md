@@ -189,25 +189,47 @@ without Sphinx warnings/errors and renders as expected.
   "Monkton Street 1916"). Postcards that are just photos go in the gallery
   folders; newspaper cuttings with text go in History (Village Life:
   `coronation-1953.md`; the 1969 fete is on `fete-and-flower-show.md`).
+  Later batches arrived pre-processed (the user transcribed them with Claude
+  desktop): a `.md` per item plus already-cropped/cleaned photos, and
+  "Original - …" full scans of each cutting. Use the `.md` text (adapting
+  it to the conventions here) and the cleaned photos; the originals go up as
+  `KWNN-…-cutting` / `-page` images shown at the end of each cutting's section
+  as "The whole cutting … (click to enlarge)". Village Life also has
+  `monkton-1966.md` (Isle of Thanet Gazette feature), `focus-on-monkton-1970.md`
+  (Thanet Times), `monkton-school.md` (1974–1991) and `village-news.md`
+  (1931, 1971, 1972 short cuttings); Farming's `farm-news-1957.md` has the
+  Thanet Down rams. Not reproduced, by decision: the two British Pathé
+  "layout only" stocks stills (watermarked, need a licence – the
+  stocks-on-film page links to the free film instead).
 - `source/history/houses-and-places/` ("Houses & Places", Version 4) holds
   pages about particular houses/places built from Karen's photos and
   documents: `golden-point-farm.md`, `mens-institute.md`,
-  `walters-hall-caravan-site.md` (the caravan-site postcards) and
+  `walters-hall-caravan-site.md` (the caravan-site postcards),
   `auction-1912.md` (transcribed 1912 auction particulars – Lot 2 is Delce
-  Cottages/Old Post Office, Lot 3 Church Row). They link into the Centenary
+  Cottages/Old Post Office, Lot 3 Church Row), `old-post-office.md` (the
+  rare post box), `seamark.md`, `historic-maps.md` (1769–1881) and
+  `stocks-on-film-1937.md`. They link into the Centenary
   Mile Walk with `{ref}` to MyST targets placed before Stuart's headings
   (`(golden-point-farm)=`, `(mens-institute)=`, `(delce-cottages)=`,
   `(waggon-cottage)=`, `(church-row-cottages)=`,
-  `(walters-hall-caravan-site)=`); the PDF converter skips these target
+  `(walters-hall-caravan-site)=`, `(forge)=`, `(old-post-office)=`,
+  `(glenfred)=`, `(monkton-school)=`, `(field-house)=`, `(docker-hill)=`,
+  `(monkton-court-farm)=`, `(village-stocks)=`); the PDF converter skips these target
   lines. On Stuart's pages (which are in a PDF volume) link out with plain
   Markdown links, not `{doc}` – the converter doesn't understand roles.
   Karen's photos are also embedded in the Centenary Walk where a house had
   none (oasts, Drake & Fletchers, Methodist Chapel, Golden Point, Men's
-  Institute, Waggon Cottage, Parsonage Farm, The Drove) and the Seamark
+  Institute, Waggon Cottage, Parsonage Farm, The Drove; then the Forge,
+  the Old Post Office, Delce Cottages' post box, Rolfe's "Glenfred", Field
+  House, Docker Hill and Monkton Court Farm from the 1966 feature) and the Seamark
   photo in Special Stories, with captions ending *From Karen Wolstenhulme's
   archive.* Waggon Cottage is now Cherry Tree Cottage (user, Dec 2026) –
   noted in an "Update" box on zone 3 without merging Stuart's separate
-  "Cherry Tree Cottage (?)" entry.
+  "Cherry Tree Cottage (?)" entry. Other Articles also has
+  `jonathon-cole-50-years.md` (Minster Matters, 2018 – the magazine spells
+  him "Jonathon", the rest of the site "Jonathan"; not harmonised) and
+  `david-cawley-address.md` (author/date/place unknown, marked "Still to be
+  confirmed"; `church/bells.md` links to it).
 - `source/mailing-list.md` embeds a Brevo sign-up form as an `<iframe>` inside
   a ```` ```{raw} html ```` block (the iframe was chosen over Brevo's HTML embed so
   Brevo's CSS/JS can't clash with Furo, and form edits made in Brevo show up
@@ -261,7 +283,7 @@ without Sphinx warnings/errors and renders as expected.
   `Version_3`): `gallery.md` has a "Folders" grid of `:link:` cards (with an
   `:img-top:` thumbnail and a photo count — update the count when adding),
   then "Other photographs"; each folder is a page in `source/gallery/`
-  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials, Monkton Street in 2003 and Monkton in 2025; `streets-and-houses.md`: old postcards/photos of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute, the Seamark; `foxhunter-park.md`: postcards of Walters Hall Caravan Site / Foxhunter Park), listed in
+  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials, Monkton Street in 2003 and Monkton in 2025; `streets-and-houses.md`: old postcards/photos of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute, the Seamark; `foxhunter-park.md`: postcards of Walters Hall Caravan Site / Foxhunter Park; `school.md`: the village school 1960s–1991; `maps.md`: the historic maps and the 1923 Seamark map), listed in
   a hidden toctree at the bottom of `gallery.md`. New photos go in the
   matching folder page, or "Other photographs" if none fits. On folder
   pages, `{doc}` links in captions must be absolute (`/church/war-memorial`)

@@ -75,6 +75,8 @@ People often ask about the “SEAMARK”. What was it? Where was it? The Seamark
 The Seamark, Seamark Road, 1923. *From Karen Wolstenhulme's archive.*
 ```
 
+For what archaeologists found on the site, and a 1923 map showing where it stood, see [The Seamark](../houses-and-places/seamark.md) in Houses & Places.
+
 ## Deported!
 
 NEWSPAPER REPORT – “Landowners Greed Sparked Rural Revolt.” 1830 ‘Swing Riots’ started at Lower Hardres in Kent, wanting higher wages and an end to the threshing machine. Troops were sent in to end the riots. 19 were sentenced to death; 738 transported to Tasmania/Australia; 644 imprisoned; 7 fined; 1 whipped; 800 acquitted or bound over to keep the peace.”

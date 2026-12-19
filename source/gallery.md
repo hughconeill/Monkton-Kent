@@ -19,7 +19,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1787689452/Stuart_Church_ff7yif.jpg
 :img-alt: St Mary Magdalene church today
 
-24 photographs, postcards, engravings and drawings of the church and churchyard.
+25 photographs, postcards, engravings and drawings of the church and churchyard.
 :::
 
 :::{grid-item-card} 🌾 Farming & Hops
@@ -28,7 +28,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796848916/Hop02-hop-alleys-monkton_aoctul.jpg
 :img-alt: An alley of hops at Monkton
 
-26 photographs of haystacks, combines and tractors, the hop harvest and oast houses at Walters Hall Farm, Parsonage Farm from the air, and farm news from 1957.
+30 photographs of haystacks, combines and tractors, the hop harvest and oast houses at Walters Hall Farm, Parsonage Farm from the air, farm news from 1957 and farmers of the 1960s.
 :::
 
 :::{grid-item-card} 🍺 Pubs
@@ -37,7 +37,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1792342488/Ginger_NewInn_dmdiqx.png
 :img-alt: Ginger the cart horse in the New Inn, 1951
 
-12 photographs of the New Inn / White Stag and the Royal Exchange.
+13 photographs of the New Inn / White Stag and the Royal Exchange.
 :::
 
 :::{grid-item-card} 📮 Post Office
@@ -46,7 +46,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1786112649/Monkton_Post_Office_bofbhz.png
 :img-alt: The old post office
 
-7 photographs of the Village Shop and Post Office and its Hornby model.
+13 photographs of the Village Shop and Post Office, Monkton Store in 1906, the Old Post Office's rare post box, and the Hornby model.
 :::
 
 :::{grid-item-card} 🕊️ Stocks & War Memorial
@@ -73,7 +73,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :img-alt: The Monkton May Queen and her attendants, 1950
 
-6 photographs of village occasions: the May Queen of 1950, the 1953 Coronation carnival, a 1963 beauty contest and fetes in 1965 and 1969.
+15 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966.
 :::
 
 :::{grid-item-card} 🏡 Streets & Houses
@@ -82,7 +82,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
 :img-alt: Monkton, Thanet: a colour postcard of the street with a horse and cart
 
-17 postcards and photographs of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark.
+18 postcards and photographs of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark.
 :::
 
 :::{grid-item-card} 🏕️ Foxhunter Park
@@ -92,6 +92,24 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-alt: Caravans among the trees at Walters Hall Caravan Site
 
 15 postcards of Walters Hall Caravan Site in the 1960s and the Foxhunter Park it became.
+:::
+
+:::{grid-item-card} 🏫 School
+:link: gallery/school
+:link-type: doc
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW76b-church-of-england-school-frith.jpg
+:img-alt: Church of England School, Monkton, Frith's postcard
+
+8 photographs of the village school and its pupils, from the 1960s to 1991.
+:::
+
+:::{grid-item-card} 🗺️ Maps
+:link: gallery/maps
+:link-type: doc
+:img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85i-map-ordnance-survey-1881.jpg
+:img-alt: The 1881 Ordnance Survey map of Monkton
+
+5 old maps of Monkton, from 1769 to 1923.
 :::
 
 ::::
@@ -236,6 +254,42 @@ Newspaper advertisement for Drake & Fletcher Ltd (telephone Monkton 233): "compl
 Particulars from an auction booklet of freehold properties, 25-Apr-1912 (William Cole): a plantation in Minster, a carpenter's shop and cottages in Monkton Street, the six cottages of Church Row, Monkton, and Doorne's Cottages. See {doc}`The 1912 Property Auction <history/houses-and-places/auction-1912>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71d-jonathon-cole-2018.jpg
+:alt: A man in a dark suit standing beside a black hearse
+:target: https://res.cloudinary.com/monkton/image/upload/KW71d-jonathon-cole-2018.jpg
+```
+^^^
+Jonathon Cole of W.S. Cole & Son, 2018. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71a-jonathon-cole-young.jpg
+:alt: A young boy in a shirt, tie and tank top
+:target: https://res.cloudinary.com/monkton/image/upload/KW71a-jonathon-cole-young.jpg
+```
+^^^
+Young Jonathon Cole. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71b-jonathon-cole-young-man.jpg
+:alt: A young man in a raincoat and tie holding a book
+:target: https://res.cloudinary.com/monkton/image/upload/KW71b-jonathon-cole-young-man.jpg
+```
+^^^
+Jonathon Cole as a young man. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW71c-jonathon-cole-with-baby.jpg
+:alt: A young man holding a small child
+:target: https://res.cloudinary.com/monkton/image/upload/KW71c-jonathon-cole-with-baby.jpg
+```
+^^^
+Jonathon Cole holding a young child. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
+:::
+
 ::::
 
 ```{toctree}
@@ -250,4 +304,6 @@ gallery/aerial-views
 gallery/village-life
 gallery/streets-and-houses
 gallery/foxhunter-park
+gallery/school
+gallery/maps
 ```

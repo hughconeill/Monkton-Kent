@@ -1,6 +1,6 @@
 # Farming & Hops
 
-Photographs of farming around Monkton: haystacks, Terry Marsh's combines and tractors, the hop harvest at Walters Hall Farm (including the hop-picking machine of 1964), a record-breaking cow and turkey plucking in 1957. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
+Photographs of farming around Monkton: haystacks, Terry Marsh's combines and tractors, the hop harvest at Walters Hall Farm (including the hop-picking machine of 1964), a record-breaking cow, turkey plucking and Thanet Down rams in 1957, and farming in 1966 and 1970. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -243,6 +243,42 @@ Oast House, Monkton (the Walters Hall oasts). Frith's postcard.
 ```
 ^^^
 Oast houses, Monkton (the Walters Hall oasts). Postcard 115839.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW54-thanet-down-rams-1957.jpg
+:alt: A man trimming a ram's feet beside a hurdle pen of sheep, with a sheepdog
+:target: https://res.cloudinary.com/monkton/image/upload/KW54-thanet-down-rams-1957.jpg
+```
+^^^
+Mr J. W. Smith of Monkton Court Farm trims the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63f-turkey-plucking-1966.jpg
+:alt: Women in a plucking shed with turkeys hanging up
+:target: https://res.cloudinary.com/monkton/image/upload/KW63f-turkey-plucking-1966.jpg
+```
+^^^
+Women farmhands plucking turkeys at Michael Smith's turkey farm, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63d-trevor-willett-farmer-1966.jpg
+:alt: A man in glasses and a tweed jacket leaning on a gate
+:target: https://res.cloudinary.com/monkton/image/upload/KW63d-trevor-willett-farmer-1966.jpg
+```
+^^^
+Trevor Willett of Monkton Pastures Farm, one of the biggest cattle farmers in Monkton, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW65c-horse-and-rider-oasthouses-1970.jpg
+:alt: A horse and rider on the road passing two oast houses
+:target: https://res.cloudinary.com/monkton/image/upload/KW65c-horse-and-rider-oasthouses-1970.jpg
+```
+^^^
+A horse and rider pass the oasthouses at Monkton, 1970. Thanet Times, photo Bruce Seatle. See {doc}`Focus on Monkton, 1970 </history/village-life/focus-on-monkton-1970>`.
 :::
 
 ::::

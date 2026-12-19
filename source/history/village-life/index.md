@@ -1,10 +1,11 @@
 # Village Life
 
-**Fetes, festivals and celebrations in Monkton**
+**Fetes, festivals, the school and village life in Monkton**
 
 This section collects old newspaper reports and photographs of Monkton's
 social life: the May Queen and maypole dancing, church fetes, flower-show
-beauty contests and other village occasions. More stories of village life
+beauty contests, the village school, newspaper features on the village and
+other village occasions. More stories of village life
 are in Stuart's [Special Stories](../stuarts-research/special-stories.md) and
 Terry Marsh's [Monkton Memories](../terry-marshs-memories/monkton-memories/index.md).
 The cuttings so far come from Karen Wolstenhulme's archive of Monkton
@@ -20,7 +21,11 @@ page).
 |---|---|
 | [**The Monkton May Queen, 1950**](may-queen-1950.md) | More than 60 village children in fancy dress, the crowning of eleven-year-old Linda Court by the wife of the Bishop of Dover, maypole dancing, a choir burlesque with a crown of vegetables, and tea and a concert at the Village Hall. |
 | [**Coronation Carnival, 1953**](coronation-1953.md) | Monkton's "Mayor and Corporation, plus the Mace Bearer" lead the village's carnival procession for the Coronation. |
-| [**Fetes and Flower Show, 1963–1969**](fete-and-flower-show.md) | The first heat of the Minster and Monkton Flower Show Beauty Queen contest in 1963, the opening of the Monkton Church Fete at Monkton Court in 1965, and a fete at Monkton Court Farm in 1969. |
+| [**Fetes and Flower Show, 1963–1969**](fete-and-flower-show.md) | The two 1963 heats of the Minster and Monkton Flower Show Beauty Queen contest, the opening of the Monkton Church Fete at Monkton Court in 1965, and a fete at Monkton Court Farm in 1969. |
+| [**Let's Take a Look at Monkton, 1966**](monkton-1966.md) | The Isle of Thanet Gazette's double-page feature on the village's surviving crafts – the blacksmith, the coffin-maker, the shoe-repairer – and characters such as Major Hedley and 90-year-old Alfie Bax, with ten photographs. |
+| [**Focus on Monkton, 1970**](focus-on-monkton-1970.md) | The Thanet Times on "Thanet's Elizabethan village": the vicar, the school, the shop and post office, the New Inn, and the secret tunnel said to link the church and Monkton Court. |
+| [**Monkton School, 1974–1991**](monkton-school.md) | The Infants' Christmas play of 1974, "The school that would not die" (1981), Miss Olive Gray's retirement in 1991, and photographs of the school. |
+| [**Village News, 1931–1972**](village-news.md) | Short cuttings: a concert, a Sunday School social and the Christmas collection of 1931, a sponsored walk for the village hall in 1971, and a Miss Rediffusion contender from Seamark Close in 1972. |
 
 {.toc-heading}
 Table of Contents
@@ -31,4 +36,8 @@ Table of Contents
 may-queen-1950
 coronation-1953
 Fetes and Flower Show <fete-and-flower-show>
+Monkton in 1966 <monkton-1966>
+Focus on Monkton, 1970 <focus-on-monkton-1970>
+monkton-school
+village-news
 ```

@@ -164,4 +164,13 @@ The former Men's Institute building, now the Playgroup next to the Village Hall.
 The Men's Institute, with a little boy standing in the doorway. Delce Cottages and the old Monkton Post Office (108–114 Monkton Street) can be seen on the left. See {doc}`The Men's Institute </history/houses-and-places/mens-institute>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63h-alstrom-wheelhouse-interior-1966.jpg
+:alt: A man seated by a large inglenook fireplace in a beamed room
+:target: https://res.cloudinary.com/monkton/image/upload/KW63h-alstrom-wheelhouse-interior-1966.jpg
+```
+^^^
+Inside Mr. Alstrom's "wheelhouse", two 1740 cottages joined together, 1966 – probably Waggon Cottage, now Cherry Tree Cottage. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
 ::::

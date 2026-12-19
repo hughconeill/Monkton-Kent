@@ -1,6 +1,6 @@
 # Village Life
 
-Photographs of village occasions in Monkton: the May Queen of 1950, the Coronation carnival of 1953, the 1963 Flower Show Beauty Queen contest and the Church Fete and other fetes of 1965 and 1969. Back to the main [Gallery](../gallery.md).
+Photographs of village occasions and village people in Monkton: the May Queen of 1950, the Coronation carnival of 1953, the 1963 Flower Show Beauty Queen contest, the Church Fete and other fetes of 1965 and 1969, a sponsored walk in 1971, and the craftsmen and characters photographed for the Isle of Thanet Gazette in 1966. Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -35,7 +35,7 @@ Last year's May Queen arriving for the ceremony, 1950. Photo: Sunbeam Photo, Ltd
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694541/VL03-1963-beauty-queen-heat-six-chosen_mhgw2t.jpg
 ```
 ^^^
-The six winners of the first heat of the Minster and Monkton Flower Show Beauty Queen contest, 1963. See See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`..
+The six winners of the first heat of the Minster and Monkton Flower Show Beauty Queen contest, 1963. See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`.
 :::
 
 :::{grid-item-card}
@@ -44,7 +44,7 @@ The six winners of the first heat of the Minster and Monkton Flower Show Beauty 
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694555/VL04-1965-church-fete-moment-of-charm_jj6g0k.jpg
 ```
 ^^^
-Bouquets for the guests at the opening of the Monkton Church Fete at Monkton Court, 1965. See See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`..
+Bouquets for the guests at the opening of the Monkton Church Fete at Monkton Court, 1965. See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`.
 :::
 
 :::{grid-item-card}
@@ -63,6 +63,87 @@ Monkton's "Mayor and Corporation, plus the Mace Bearer" lead the Coronation carn
 ```
 ^^^
 Mrs. F. J. Cornford opens a fete at Monkton Court Farm, with the Isle of Thanet Gazette Bimbo Club, 1969. See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW58a-beauty-queen-second-heat-1963.jpg
+:alt: Six young women in 1960s dresses standing in a row in a village hall
+:target: https://res.cloudinary.com/monkton/image/upload/KW58a-beauty-queen-second-heat-1963.jpg
+```
+^^^
+The six chosen at the second heat of the Flower Show Beauty Queen contest, St Nicholas Village Hall, 1963. See {doc}`Fetes and Flower Show </history/village-life/fete-and-flower-show>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW66c-sponsored-walk-1971.jpg
+:alt: A group of young people walking along a road
+:target: https://res.cloudinary.com/monkton/image/upload/KW66c-sponsored-walk-1971.jpg
+```
+^^^
+Young villagers set out on a sponsored walk from Monkton to Canterbury for the village hall fund, 1971. See {doc}`Village News </history/village-life/village-news>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW58b-linda-walker-1972.jpg
+:alt: A young woman with long dark hair sitting in a wicker chair
+:target: https://res.cloudinary.com/monkton/image/upload/KW58b-linda-walker-1972.jpg
+```
+^^^
+Linda Walker of Seamark Close, a contender for Miss Rediffusion 1972. See {doc}`Village News </history/village-life/village-news>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63j-fred-harrison-blacksmith-1966.jpg
+:alt: A blacksmith holding up a grey horse's hoof to shoe it
+:target: https://res.cloudinary.com/monkton/image/upload/KW63j-fred-harrison-blacksmith-1966.jpg
+```
+^^^
+Fred Harrison, the village blacksmith, shoeing a grey cart-horse, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63b-george-gore-coffin-maker-1966.jpg
+:alt: A man leaning over a wooden coffin in his workshop
+:target: https://res.cloudinary.com/monkton/image/upload/KW63b-george-gore-coffin-maker-1966.jpg
+```
+^^^
+George Gore, coffin-maker in Monkton for 42 years, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63i-frederick-rolfe-shoe-repairer-1966.jpg
+:alt: An elderly man in a cap and glasses mending a shoe
+:target: https://res.cloudinary.com/monkton/image/upload/KW63i-frederick-rolfe-shoe-repairer-1966.jpg
+```
+^^^
+Frederick Rolfe, the village shoe-repairer, aged 78, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63g-alfie-bax-1966.jpg
+:alt: An elderly man smoking a pipe
+:target: https://res.cloudinary.com/monkton/image/upload/KW63g-alfie-bax-1966.jpg
+```
+^^^
+Alfie Bax, "90 not out", 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63c-major-hedley-1966.jpg
+:alt: Head-and-shoulders portrait of a man in a tweed jacket and tie
+:target: https://res.cloudinary.com/monkton/image/upload/KW63c-major-hedley-1966.jpg
+```
+^^^
+Major E. Hedley, parish councillor and vicar's warden, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW63a-keith-irwin-caravan-site-1966.jpg
+:alt: A young man in a suit in a club room
+:target: https://res.cloudinary.com/monkton/image/upload/KW63a-keith-irwin-caravan-site-1966.jpg
+```
+^^^
+Keith Irwin, manager of the caravan site, in the Foxhunter's Club, 1966. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
 :::
 
 ::::

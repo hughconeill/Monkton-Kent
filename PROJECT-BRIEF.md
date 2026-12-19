@@ -28,15 +28,16 @@ Markdown and lives in the `source/` folder.
   Bernard Cole's 1989/91 villager interviews, and the Parish Council
   chairmen since 1894); a "Farming" section (W. A. Deighton's "Hopping
   in Kent" and old newspaper cuttings on hop picking and farm life); a
-  "Village Life" section (newspaper cuttings on the May Queen, fetes and
-  flower shows); a "Houses & Places" section (photographs and documents
-  about particular houses and places); an "Other Articles" section for one-off
+  "Village Life" section (newspaper cuttings on the May Queen, fetes,
+  flower shows, the village school and newspaper features on the village); a "Houses & Places" section (photographs and documents
+  about particular houses and places, old maps, the Seamark and the
+  Old Post Office); an "Other Articles" section for one-off
   articles by other contributors (Andy Kershaw's history of Monkton's
   Second World War defences, Michael David Mirams's history of the
   village, and Gilbert Rumbold's drawings of Waggon Cottage); the village's Anglo-Saxon/medieval origins; its
   Historic England-listed buildings; a page on other places named
   Monkton worldwide; a photo gallery (with subject folders: the church, farming & hops, pubs, the post
-  office, the stocks & war memorial, aerial views, village life, streets & houses, and Foxhunter Park); a Downloads page offering the content as three
+  office, the stocks & war memorial, aerial views, village life, streets & houses, Foxhunter Park, the school, and maps); a Downloads page offering the content as three
   printable PDF volumes; a Credits page naming
   contributors; and a mailing-list sign-up page (a Brevo form,
   embedded as an iframe — the list itself is managed in Brevo); and a

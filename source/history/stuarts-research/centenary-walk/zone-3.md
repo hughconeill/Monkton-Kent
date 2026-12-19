@@ -234,6 +234,24 @@ By the 1850’s, after Rowland Hill’s Penny Postage Bill (1839), the postal se
 
 When the Village Post Office and Store closed in the 1990’s, Bernard COLE set up a small Post Office operation in the grounds of his building business next to the original C18th site.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85d-old-post-office-post-box-ian-giles.jpg
+:alt: Close-up of the red wooden post box with its slot and enamel notice, framed by ivy
+:target: https://res.cloudinary.com/monkton/image/upload/KW85d-old-post-office-post-box-ian-giles.jpg
+:figclass: photo-thumb
+
+The post box at the Old Post Office. Photo: Ian Giles. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW85a-old-post-office-door-and-post-box.jpg
+:alt: A white-painted cottage with a red front door and a red post box set in the wall beside it
+:target: https://res.cloudinary.com/monkton/image/upload/KW85a-old-post-office-door-and-post-box.jpg
+:figclass: photo-thumb
+
+The front door of the Old Post Office, with the post box in the wall. Photo from the RamsgateHistory.com forum, 2010. *From Karen Wolstenhulme's archive.*
+```
+
+See also [The Old Post Office and its Post Box](../../houses-and-places/old-post-office.md) in Houses & Places.
+
 ```{admonition} Stuart's query – the 1911 census
 :class: note
 
@@ -269,6 +287,7 @@ The 1911 census lists an irregular block of 4 called “Doornes? Cottages” –
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – Jonathan Cole.
 - **1994 Parish Council “Centenary Celebrations”** – Jonathan Cole.
 
+(old-post-office)=
 ## #4 “The Old Post Office” (1921 “Carpenters Cottage”)
 
 - **1900** – Daisy DRAY (b1900) born in the house.
@@ -279,6 +298,14 @@ Bernard J. COLE was born here on 25th Feb. 1922. After Monkton School he was app
 - **1931** – George GORE (b1903) carpenter & wife Daisy (b1900) GORE nee Dray. Also son George GORE (b1931) carpenter / coffin maker.
 
 George GORE Snr started making coffins in 1924 and was one of the subjects of a 1966 Isle of Thanet Gazette article about Monkton. He’s made about 1,500 coffins over a career of 42 years, and each one takes about 5 hours to complete. He also played violin in the Methodist Chapel.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63b-george-gore-coffin-maker-1966.jpg
+:alt: A man leaning over a wooden coffin in his workshop
+:target: https://res.cloudinary.com/monkton/image/upload/KW63b-george-gore-coffin-maker-1966.jpg
+:figclass: photo-thumb
+
+George Gore at work on a coffin, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 - **1939 census** – George GORE (b1903) builder, carpenter, joiner & wife Daisy (b1900) GORE. Also son William George GORE (1929).
 - **1973 Parish Council “Monkton Guide” census** – George Gore.
@@ -350,6 +377,7 @@ At one time, teachers lived on site in the right-hand end section of the School.
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – (unnamed).
 - **1994 Parish Council “Centenary Celebrations”** – (unnamed).
 
+(monkton-school)=
 ## Right: “Monkton C of E Primary School”
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1786112617/Monkton_School_postcard_bxmhh6.png
@@ -359,7 +387,6 @@ At one time, teachers lived on site in the right-hand end section of the School.
 
 The village school (old postcard).
 ```
-
 
 ```{note}
 A free school tied to church endowments and based at Monkton Vicarage served the community prior to the construction of a purpose-built school in 1872.
@@ -467,6 +494,8 @@ In the 1987 hurricane, Friday 16th October, the school wall fell down, but Schoo
 
 *Time to buy Miss Player an alarm clock ?*
 
+For newspaper cuttings and photographs of the school from 1974 to 1991 – including the 1981 campaign that saved it from closure – see [Monkton School, 1974–1991](../../village-life/monkton-school.md) in Village Life.
+
 ## Right: #1 - #6 “Parsonage Cottages”
 
 ```{admonition} Stuart's query
@@ -553,6 +582,7 @@ Is this #2 ??? 1911 census - Harry MARSH (b1880) cowman & wife Alice (b1881) MAR
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – G Gates
 - **1994 Parish Council “Centenary Celebrations”** – A Berryman
 
+(glenfred)=
 ## #4 “Parsonage Cottages”
 
 - **1921 census** – James LARKIN (b1875) cowman & wife Eliza (b1882) LARKIN. And son Charles LARKIN (b1905).
@@ -564,6 +594,14 @@ Is this #2 ??? 1911 census - Harry MARSH (b1880) cowman & wife Alice (b1881) MAR
 
 Several villagers remember that opposite here was where Fred ROLFE (b1888), the village cobbler, used to live, at # “Glenfred”. They particularly recall that they could knock on the back door and with their hard earnt pennies buy sweets, fizzy pop and single cigarettes from him and his wife. In a newspaper article from 1966 that featured him and Monkton Village, he was still working at the age of 78!
 ## #5 “Parsonage Cottages”
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW63i-frederick-rolfe-shoe-repairer-1966.jpg
+:alt: An elderly man in a cap and glasses mending a shoe
+:target: https://res.cloudinary.com/monkton/image/upload/KW63i-frederick-rolfe-shoe-repairer-1966.jpg
+:figclass: photo-thumb
+
+Frederick Rolfe, the village shoe-repairer, aged 78, in 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 - **1921 census** – Walter WATSON (b1884) cowman & wife Georgina (b1883) WATSON. Also children :- Hilda 13; Harold 12; Jessie 10; Bertie 3, WATSON.
 - **1939 census** – Alfred BARHAM (b1897) cowman & wife Maisie (b1904) BARHAM. Also Elsie FOREMAN nee Barham (b1924).

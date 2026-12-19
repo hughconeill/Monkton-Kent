@@ -1,8 +1,8 @@
 # Fetes and Flower Show, 1963–1969
 
-**Three newspaper cuttings**
+**Four newspaper cuttings**
 
-Three local-paper cuttings from the 1960s, transcribed as printed. None shows
+Four local-paper cuttings from the 1960s, transcribed as printed. None shows
 the newspaper's name or date; the year is a handwritten note on each. The
 numbers after the captions are the newspaper's own photograph reference
 numbers. In the scans of the photographs, the contrast has been lifted
@@ -39,6 +39,30 @@ Nicholas Village Hall on 4 May.
 The final, when the queen and her two maids of honour will be selected, will
 be staged at Minster Parish Hall on 22 June.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW57-beauty-queen-heat-1963-cutting.jpg
+:alt: The whole newspaper cutting of the first beauty-queen heat
+:target: https://res.cloudinary.com/monkton/image/upload/KW57-beauty-queen-heat-1963-cutting.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive (click to enlarge).
+```
+
+## Six more chosen at St Nicholas, 1963
+
+*Newspaper cutting: one photograph with its caption, and the start of a
+headline, "Minster 'Queen'", below it. The date isn't on the cutting; the
+report of the first heat (above) announces this second heat for St Nicholas
+Village Hall on 4 May, so it was probably held on Saturday 4-May-1963
+(Karen's inventory dates the cutting 1964).*
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW58a-beauty-queen-second-heat-1963.jpg
+:alt: Six young women in 1960s dresses standing in a row in a village hall
+:target: https://res.cloudinary.com/monkton/image/upload/KW58a-beauty-queen-second-heat-1963.jpg
+:figclass: photo-thumb
+
+Meet the six girls who were chosen at St. Nicholas Village Hall on Saturday for the final of the Minster and Monkton Flower Show Beauty Queen contest. They are (left to right) Rosemary Gray, Catherine Gray, Ida Williamson, Heather Gore, Barbara Marsh and Mary Jones. B.546
+```
+
 ## Moment of charm: the Monkton Church Fete, 1965
 
 *Newspaper cutting: one photograph with a caption, which is printed inside
@@ -61,6 +85,14 @@ The cutting doesn't say who Mr. Michael Smith was. Stuart's list of
 [Parish Council Chairmen](../stuarts-research/parish-council-chairmen.md) has a
 Michael Jeffrey Smith of Monkton Court as chairman in 1976, so it may be the
 same family, but that isn't confirmed.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW56a-church-fete-1965-cutting.jpg
+:alt: The whole newspaper cutting of the 1965 church fete photograph
+:target: https://res.cloudinary.com/monkton/image/upload/KW56a-church-fete-1965-cutting.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive (click to enlarge).
+```
 
 ## Fete Time, 1969
 

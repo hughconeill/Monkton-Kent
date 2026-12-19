@@ -33,6 +33,14 @@ The caption doesn't name the farm or say what was being picked. The hops in
 the basket suggest hop picking, probably at Walters Hall Farm, but the
 cutting doesn't say so.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW56b-hop-picking-1956-cutting.jpg
+:alt: The whole newspaper cutting with the photograph of Susie and Diane
+:target: https://res.cloudinary.com/monkton/image/upload/KW56b-hop-picking-1956-cutting.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive (click to enlarge).
+```
+
 ## Hop picking by hand
 
 *Newspaper cutting. The newspaper's name, date and headline aren't on the
@@ -74,6 +82,14 @@ Names and spellings (for example Sibier, Shonk, Wraight, Ferrie) are as
 printed. The original print is dark and grainy, and the picture is a single
 composite of several scenes in angled frames, so it has been kept as one
 image.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW52-hop-picking-by-hand-cutting.jpg
+:alt: The whole newspaper cutting about hop picking by hand
+:target: https://res.cloudinary.com/monkton/image/upload/KW52-hop-picking-by-hand-cutting.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive (click to enlarge).
+```
 
 ## Automation comes to hop fields, 1964
 
@@ -170,6 +186,22 @@ for B.4271, since the others run from B.4269 to B.4273; it is left as
 printed. The tractor in the first photograph is a Massey Ferguson,
 registration 998 KP. Mr. W. Norris is probably the hop foreman Bill Norris
 pictured in [Hopping in Kent](hopping-in-kent.md).
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW51a-hop-fields-1964-cutting-1.jpg
+:alt: The first part of the 1964 Thanet Times cutting
+:target: https://res.cloudinary.com/monkton/image/upload/KW51a-hop-fields-1964-cutting-1.jpg
+:figclass: photo-thumb
+
+The whole cutting as it is in Karen's archive, part 1 (click to enlarge).
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/KW51b-hop-fields-1964-cutting-2.jpg
+:alt: The second part of the 1964 Thanet Times cutting
+:target: https://res.cloudinary.com/monkton/image/upload/KW51b-hop-fields-1964-cutting-2.jpg
+:figclass: photo-thumb
+
+Part 2.
+```
 
 ## Credits
 

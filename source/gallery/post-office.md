@@ -1,6 +1,6 @@
 # Post Office
 
-Monkton's Village Shop and Post Office, and the Hornby model kit based on it. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
+Monkton's Village Shop and Post Office, Monkton Store in about 1906, the Old Post Office and its rare post box, and the Hornby model kit based on the shop. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -72,6 +72,60 @@ The Hornby 00 gauge Country Post Office model kit, based on Monkton's Village Sh
 ```
 ^^^
 Monkton Village Post Office and the White Stag, The Street. Colour postcard "exclusive to Monkton Village Stores", photo by A. R. Townsend, stamped 20-Feb-1988.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW79-monkton-store-1906.jpg
+:alt: Old photograph of Monkton Store, covered in advertisements, with a horse and cart outside
+:target: https://res.cloudinary.com/monkton/image/upload/KW79-monkton-store-1906.jpg
+```
+^^^
+"Monkton Village, Monkton Thanet": Monkton Store, about 1906 (a handwritten note on the copy), with a horse and cart on the road.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW65b-mrs-osborne-post-office-1970.jpg
+:alt: A woman standing outside Monkton Post Office
+:target: https://res.cloudinary.com/monkton/image/upload/KW65b-mrs-osborne-post-office-1970.jpg
+```
+^^^
+Mrs. Osborne, who ran the village store and post office with her husband Peter, 1970. See {doc}`Focus on Monkton, 1970 </history/village-life/focus-on-monkton-1970>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85d-old-post-office-post-box-ian-giles.jpg
+:alt: Close-up of the red wooden post box with its enamel notice, framed by ivy
+:target: https://res.cloudinary.com/monkton/image/upload/KW85d-old-post-office-post-box-ian-giles.jpg
+```
+^^^
+The rare wooden post box at the Old Post Office. Photo: Ian Giles. See {doc}`The Old Post Office and its Post Box </history/houses-and-places/old-post-office>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85a-old-post-office-door-and-post-box.jpg
+:alt: A white-painted cottage with a red door and a red post box beside it
+:target: https://res.cloudinary.com/monkton/image/upload/KW85a-old-post-office-door-and-post-box.jpg
+```
+^^^
+The front door of the Old Post Office, with the post box in the wall. See {doc}`The Old Post Office and its Post Box </history/houses-and-places/old-post-office>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85b-old-post-office-sign.jpg
+:alt: A sign reading The Old Post Office on a cottage wall
+:target: https://res.cloudinary.com/monkton/image/upload/KW85b-old-post-office-sign.jpg
+```
+^^^
+The Old Post Office sign. See {doc}`The Old Post Office and its Post Box </history/houses-and-places/old-post-office>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW85c-old-post-office-enamel-notice.jpg
+:alt: The red wooden post box with its white enamel notice
+:target: https://res.cloudinary.com/monkton/image/upload/KW85c-old-post-office-enamel-notice.jpg
+```
+^^^
+The post box's enamel notice about letters containing coin. See {doc}`The Old Post Office and its Post Box </history/houses-and-places/old-post-office>`.
 :::
 
 ::::
