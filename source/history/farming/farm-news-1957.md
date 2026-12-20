@@ -1,6 +1,6 @@
-# Farm News from 1957
+# Other Farming Stories
 
-**Three newspaper cuttings**
+**Three newspaper cuttings from 1957**
 
 Three stories from Monkton farms that made the local paper in 1957. They are
 transcribed as printed. None of the cuttings shows the newspaper's name or date;

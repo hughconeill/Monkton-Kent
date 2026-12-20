@@ -256,7 +256,7 @@ Several of these articles connect with other pages:
   [Centenary Mile Walk](../stuarts-research/centenary-walk/zone-4.md) and
   {doc}`The Stocks on Film, 1937 </history/houses-and-places/stocks-on-film-1937>`.
 - **Monkton Court's turkeys and sheep:** see
-  {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+  {doc}`Other Farming Stories </history/farming/farm-news-1957>`.
 - **The school:** see {doc}`Monkton School, 1974–1991 <monkton-school>`.
 
 ## Credits

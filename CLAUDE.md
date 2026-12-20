@@ -160,7 +160,8 @@ without Sphinx warnings/errors and renders as expected.
   Other Articles: `conf.py`'s `MOVED_DIRS` redirects the old URL; photos
   `Hop01-…`–`Hop08-…`, John Topham Picture Library),
   `walters-hall-hops.md` (three hop-picking newspaper cuttings, 1950s–1964,
-  photos `Hop09-…`–`Hop15-…`) and `farm-news-1957.md` (Gore Street Top
+  photos `Hop09-…`–`Hop15-…`) and `farm-news-1957.md` ("Other Farming Stories"; the file name was kept
+  when it was retitled, so its URL didn't change: Gore Street Top
   and turkey plucking, `Farm01-…`–`Farm03-…`). Village Life holds
   `may-queen-1950.md` and `fete-and-flower-show.md` (1963 beauty-queen
   heat, 1965 church fete; `VL01-…`–`VL04-…`). These are transcribed

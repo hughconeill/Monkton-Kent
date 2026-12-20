@@ -481,7 +481,7 @@ It was a model farm – and nothing was wasted. Dairy herd of short horns, a flo
 :target: https://res.cloudinary.com/monkton/image/upload/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
 :figclass: photo-thumb
 
-Mr J. W. Smith of Monkton Court Farm trimming the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo – see [Farm News from 1957](../../farming/farm-news-1957.md). *From Karen Wolstenhulme's archive.*
+Mr J. W. Smith of Monkton Court Farm trimming the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo – see [Other Farming Stories](../../farming/farm-news-1957.md). *From Karen Wolstenhulme's archive.*
 ```
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707734/KW63f-turkey-plucking-1966_p0eipm.jpg

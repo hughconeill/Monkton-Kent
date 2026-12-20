@@ -25,7 +25,7 @@ articles (see [Credits](../../credits.md)).
 |---|---|
 | [**Hopping in Kent**](hopping-in-kent.md) | W. A. Deighton on the Kentish hop industry – from stilt-walking stringers and cockney hop-pickers to machine picking and the Hop Marketing Board – illustrated with photographs of the harvest at Walters Hall Farm, Monkton. |
 | [**Hop Picking at Walters Hall Farm**](walters-hall-hops.md) | Three newspaper cuttings from the 1950s and 1960s: the pickers at work by hand, Susie the dog keeping an eye on a two-year-old picker in 1956, and the Belgian hop-picking machine that ended the old working holidays in 1964. |
-| [**Farm News from 1957**](farm-news-1957.md) | Two cuttings from 1957: Gore Street Top, the Guernsey cow from Gore Street Farm that set a national one-day milk record, and turkey plucking for Christmas on a Monkton farm. |
+| [**Other Farming Stories**](farm-news-1957.md) | Three newspaper cuttings from 1957: Gore Street Top, the Guernsey cow from Gore Street Farm that set a national one-day milk record; turkey plucking for Christmas on a Monkton farm; and Thanet Down rams on Sarre Marshes. |
 
 {.toc-heading}
 Table of Contents

@@ -197,7 +197,7 @@ Workers remove any remaining leaf or stalk after the machine has stripped the ho
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694541/Farm01-1957-gore-street-top-heinrich-bartel_ijsems.jpg
 ```
 ^^^
-Herdsman Heinrich Bartel with Gore Street Top, the Gore Street Farm Guernsey that set a national one-day milk record, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+Herdsman Heinrich Bartel with Gore Street Top, the Gore Street Farm Guernsey that set a national one-day milk record, 1957. See {doc}`Other Farming Stories </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
@@ -206,7 +206,7 @@ Herdsman Heinrich Bartel with Gore Street Top, the Gore Street Farm Guernsey tha
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Farm02-1957-turkey-plucking-shed_qsueg3.jpg
 ```
 ^^^
-Turkey plucking in a shed on a Monkton farm, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+Turkey plucking in a shed on a Monkton farm, 1957. See {doc}`Other Farming Stories </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
@@ -215,7 +215,7 @@ Turkey plucking in a shed on a Monkton farm, 1957. See {doc}`Farm News from 1957
 :target: https://res.cloudinary.com/monkton/image/upload/v1797694539/Farm03-1957-mrs-bing-weighing-turkey_tlumd7.jpg
 ```
 ^^^
-Mrs. I. Bing watches as a turkey tops the 30-lb. mark, 1957. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+Mrs. I. Bing watches as a turkey tops the 30-lb. mark, 1957. See {doc}`Other Farming Stories </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
@@ -251,7 +251,7 @@ Oast houses, Monkton (the Walters Hall oasts). Postcard 115839.
 :target: https://res.cloudinary.com/monkton/image/upload/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
 ```
 ^^^
-Mr J. W. Smith of Monkton Court Farm trims the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
+Mr J. W. Smith of Monkton Court Farm trims the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo. See {doc}`Other Farming Stories </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
