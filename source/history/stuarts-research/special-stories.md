@@ -201,6 +201,17 @@ The Village Shop was not the only place where you could shop. Fred Rolfe was the
 
 In a 1966 Isle of Thanet newspaper article, Monkton’s cobbler was featured :- “Fred was 78 (b1888), had lived in Monkton since 1919, and has been the village’s shoe-repairer for close on 60 years. Besides his soleing and heeling activities, he also stitches gloves, mends handbags and makes the occasional leather wallet and school satchel”.
 
+```{admonition} Note: ‘snob’
+:class: note
+
+‘Snob’ is an old word for a shoemaker or cobbler, in use from the late
+1700s. It wasn’t special to Kent: it was common slang across England in the
+1800s and early 1900s, and travelled to Australia and New Zealand too. Its
+origin is unknown. The meaning we know today – someone who looks down on
+others – took over from the 1840s, but country people went on calling the
+cobbler the ‘snob’ well into the 20th century.
+```
+
 ## Is it a plane?!
 
 In the 1980’s, when Manston International Airport was in its heyday, it wasn’t unusual to hear American F111 jets race across the sky. Or the Red Arrows in formation going off to an airshow or returning. And even Concorde landed at Manston and offered short trips around the Bay of Biscay, the North Sea, and even to Heathrow! There are internet videos of Concorde at Manston in the mid 1990’s. As well as emergency and day trip helicopters, the skies over Monkton have always been interesting.
