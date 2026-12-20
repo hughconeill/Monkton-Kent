@@ -43,6 +43,14 @@ The initial plan for a Sports Field was to put it on the land next to Major HEDL
 
 *Now seen as a self-build of 16 houses – built over 5 years in the 1980’s. But “Parsonage Farmhouse” remains, designated in 1972 as a Grade II listed building.*
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698586/KW35a-parsonage-farm-aerial_myobj0.jpg
+:alt: Aerial colour photograph of Parsonage Farm, its buildings and oast houses
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698586/KW35a-parsonage-farm-aerial_myobj0.jpg
+:figclass: photo-thumb
+
+Parsonage Farm and its oast houses from the air (date unknown). *From Karen Wolstenhulme's archive.*
+```
+
 Pre-1884 the Farm was owned by Ambrose and Mary COLLARD, before they sold it to the WILLETTS.
 
 - 1839 James White; 1847 James White; 1851 James White; 1867 William & John White; 1890 Geoffrey Clutton; 1890 William John Bartlett; 1929 Henry Thomas Willett; 1955 Trevor Willett; 1967 Trevor Willett.
@@ -114,6 +122,7 @@ The 1901 census was very poorly listed! It’s usually listed in house order, so
 
 ```
 
+(field-house)=
 ## Left: “New House” (“Field House”)
 
 *Grade II listed in 1963.*
@@ -132,6 +141,14 @@ The 1901 census was very poorly listed! It’s usually listed in house order, so
 Henry COLLARD was a surveyor, who once lived at “Abbey Farm” in Minster and he farmed there. He also worked the “Gore Street Farm” until Thomas Matthew WILLETT bought it.
 
 Major HEDLEY (1908-1987) was a well-known character in the village, infamous for his dangerous driving skills. His family had a very early interest in the 1813 “Hedley’s Puffing Billy” steam engine. And later they had a family soap business in Newcastle that was the originator of the Fairy Liquid brand. It was bought by Proctor & Gamble in 1930.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707701/KW63c-major-hedley-1966_db24ni.jpg
+:alt: Head-and-shoulders portrait of a man in a tweed jacket and tie
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707701/KW63c-major-hedley-1966_db24ni.jpg
+:figclass: photo-thumb
+
+Major E. Hedley, parish councillor and vicar's warden, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 The house had extensive grounds, and villagers would play on the green between the house and the ‘Sports’ Drove. On the other side of the house was an orchard that was once mooted as the site for a village Sports Field.
 
@@ -342,6 +359,14 @@ The 1901 census was very poorly listed! It’s usually listed in house order, so
 
 ## Left: “The Drove”
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698567/KW28c-the-drove_cjh22c.jpg
+:alt: Colour postcard of a path through an avenue of tall trees
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698567/KW28c-the-drove_cjh22c.jpg
+:figclass: photo-thumb
+
+The Drove, Monkton, Thanet: an avenue of trees. Colour postcard. *From Karen Wolstenhulme's archive.*
+```
+
 ### “Thatched Cottage”
 
 - **1973 Parish Council “Monkton Guide” census** – Miss M Sykes.
@@ -367,6 +392,7 @@ I’m guessing that the following relate in some way to dwellings in or near “
 - **??? 1911 census** – ? # “Monkton Ct Drove Hop Pickers Hut” - Thomas HORTON (b1848) (1 room)
 - **??? 1911 census** – ? # “Monkton Ct Drove Cottage” ? William PACKHAM (b1874) cowman & wife Harriet (b1879) PACKHAM. Also daughter Winifred PACKHAM 8yr. (detached cottage - 4 rooms)
 
+(docker-hill)=
 ## Left: “Docker Hill”
 
 *A shepherds hut on the marshes, the other side of the railway line, now demolished.*
@@ -379,6 +405,14 @@ I’m guessing that the following relate in some way to dwellings in or near “
 Docker Hill Farm, on the Monkton Marshes. Home for the LOVE family in the 1930’s. Richard LOVE was a shepherd, with 4/5 children, Richard (b1923); Ethel (b1927); Brenda (1929); Ivy (b1932); and they all lived in the shepherd’s hut and walked to Monkton School.
 
 Docker Hill – a shepherds’ cottage – Mr Alfred ‘Bill’ BAX (1876 – 1973 : aged 97). A shepherd with a family of 12. He later lived at #6 “Monkton Hall Cottages” in the 1973 census. His son was Richard BAX (1873-1967) a farm labourer, who worked at “Monkton Pastures?(Parsonage?) Farm” for 50+ years till his retirement aged 70.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707690/KW63g-alfie-bax-1966_n3qpv3.jpg
+:alt: An elderly man smoking a pipe
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707690/KW63g-alfie-bax-1966_n3qpv3.jpg
+:figclass: photo-thumb
+
+"Alfie Bax … one of the oldest residents of Monkton. He is 90 not out" – Isle of Thanet Gazette, 1966, photo Malcolm Sivier. Probably the Alfred 'Bill' Bax of this entry (see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md)). *From Karen Wolstenhulme's archive.*
+```
 
 Mr MANSFIELD a shepherd at Docker Hill; and previously Mr CARVELL. The cottage was 2 marshy fields past the railway line. It was demolished after WW2. The bricks and tiles were used to build an extension to #133 “Waggon Cottage”.
 
@@ -433,6 +467,7 @@ Arthur & Cecil BEAN lived in Royal Exchange in about 1930 for 9 years, with 5 bo
 - “Monkton Court Drove” - Walter (1897) HOOD cowman & wife Emily (1892) HOOD. Also Norman HOOD (b1919) poultryman. Stanley HOOD (b1924). Elizabeth GORE nee Hood (b1926) [ + 2 wartime redacted ].
 ```
 
+(monkton-court-farm)=
 ## Left: “Monkton Court Farm”
 
 *Grade II listed in 1986.*
@@ -440,6 +475,22 @@ Arthur & Cecil BEAN lived in Royal Exchange in about 1930 for 9 years, with 5 bo
 According to Ted NORRIS in 1991, who worked his whole life at the Farm, the Farm had 130 short horn pedigree cows, 400 Thanet Down/Romney Marsh sheep, 24 white turkeys in 1934 (but 15,000 in 1985!) He worked mostly with the cows (except during WW2).
 
 It was a model farm – and nothing was wasted. Dairy herd of short horns, a flock of Thanet Down sheep, a breed that the Farm developed. Shepherd was Mr PETLEY. Waggoner was Mr Eddie FINCH, Mr W. ‘Billie’ ANDREWS was the 2nd mate.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
+:alt: A man trimming a ram's feet beside a hurdle pen of sheep, with a sheepdog lying nearby
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707763/KW54-thanet-down-rams-1957_co4sbm.jpg
+:figclass: photo-thumb
+
+Mr J. W. Smith of Monkton Court Farm trimming the feet of Thanet Down rams on Sarre Marshes, 1957. Sunbeam photo – see [Other Farming Stories](../../farming/farm-news-1957.md). *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707734/KW63f-turkey-plucking-1966_p0eipm.jpg
+:alt: Women in a plucking shed with turkeys hanging up
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707734/KW63f-turkey-plucking-1966_p0eipm.jpg
+:figclass: photo-thumb
+
+Women farmhands plucking turkeys at Michael Smith's turkey farm, 1966. Isle of Thanet Gazette, photo Malcolm Sivier. *From Karen Wolstenhulme's archive.*
+```
 
 The Farm used to grow peas for “Smedleys Frozen Peas”. It meant a 5am start because the crop had to be at the factory in Faversham for processing within 30 minutes (2 hours was also mentioned?)
 
@@ -485,6 +536,7 @@ The report says: “Eileen Potter (who works on the farm minding young turkeys) 
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – M.J.W. SMITH (Monkton Ct Farm); M.J.W. SMITH (“Monkton Court”); unnamed (“The Lodge”); P.T.S. BROOK (“The Old Stables”); Miss N SIMPSON (“The Cottage”);
 - **1994 Parish Council “Centenary Celebrations”** – M.J.W. SMITH (Monkton Ct Farm); M.J.W. SMITH (“Monkton Court”); M.H. CLEVEN (“The Lodge”); P.M. RITCHIE (“The Old Stables”); C.I. BELL (“The Cottage”).
 
+(village-stocks)=
 ## Left: Village Stocks
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1793644893/Watercolour_-_Stocks_qpow3b.jpg
@@ -503,7 +555,6 @@ The Stocks, Monkton – tinted drawing by Frederick Adcock.
 The church and the stocks (old postcard).
 ```
 
-
 Stocks have stood in front of the Church since the C15th. They are a feet restraining device used as a form of corporal punishment and public humiliation. Victims may be insulted, kicked, tickled, spat on, or subjected to other inhumane acts – including traditionally the throwing of rotten tomatoes! England’s “Statute of Labourers 1351” prescribed the use of the stocks for ‘unruly artisans’ and required that every town and village erect a set of stocks. The 1351 Act was repealed in 1863, but it has never formally been abolished!
 
 A Grade II Listed structure by English Heritage from 1963. It’s not thought that the present stocks have any antiquity. They have been sold and replaced many times over the years, sometimes even sold to American military based at Manston – a memento of “ye olde merrie England!”!
@@ -515,6 +566,8 @@ It’s known that c1770, local gang leader John GAMBRILL was put in the Stocks f
 Interestingly one old photo shows two stocks together, the second one having a cover above it !
 
 In 1988, Monkton took 2nd place in a county-wide competition organised by The Men of Trees. The prize was a free tree and 5 shrubs donated by the Kent Messenger Group – publishers of the Thanet Extra – who sponsored the contest. A spokesman for Monkton Parish Council said it was intended to plant a Golden Hornet on the triangle of land by the village stocks. Now you know!
+
+For a 1937 British Pathé film of the stocks, see [The Stocks on Film, 1937](../../houses-and-places/stocks-on-film-1937.md) in Houses & Places.
 
 ## Left: “St Mary Magdalene Church”
 
@@ -550,7 +603,6 @@ West view – engraving by W. Deeble after G. Shepherd.
 The porch and tower – tinted drawing by Frederick Adcock.
 ```
 
-
 There are [other places on this website](../../../church/index.md) which will give a fuller account of the history of the village Church.
 
 St Mary Magdalene is the smallest of Thanet’s seven ancient churches, and although mentioned in the Doomsday Book of 1086, the present church is basically Norman, dating from around 1190. It has a simple design of chancel, nave, porch, tower and now with a peal of 6 bells. The churchyard is the last in Thanet open for church burials and is looked after by volunteers. In 1963 it was designated as a Grade I listed building – the highest level of historical antiquity.
@@ -585,10 +637,15 @@ The 1901 census was very poorly listed! It’s usually listed in house order, so
 
 ```
 
+(church-row-cottages)=
 ## Left: “Church Row Cottages”
 
 ```{note}
 At one time there were 6 individual cottages, but some have been combined over the years.
+```
+
+```{seealso}
+The six Church Row cottages were sold as Lot 3 of a property auction in April 1912 – see [The 1912 Property Auction](../../houses-and-places/auction-1912.md). The tenants it names match the 1911 census below.
 ```
 
 - **1911 census** – #1 “Church Row Cottages” - James FULLER (b1866) gardener & wife Ellen Eliza (b1874) FULLER. Also children :- Reginald 9; Albert 7; Edward 4; Lillian 3; and Edwin 9mth, FULLER.

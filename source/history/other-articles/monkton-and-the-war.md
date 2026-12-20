@@ -70,6 +70,10 @@ It is also documented that an out-station was located at Gore Street Farm, which
 
 ---
 
+```{seealso}
+A Royal Engineer's memory of being billeted "in a large house at Monkton" in 1940: {doc}`Billeted at Monkton, 1940 <royal-engineers-1940>`.
+```
+
 ## Credits
 
 - **Text:** Andy Kershaw

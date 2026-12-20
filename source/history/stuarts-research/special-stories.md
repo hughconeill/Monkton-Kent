@@ -67,6 +67,16 @@ It’s remembered that a familiar part of daily village life would be the visits
 
 People often ask about the “SEAMARK”. What was it? Where was it? The Seamark ROAD! obelisk, about 30 feet high, on the brow of the hill on Seamark Road (but now covered over by Thanet Earth) was built in1791 by Trinity House to replace a windmill (taken down in about 1782, but it ended up in nearby Sarre as the predecessor of the present mill) which had stood on the spot for many years, as a marine navigation aid, of brick construction. This was demolished about 1922, and Charles Igglesden wrote in 1932 that the inscribed foundation stone can still be seen in the rock garden of Monkton Court.
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698482/KW10a-seamark-obelisk-1923_yha1ya.jpg
+:alt: Sepia photograph of the Seamark, a tall brick obelisk, with a ladder against it
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698482/KW10a-seamark-obelisk-1923_yha1ya.jpg
+:figclass: photo-thumb
+
+The Seamark, Seamark Road, 1923. *From Karen Wolstenhulme's archive.*
+```
+
+For what archaeologists found on the site, and a 1923 map showing where it stood, see [The Seamark](../houses-and-places/seamark.md) in Houses & Places.
+
 ## Deported!
 
 NEWSPAPER REPORT – “Landowners Greed Sparked Rural Revolt.” 1830 ‘Swing Riots’ started at Lower Hardres in Kent, wanting higher wages and an end to the threshing machine. Troops were sent in to end the riots. 19 were sentenced to death; 738 transported to Tasmania/Australia; 644 imprisoned; 7 fined; 1 whipped; 800 acquitted or bound over to keep the peace.”
@@ -191,6 +201,17 @@ The Village Shop was not the only place where you could shop. Fred Rolfe was the
 
 In a 1966 Isle of Thanet newspaper article, Monkton’s cobbler was featured :- “Fred was 78 (b1888), had lived in Monkton since 1919, and has been the village’s shoe-repairer for close on 60 years. Besides his soleing and heeling activities, he also stitches gloves, mends handbags and makes the occasional leather wallet and school satchel”.
 
+```{admonition} Note: ‘snob’
+:class: note
+
+‘Snob’ is an old word for a shoemaker or cobbler, in use from the late
+1700s. It wasn’t special to Kent: it was common slang across England in the
+1800s and early 1900s, and travelled to Australia and New Zealand too. Its
+origin is unknown. The meaning we know today – someone who looks down on
+others – took over from the 1840s, but country people went on calling the
+cobbler the ‘snob’ well into the 20th century.
+```
+
 ## Is it a plane?!
 
 In the 1980’s, when Manston International Airport was in its heyday, it wasn’t unusual to hear American F111 jets race across the sky. Or the Red Arrows in formation going off to an airshow or returning. And even Concorde landed at Manston and offered short trips around the Bay of Biscay, the North Sea, and even to Heathrow! There are internet videos of Concorde at Manston in the mid 1990’s. As well as emergency and day trip helicopters, the skies over Monkton have always been interesting.
@@ -233,6 +254,14 @@ The BBC News on Monday 26th November 2007 reported:- “GAS EXPLOSION IN WORKSHO
 ## Party time!
 
 Monkton has in the past had annual seasonal fairs, on 22nd July for the sale of hogs, and the other on 11 October for the sale of toys, which contributed to local trade, a tradition dating back to the parish’s time as a market town. These would be held at “The Vicarage”, “Monkton Court Farmhouse”, or “The Croft” because of their expansive private grounds able to accommodate stalls and music, maypole dancing and races, and refreshments etc.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797783559/Croft-village-fete_sx1pxs.jpg
+:alt: Children in white shirts dancing in pairs on a lawn, watched by a crowd under the trees
+:target: https://res.cloudinary.com/monkton/image/upload/v1797783559/Croft-village-fete_sx1pxs.jpg
+:figclass: photo-thumb
+
+A village fete in the back garden of “The Croft”: children dancing on the lawn.
+```
 
 ## Poo lottery!
 

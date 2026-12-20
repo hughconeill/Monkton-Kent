@@ -14,6 +14,10 @@ Serious bell ringing, presently for a Friday night practice, 5pm – 6pm, and oc
 
 By 2018, the Revd. Cawley had found two more light bells that were installed to make a more traditional peal of 6 bells, and bell ringers from far and wide visit Monkton on their tours and outings to ring quarter peals and the occasional peal.
 
+```{seealso}
+An address given in tribute to the Revd. David Cawley, from Karen Wolstenhulme's archive, is on the [Other Articles](../history/other-articles/david-cawley-address.md) page.
+```
+
 \#1 (F#) 24” 2cwt 3qt 17lb treble from 1961 comes from East Budleigh Church, Devon; 
 
 \#2 (E) 26” 3cwt 2qr 7lb from 1938 cast by Gillett & Johnston, Croydon;

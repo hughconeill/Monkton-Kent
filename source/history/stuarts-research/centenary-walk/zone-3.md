@@ -70,6 +70,22 @@ Living here in the 70’s & ‘80’s was Alice DAWSON (buried in Monkton Church
 
 *Dates from c1874.*
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
+:alt: Colour postcard of The Street with white fences and houses
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
+:figclass: photo-thumb
+
+The Street, Monkton, Thanet: the road by the Methodist Chapel, and beyond. Colour postcard. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
+:alt: Colour postcard of a village street with a horse and cart and people walking
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
+:figclass: photo-thumb
+
+Monkton, Thanet: the road by the Methodist Chapel, with a horse and cart; the stationer T. Pointer is leaning on the fence. Published by T. Pointer; stamped 7-Mar-1904 (the date is hard to read). *From Karen Wolstenhulme's archive.*
+```
+
 The land for the building of the Chapel belonged to “Golden Point Farm” next door, possibly by St Dunstan’s Blind Association (owners of “Golden Point Farm”).
 
 About 1971, a group of ladies from the village set up the “Monday Birds”, and they met at the Methodist Chapel once a month. It was an antidote to the men-only MENS INSTITUTE on the other side of the road. Some of the ladies involved were Julie COOK, Jackie PLUCKROSE, Marjorie CULLY, Beryl JAKEMAN, Jean FULLER, Nellie TAYLOR and Pat KIRKE.
@@ -100,9 +116,36 @@ During the late 1870s, the Reverend Ewan Maclachlan was among the first minister
 
 With every blessing - Lauraine Lee. (2026)
 
+(golden-point-farm)=
 ## Right: “Golden Point Farm” (also “Vulcan Villa”)
 
 It was a Market Garden small holding of 30 acres farmed by Clarence ‘Clary’ DAWS. “Golden Point Farm” was owned by St Dunstan’s Blind Association, a charity for WW1 blind veterans. Mr PINK was just such a blind veteran and he was a familiar figure in the village selling eggs from his chicken farm. The small holding had chickens, pigs and also arable crops. Clary was a valuable source of early employment for the youngsters of the village, getting their first taste of work at an early age, and having some cash to spend on treats. There used to be a well in the back garden, used by several of the villagers, but its location is not known.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698567/KW29a-golden-point-farm-1928_hrrcj6.jpg
+:alt: A woman and two girls at the gate and front door of a house
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698567/KW29a-golden-point-farm-1928_hrrcj6.jpg
+:figclass: photo-thumb
+
+"Golden Point", 1928: Betty Clegg (née Carlton, born 1920) with her mother and younger sister Mary. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698529/KW29b-golden-point-farm-betty_unbf9u.jpg
+:alt: A woman and a young girl at the door of a house
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698529/KW29b-golden-point-farm-betty_unbf9u.jpg
+:figclass: photo-thumb
+
+Golden Point Farm. Betty left Monkton when she was 13. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698542/KW30-golden-point-farm-hens-1929_hkxtw3.jpg
+:alt: A young man with a bucket feeding hens beside a hen house
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698542/KW30-golden-point-farm-hens-1929_hkxtw3.jpg
+:figclass: photo-thumb
+
+The back garden of Golden Point, with cousin Joe feeding the hens, 1929. *From Karen Wolstenhulme's archive.*
+```
+
+See also [Golden Point Farm](../../houses-and-places/golden-point-farm.md) in Houses & Places.
 
 - **1903 Kelly’s Directory** – named “Vulcan Villa” - W DOORNE
 - **1911 census** – named “Vulcan Villa” – William DOORNE (b1829) retired carpenter. + Servant Annie (b1863) HALES.
@@ -168,6 +211,7 @@ Doreen DAW was a well-known village personality, largely from her job as the car
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – J.W. KNIGHT.
 - **1994 Parish Council “Centenary Celebrations”** – J.W. KNIGHT.
 
+(delce-cottages)=
 ## Left: #1, #2, #3 “Delce Cottages” and #4 “The Old Post Office”
 
 *Dates from 1766 – 1799. Grade II listed in 1986.*
@@ -181,6 +225,24 @@ This rare post box is at the “Old Post Office”. The building itself was Grad
 By the 1850’s, after Rowland Hill’s Penny Postage Bill (1839), the postal service was universal across all villages.
 
 When the Village Post Office and Store closed in the 1990’s, Bernard COLE set up a small Post Office operation in the grounds of his building business next to the original C18th site.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707770/KW85d-old-post-office-post-box-ian-giles_mwyfai.jpg
+:alt: Close-up of the red wooden post box with its slot and enamel notice, framed by ivy
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707770/KW85d-old-post-office-post-box-ian-giles_mwyfai.jpg
+:figclass: photo-thumb
+
+The post box at the Old Post Office. Photo: Ian Giles. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707720/KW85a-old-post-office-door-and-post-box_pzhbnj.jpg
+:alt: A white-painted cottage with a red front door and a red post box set in the wall beside it
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707720/KW85a-old-post-office-door-and-post-box_pzhbnj.jpg
+:figclass: photo-thumb
+
+The front door of the Old Post Office, with the post box in the wall. Photo from the RamsgateHistory.com forum, 2010. *From Karen Wolstenhulme's archive.*
+```
+
+See also [The Old Post Office and its Post Box](../../houses-and-places/old-post-office.md) in Houses & Places.
 
 ```{admonition} Stuart's query – the 1911 census
 :class: note
@@ -217,6 +279,7 @@ The 1911 census lists an irregular block of 4 called “Doornes? Cottages” –
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – Jonathan Cole.
 - **1994 Parish Council “Centenary Celebrations”** – Jonathan Cole.
 
+(old-post-office)=
 ## #4 “The Old Post Office” (1921 “Carpenters Cottage”)
 
 - **1900** – Daisy DRAY (b1900) born in the house.
@@ -227,6 +290,14 @@ Bernard J. COLE was born here on 25th Feb. 1922. After Monkton School he was app
 - **1931** – George GORE (b1903) carpenter & wife Daisy (b1900) GORE nee Dray. Also son George GORE (b1931) carpenter / coffin maker.
 
 George GORE Snr started making coffins in 1924 and was one of the subjects of a 1966 Isle of Thanet Gazette article about Monkton. He’s made about 1,500 coffins over a career of 42 years, and each one takes about 5 hours to complete. He also played violin in the Methodist Chapel.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707714/KW63b-george-gore-coffin-maker-1966_p6mi9g.jpg
+:alt: A man leaning over a wooden coffin in his workshop
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707714/KW63b-george-gore-coffin-maker-1966_p6mi9g.jpg
+:figclass: photo-thumb
+
+George Gore at work on a coffin, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 - **1939 census** – George GORE (b1903) builder, carpenter, joiner & wife Daisy (b1900) GORE. Also son William George GORE (1929).
 - **1973 Parish Council “Monkton Guide” census** – George Gore.
@@ -248,6 +319,7 @@ Having very limited facilities themselves, Monkton School have used the Village 
 
 An old Conveyance Certificate dated 1922 from Mr H.T. Willett of Parsonage Farm to Mr A.W. Miller of Monkton Rd Farm AND Others – sold for £4 11s 4d (=£4.56p) – a piece of land SW of the public highway leading from Canterbury to Minster, and bought the year before from the Ecclesiastical Commissioners for England, forming part of the Drove Field. A ‘Prohibition’ notice says: “No building or any other erection shall be erected on the paid piece or parcel of land EXCEPT A VILLAGE HALL, and no such building erected thereon shall at any time be used except for the purposes of ENTERTAINMENTS, DANCES, CONCERTS and other events usually held in a Village Hall for the benefit and enjoyment of the residents in the village of Monkton”. Interesting to speculate that our Village Hall could have been built near Monkton Church?
 
+(mens-institute)=
 ## Left: “Men’s Institute”
 
 In the early 1900’s, to raise funds for the Men’s Institute, a posh garden party was suggested. It was held in the grounds of “Monkton Hall”, owned by Viscount MOLESWORTH, and their committee of ladies consisted of Viscountess MOLESWORTH, Mrs PATRY (ref. “Patry’s Cottages” on the site of “Barnside”???), Mrs Val SMITH, Mrs W.W. WILLIAMS (wife of the vicar), Mrs F de B COLLARD, Mrs H.T. WILLETT and Mrs BEVAN. There were live pets, a rifle range, a conjuror, refreshments, illuminated Chinese lanterns in the evening and music from the Buffs Army Band.
@@ -266,6 +338,24 @@ Another initiative for the Men’s Institute was the “Mother & Toddler” grou
 
 *Apologies for any other helpers who started this invaluable daily provision for Monkton village families yet are unnamed here.*
 
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698574/KW49a-mens-institute-building-site_zwkcck.jpg
+:alt: A small brick building surrounded by building materials
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698574/KW49a-mens-institute-building-site_zwkcck.jpg
+:figclass: photo-thumb
+
+The former Men's Institute building, now the Playgroup next to the Village Hall, on its building site. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698574/KW49b-mens-institute-front_kwdpkh.jpg
+:alt: A small brick building with a little boy in the doorway
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698574/KW49b-mens-institute-front_kwdpkh.jpg
+:figclass: photo-thumb
+
+The Men's Institute, with a little boy in the doorway; Delce Cottages and the old Monkton Post Office are on the left. *From Karen Wolstenhulme's archive.*
+```
+
+See also [The Men's Institute](../../houses-and-places/mens-institute.md) in Houses & Places.
+
 ## Right: “School House”
 
 ```{note}
@@ -279,6 +369,7 @@ At one time, teachers lived on site in the right-hand end section of the School.
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – (unnamed).
 - **1994 Parish Council “Centenary Celebrations”** – (unnamed).
 
+(monkton-school)=
 ## Right: “Monkton C of E Primary School”
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1786112617/Monkton_School_postcard_bxmhh6.png
@@ -288,7 +379,6 @@ At one time, teachers lived on site in the right-hand end section of the School.
 
 The village school (old postcard).
 ```
-
 
 ```{note}
 A free school tied to church endowments and based at Monkton Vicarage served the community prior to the construction of a purpose-built school in 1872.
@@ -396,6 +486,8 @@ In the 1987 hurricane, Friday 16th October, the school wall fell down, but Schoo
 
 *Time to buy Miss Player an alarm clock ?*
 
+For newspaper cuttings and photographs of the school from 1974 to 1991 – including the 1981 campaign that saved it from closure – see [Monkton School, 1974–1991](../../village-life/monkton-school.md) in Village Life.
+
 ## Right: #1 - #6 “Parsonage Cottages”
 
 ```{admonition} Stuart's query
@@ -414,6 +506,7 @@ I’m guessing that these include #1, “Waggon Cottage”, and “Cherry Tree C
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – J Seymore.
 - **1994 Parish Council “Centenary Celebrations”** – Philip Bowman.
 
+(waggon-cottage)=
 ## #2 “Parsonage Cottages” (“Waggon Cottage”)
 
 *Dates from 1740.*
@@ -427,6 +520,29 @@ In the late ‘60’s, Bernard COLE made 2 cottages into 1 for Londoner Mr ELSTR
 Parish Council chairman Robin TAPSALL (b1945) also lived here. Between 1961 – 62 he was a wrestler, known as “Young Robby”.
 
 Renowned British artist Gilbert RUMBOLD (1896 – 1974) has made drawings of this traditional old cottage – in a style that he has used in many other paintings of old village buildings.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
+:alt: Pen-and-ink drawing of the front of Waggon Cottage, dated 1741 on the gable
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694555/WC01-waggon-cottage-exterior-rumbold_ezl3ij.jpg
+:figclass: photo-thumb
+
+"Waggon Cottage · Monkton · Kent": pen-and-ink drawing by Gilbert Rumbold. *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
+:alt: Pen-and-ink drawing of the beamed interior of Waggon Cottage with an inglenook fireplace
+:target: https://res.cloudinary.com/monkton/image/upload/v1797694541/WC02-waggon-cottage-interior-rumbold_uanpsl.jpg
+:figclass: photo-thumb
+
+Inside Waggon Cottage: pen-and-ink drawing by Gilbert Rumbold. *From Karen Wolstenhulme's archive.*
+```
+
+```{admonition} Update, December 2026
+:class: note
+
+Waggon Cottage is now known as Cherry Tree Cottage (compare the next entry). See
+[Gilbert Rumbold and Waggon Cottage](../../other-articles/gilbert-rumbold-waggon-cottage.md).
+```
 
 - **1973 Parish Council “Monkton Guide” census** – R Alstrom.
 - **1977 Parish Council “Silver Jubilee Souvenir Guide”** – R Barnes.
@@ -458,6 +574,7 @@ Is this #2 ??? 1911 census - Harry MARSH (b1880) cowman & wife Alice (b1881) MAR
 - **1981 Parish Council “Royal Wedding Souvenir Guide”** – G Gates
 - **1994 Parish Council “Centenary Celebrations”** – A Berryman
 
+(glenfred)=
 ## #4 “Parsonage Cottages”
 
 - **1921 census** – James LARKIN (b1875) cowman & wife Eliza (b1882) LARKIN. And son Charles LARKIN (b1905).
@@ -469,6 +586,14 @@ Is this #2 ??? 1911 census - Harry MARSH (b1880) cowman & wife Alice (b1881) MAR
 
 Several villagers remember that opposite here was where Fred ROLFE (b1888), the village cobbler, used to live, at # “Glenfred”. They particularly recall that they could knock on the back door and with their hard earnt pennies buy sweets, fizzy pop and single cigarettes from him and his wife. In a newspaper article from 1966 that featured him and Monkton Village, he was still working at the age of 78!
 ## #5 “Parsonage Cottages”
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707705/KW63i-frederick-rolfe-shoe-repairer-1966_iyaxx2.jpg
+:alt: An elderly man in a cap and glasses mending a shoe
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707705/KW63i-frederick-rolfe-shoe-repairer-1966_iyaxx2.jpg
+:figclass: photo-thumb
+
+Frederick Rolfe, the village shoe-repairer, aged 78, in 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 - **1921 census** – Walter WATSON (b1884) cowman & wife Georgina (b1883) WATSON. Also children :- Hilda 13; Harold 12; Jessie 10; Bertie 3, WATSON.
 - **1939 census** – Alfred BARHAM (b1897) cowman & wife Maisie (b1904) BARHAM. Also Elsie FOREMAN nee Barham (b1924).

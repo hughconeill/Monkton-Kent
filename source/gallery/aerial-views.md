@@ -1,6 +1,6 @@
 # Aerial Views
 
-Monkton from the air: the Foxhunter Park caravan site and village street in years past, and the whole village in 2025. Back to the main [Gallery](../gallery.md).
+Monkton from the air: the Foxhunter Park caravan site and village street in years past, and the whole village in 2025. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -45,6 +45,15 @@ Aerial view of Foxhunter Park with caravans and tents. [Date unknown]
 ```
 ^^^
 Aerial view of Monkton in 2025, with the church in the foreground.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698712/KW40-aerial-monkton-street-2003_yllfd6.jpg
+:alt: Newspaper aerial photograph of Monkton Street and the fields around it
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698712/KW40-aerial-monkton-street-2003_yllfd6.jpg
+```
+^^^
+"Monkton Street, Monkton": aerial view from Parsonage Fields to Monkton School. *Isle of Thanet Gazette*, 18-Jul-2003.
 :::
 
 ::::

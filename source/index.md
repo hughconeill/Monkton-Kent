@@ -3,17 +3,17 @@
 Welcome to the community history archive for Monkton. 
 This is an ongoing project to gather information and personal histories in the village led by Stuart Horsburgh.
 
-```{admonition} Version 3 – December 2026 (released 9 December)
+```{admonition} Version 4 – December 2026 (released 20 December)
 :class: tip
 
-**New in this version:**
-- [Other Articles](history/other-articles/index.md) – a new History section for articles by other writers:
-  - [Monkton and the War](history/other-articles/monkton-and-the-war.md) – Andy Kershaw on the village's Second World War defences, from the Home Guard to the secret auxiliary unit codenamed "Gherkin"
-  - [Hopping in Kent](history/other-articles/hopping-in-kent.md) – W. A. Deighton on the Kent hop industry, with photographs of the hop harvest at Walters Hall Farm
-  - [Monkton Village](history/other-articles/monkton-village.md) – Michael David Mirams's history of the village, from the monks' farmstead of 961 to the Royal Exchange coaching inn
-- The [Gallery](gallery.md) is now arranged in folders – the Church, Farming & Hops, Pubs, the Post Office, the Stocks & War Memorial, and Aerial Views – with many new photographs, including The Croft in 1913, the Royal Exchange, Monkton Street in 1916 and Henry Robinson's 1642 will board
-- New photographs on the [Centenary Mile Walk](history/stuarts-research/centenary-walk/index.md) and in [Special Stories](history/stuarts-research/special-stories.md)
-- More contributors thanked on the [Credits](credits.md) page, including Andy Kershaw and Karen Wolstenhulme, whose archive the hopping and village articles came from
+**New in this version** – mostly from Karen Wolstenhulme's archive of Monkton photographs, newspaper cuttings and articles:
+- New History sections:
+  - [Farming](history/farming/index.md) – hop picking at Walters Hall Farm, W. A. Deighton's Hopping in Kent, and [Other Farming Stories](history/farming/farm-news-1957.md), from a record-breaking cow to Christmas turkey plucking
+  - [Village Life](history/village-life/index.md) – the May Queen of 1950, the 1953 Coronation, fetes and flower shows, the village school, newspaper features on Monkton in 1966 and 1970, the Monkton News's [Down Memory Lane](history/village-life/down-memory-lane.md) census articles, and the [1977](history/village-life/silver-jubilee-1977.md) and [2002](history/village-life/golden-jubilee-2002.md) Jubilees
+  - [Houses & Places](history/houses-and-places/index.md) – Golden Point Farm, the Men's Institute, the caravan site that became Foxhunter Park, the Old Post Office's rare post box, the Seamark, the stocks on film, and [historic maps](history/houses-and-places/historic-maps.md) back to a medieval map of Thanet
+- More [Other Articles](history/other-articles/index.md): Gilbert Rumbold's drawings of Waggon Cottage, Jonathon Cole's fifty years at W.S. Cole & Son, a Royal Engineer billeted at Monkton in 1940, and an address for the Reverend David Cawley
+- Many more photographs, with new [Gallery](gallery.md) folders for Streets & Houses, Village Life, Foxhunter Park, the School and Maps – and many added to the [Centenary Mile Walk](history/stuarts-research/centenary-walk/index.md) where a house had no picture before
+- Links now take you straight to the story you want, for example "Party time!" in [Special Stories](history/stuarts-research/special-stories.md#party-time)
 
 **Also on the website:** the church, its memorials and the full churchyard survey; Stuart Horsburgh's research, including the Centenary Mile Walk of 1926; Terry Marsh's Monkton News columns; Monkton's origins, listed buildings and the other Monktons around the world; and printable volumes on the [Downloads](downloads.md) page.
 

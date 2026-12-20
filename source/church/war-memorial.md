@@ -192,8 +192,8 @@ which has a Commonwealth War Grave headstone.
 
 Poems studied by Monkton School children with their headteacher, Mrs
 Janet Graham, as part of their project on the two World Wars (see
-“We will remember them”! in
-[Special Stories](../history/stuarts-research/special-stories.md)).
+[“We will remember them”!](../history/stuarts-research/special-stories.md#we-will-remember-them)
+in Stuart's Special Stories).
 
 ### “For the Fallen” by Laurence Binyon (September 1914)
 

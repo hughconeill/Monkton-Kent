@@ -99,7 +99,6 @@ Ginger the cart horse in the public bar of the New Inn, 1951.
 Landlord Mr H MILLS pours Ginger a pint, 26 October 1951.
 ```
 
-
 It later became the “White Stag” in the 1960’s, and briefly in recent times the “Olive Tree”, “the Stag”, and then “The New Stag” – and in 2026 it is presently closed. Originally a small beer house from after the Napoleonic Wars (1815). The Duke of Wellington’s Beer Act of 1830 enabled any householder, for just 2 guineas a year (£2 5p : – : a guinea=21 shillings), to retail only beer between 4am and 10pm. It was naively believed that these ‘Tom & Jerry’ shops would wean the social drinker from the rotgut of spirits to ‘wholesome’ beer. In practice tipplers became just as soaked on beer as they ever did on gin, and ‘beer shops’ acquired a reputation as disorderly houses. In 1872 it was formerly named “The New Inn”.
 
 The pub has belonged to a succession of breweries including Flints of Canterbury, Fremlins, and Shepherd Neame of Faversham.
@@ -117,6 +116,15 @@ Brian instigated a lot of sympathetic modernisations to the pub, including insid
 It was a busy and popular pub, with coach parties from Blue Rambler Coaches of Cliftonville and other coach Countryside Tours.
 
 The “White Stag” pub sign was also a popular question for car treasure hunt rally quizzes to drive to and find :- (e.g. “When is a stag a turkey?!)
+
+```{admonition} Update, December 2026
+:class: note
+
+The answer: a male turkey is called a stag. The pub's name comes from the
+turkey farm at Monkton Court Farm, whose sheds were down The Drove below the
+church (see [Monkton Court Farm](zone-4.md#left-monkton-court-farm)), and the White Stag's sign showed a white turkey – see the
+[Pubs gallery](../../../gallery/pubs.md).
+```
 
 Jerry RUSH was the resident pianist / organist, playing for busy Saturday evenings 7pm – 10.30pm; and just as busy for the Sunday lunchtime trade from 1200 till 2pm (the old opening hours in the ‘70’s!) There were crowds queueing at the door, and for ‘health & safety’ reasons there may have been ‘extended’ opening hours occasionally! It was always popular with the nearby “Foxhunter Park” clientele.
 
@@ -143,6 +151,7 @@ The local constabulary, Ken JONES from Monkton, and Bob SMITH from Minster (name
 - ???1986 Mike HODGSON
 - **1994 Parish Council “Centenary Celebrations”** – A.J. Martin.
 
+(forge)=
 ## Left: “Forge” / ‘Smithy’ (demolished)
 
 In the present car park of “The White Stag” pub, on the right-hand side, old photographs show that here was the site of the ‘Smithy’, where Fred Harrison in the 1950’s was the renowned farrier and blacksmith – a very important person in an agricultural village where horses were kept for ploughing, leisure riding, pulling carts, and transport to nearby towns. Farm and cart tracks came before the tarmac roads we experience today.
@@ -150,6 +159,14 @@ In the present car park of “The White Stag” pub, on the right-hand side, old
 Albert BURTON operated the “Forge” with the help of various good tradesmen e.g. Mssr McNALLY, father & son; Ted BINGHAM; J. APPLETON; and Fred HARRISON.
 
 In a 1966 Isle of Thanet newspaper article on Monkton, Fred HARRISON says : “I still shoe about 40 horses a month, although these are now mainly riding horses as opposed to the old-fashioned cart-horses”.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797707709/KW63j-fred-harrison-blacksmith-1966_kuulj4.jpg
+:alt: A blacksmith holding up a grey horse's hoof to shoe it
+:target: https://res.cloudinary.com/monkton/image/upload/v1797707709/KW63j-fred-harrison-blacksmith-1966_kuulj4.jpg
+:figclass: photo-thumb
+
+Fred Harrison shoeing a 15-year-old grey cart-horse at his forge, 1966. Isle of Thanet Gazette, photo Malcolm Sivier – see [Let's Take a Look at Monkton, 1966](../../village-life/monkton-1966.md). *From Karen Wolstenhulme's archive.*
+```
 
 When Drake & Fletcher built their engineering business opposite the pub and smithy, a smithy was built at the rear of their premises, and the original smithy demolished in favour of the pub car park you see now.
 
@@ -162,6 +179,22 @@ There was no gap between the pub and the smithy, so horses needing to get to the
 ## Right: “Drake & Fletchers” (demolished)
 
 The buildings were opposite the pub and established in the early 1950’s. They were a successful Maidstone based company of engineers and farming services - agricultural engineers. A Smithy was built at the back of the business, and blacksmith Fred Harrison moved there when his Smithy next to the pub opposite, was demolished. They lost their dealership contract with John Deere and closed down soon afterwards. Then it was bought by DOWNFAST DEMOLITION and later sold for a housing development.
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698553/KW04b-drake-and-fletcher-advert_dhpa0n.jpg
+:alt: Newspaper advertisement for Drake & Fletcher, Monkton, telephone Monkton 233
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698553/KW04b-drake-and-fletcher-advert_dhpa0n.jpg
+:figclass: photo-thumb
+
+Newspaper advertisement: Drake & Fletcher Ltd, Monkton (telephone Monkton 233) – "complete service for Kent farmers". *From Karen Wolstenhulme's archive.*
+```
+
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698560/KW04a-drake-and-fletcher-vigzol-advert_hc1fuk.jpg
+:alt: Newspaper advertisement: Change to Vigzol for good, Drake & Fletcher, Monkton
+:target: https://res.cloudinary.com/monkton/image/upload/v1797698560/KW04a-drake-and-fletcher-vigzol-advert_hc1fuk.jpg
+:figclass: photo-thumb
+
+Newspaper advertisement: "Change to Vigzol for good" – Drake & Fletcher of Monkton, distributors in East Kent. *From Karen Wolstenhulme's archive.*
+```
 
 ## Left: “Village Shop And Post Office”
 
@@ -180,7 +213,6 @@ Monkton Post Office (Frith’s postcard).
 
 The Shop & Post Office, right, next to the New Inn.
 ```
-
 
 Shop first mentioned in the 1881 census, run by grocer and master baker John LAMB. In 1882 Kelly Directory John LAMB is listed as Post Office receiver. John LAMB was the 1st Parish Council chairman from 1894-99. He died in 1900, is buried in the Monkton churchyard, and he has a plaque in the Methodist Chapel for his service.
 
@@ -223,7 +255,6 @@ The Hornby model – back.
 
 The Hornby model. More views in the [Gallery](../../../gallery.md).
 ```
-
 
 - **1881 census** – John LAMB.
 - **1882 Kelly’s Directory** – John LAMB – Post Office receiver.
@@ -290,7 +321,6 @@ The mystery house – rear view.
 
 Aerial view looking south, showing the mystery house (date unknown).
 ```
-
 
 ## Left: #1 “Walters Hall Cottages”
 
@@ -381,6 +411,7 @@ It’s thought the Mystery Houses #7 & #8 “Walters Hall Cottages” were demol
 - **1911 census** – Ernest Jesse IRELAND (b1866) & wife Rosa (b1870) IRELAND. Also 8 children :- Ellen 19; Emily 14; Frederick 12; Annie 10; Samuel 9; Celia 7; Edward 4; Frank 2, IRELAND.
 - **1939 census** – Elizabeth WRAIGHT (b1887) & Elizabeth WRAIGHT (b1909). + Isabel CURTIS nee Wraight (b1916) convalescent.
 
+(walters-hall-caravan-site)=
 ## Left: “Walters Hall Caravan Site” (now “Foxhunter Park”)
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1793643671/MNK_102_AerialFoxhunters_ffqveq.png
@@ -399,7 +430,6 @@ Foxhunter Park from the air, looking north (date unknown).
 Foxhunter Park with caravans and tents (date unknown).
 ```
 
-
 When the caravan site was started in the early 1950’s by Harry RADCLIFFE, the first caravan to be installed there was by Mrs FORD, whose late husband was the Postmaster General of Peru! During the years after WW2, caravan parks met a growing demand for cheaper holidays and were very popular.
 
 The site used to be a FULLER’S Farm field, and WW1 Peace Celebrations were held there – old villagers remembering a meal, races, and being given a ‘Peace Mug’.
@@ -415,6 +445,8 @@ Popular animals at the Park were Harvey the Cockatoo (1980-2005), Ringo the flam
 It had a £1m Mediterranean water feature garden with koi carp added in the ‘80’s, that was opened by entertainers Don Estelle and Windsor Davies from the TV series “It Ain’t Half Hot Mum!”
 
 There was a 1998 Channel 4 reality TV programme called “Holiday Park” that was an intriguing insight into the Park and its owner Colin Saunders. The Park also featured in a Channel 4 tv show “Four in a Bed” in October 2015 with a couple that lived on the Park.
+
+For postcards of the caravan site in the 1960s and 1970s, see [Walters Hall Caravan Site](../../houses-and-places/walters-hall-caravan-site.md) in Houses & Places.
 
 ```{admonition} 1901 census – entries not yet matched to a house
 :class: note
