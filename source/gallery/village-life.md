@@ -164,4 +164,22 @@ The Golden Jubilee party on the Sports Field, June 2002. See {doc}`The Golden Ju
 Cutting the cake at the Jubilee party, 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797719972/KW92-maypole-dancing-silver-jubilee-1977_xm7spk.jpg
+:alt: Children gathered round a maypole with ribbons, with adults watching
+:target: https://res.cloudinary.com/monkton/image/upload/v1797719972/KW92-maypole-dancing-silver-jubilee-1977_xm7spk.jpg
+```
+^^^
+Children preparing to dance round the maypole for the Queen's Silver Jubilee, 1977. See {doc}`Silver Jubilee Maypole Dancing, 1977 </history/village-life/silver-jubilee-1977>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797710394/KW87a-golden-jubilee-booklet-2002-cover_frvmlq.jpg
+:alt: Booklet cover with a crown in a laurel wreath and the number 50
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710394/KW87a-golden-jubilee-booklet-2002-cover_frvmlq.jpg
+```
+^^^
+The cover of the Parish Council's Golden Jubilee booklet, 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.
+:::
+
 ::::

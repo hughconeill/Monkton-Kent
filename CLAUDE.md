@@ -291,9 +291,13 @@ without Sphinx warnings/errors and renders as expected.
   `Version_3`): `gallery.md` has a "Folders" grid of `:link:` cards (with an
   `:img-top:` thumbnail and a photo count — update the count when adding),
   then "Other photographs"; each folder is a page in `source/gallery/`
-  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials, Monkton Street in 2003 and Monkton in 2025; `streets-and-houses.md`: old postcards/photos of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute, the Seamark; `foxhunter-park.md`: postcards of Walters Hall Caravan Site / Foxhunter Park; `school.md`: the village school 1960s–1991; `maps.md`: the historic maps and the 1923 Seamark map), listed in
+  (`church.md`: church and churchyard; `farming-and-hops.md`: haystacks, Terry Marsh's farm photos, the `Hop…` hop-harvest photos and the `Farm…` 1957 cuttings; `village-life.md`: the `VL…` May Queen, beauty-contest and fete photos; `pubs.md`: New Inn/White Stag (incl. Ginger and the bolognese contest) and the Royal Exchange; `post-office.md`: the Village Shop & Post Office and its Hornby model; `stocks-and-war-memorial.md`: the stocks and the war memorial — the memorial is next to the church but not part of it, so its photos aren't in the Church folder; `aerial-views.md`: Foxhunter Park aerials, Monkton Street in 2003 and Monkton in 2025; `streets-and-houses.md`: old postcards/photos of The Street, The Drove, The Croft, Walters Hall, Golden Point Farm, the Men's Institute, the Seamark; `foxhunter-park.md`: postcards of Walters Hall Caravan Site / Foxhunter Park; `school.md`: the village school 1960s–1991; `maps.md`: the historic maps and the 1923 Seamark map), listed in
   a hidden toctree at the bottom of `gallery.md`. New photos go in the
-  matching folder page, or "Other photographs" if none fits. On folder
+  matching folder page, or "Other photographs" if none fits. **Every photo
+  shown on a page must also be in the gallery** (user, Dec 2026); the only
+  exceptions are the "whole cutting"/"page" scans of newspaper cuttings and
+  the zone maps. Don't add the same picture twice (check for duplicate
+  postcards before adding; merge the captions instead). On folder
   pages, `{doc}` links in captions must be absolute (`/church/war-memorial`)
   because the page is one directory down.
   Article pages (currently Stuart's Research) embed gallery photos as small

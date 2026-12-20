@@ -1,6 +1,6 @@
 # Streets & Houses
 
-Old postcards and photographs of Monkton's streets, houses and landmarks: The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
+Old postcards and photographs of Monkton's streets, houses and landmarks: The Street, The Drove, The Croft, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark. Many of the postcards here come from Karen Wolstenhulme's archive (see [Credits](../credits.md)). Back to the main [Gallery](../gallery.md).
 
 ```{admonition} Click and zoom to expand!
 :class: tip
@@ -12,21 +12,12 @@ Click on the image to open the photograph full-screen, click the **back** button
 :gutter: 3
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698579/KW20-monkton-46-48-saxon-series-1905_sqnbsc.jpg
-:alt: Sepia photograph of a large house side-on to the street behind a white fence
-:target: https://res.cloudinary.com/monkton/image/upload/v1797698579/KW20-monkton-46-48-saxon-series-1905_sqnbsc.jpg
-```
-^^^
-Monkton, 1905: the large house side-on to The Street behind its white fence, near the Walters Hall oast (nos. 46 & 48). From The Saxon Series, Kent Archives.
-:::
-
-:::{grid-item-card}
 ```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698554/KW10b-monkton-46-48-postcard-1907_q3qsrd.jpg
 :alt: Postcard of a house behind a white picket fence, with trees
 :target: https://res.cloudinary.com/monkton/image/upload/v1797698554/KW10b-monkton-46-48-postcard-1907_q3qsrd.jpg
 ```
 ^^^
-Monkton: nos. 46 & 48, the big house side-on to the road, with its white picket fence. Postcard stamped ?-Mar-1907.
+Monkton: nos. 46 & 48, the big house side-on to The Street behind its white fence, near the Walters Hall oast. The Saxon Series postcard; this copy is stamped ?-Mar-1907, and Kent Archives' copy is dated 1905.
 :::
 
 :::{grid-item-card}
@@ -44,16 +35,7 @@ Monkton, Thanet: the road by the Methodist Chapel, with a horse and cart; the st
 :target: https://res.cloudinary.com/monkton/image/upload/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
 ```
 ^^^
-The Street, Monkton, Thanet: the road by the Methodist Chapel. Colour postcard.
-:::
-
-:::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698583/KW41b-the-street-colour-postcard_nhrxvl.jpg
-:alt: Colour postcard of The Street with the chapel, white fences and a large tree
-:target: https://res.cloudinary.com/monkton/image/upload/v1797698583/KW41b-the-street-colour-postcard_nhrxvl.jpg
-```
-^^^
-The Street, Monkton, Thanet, showing the Methodist Chapel and beyond. Colour postcard.
+The Street, Monkton, Thanet: the road by the Methodist Chapel, and beyond. Colour postcard.
 :::
 
 :::{grid-item-card}
@@ -171,6 +153,24 @@ The Men's Institute, with a little boy standing in the doorway. Delce Cottages a
 ```
 ^^^
 Inside Mr. Alstrom's "wheelhouse", two 1740 cottages joined together, 1966 – probably Waggon Cottage, now Cherry Tree Cottage. See {doc}`Let's Take a Look at Monkton, 1966 </history/village-life/monkton-1966>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842261/The_Croft_1913_wbhrev.jpg
+:alt: The Croft, 1913
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842261/The_Croft_1913_wbhrev.jpg
+```
+^^^
+“The Croft” in 1913. See {doc}`Zone 1 of the Centenary Mile Walk </history/stuarts-research/centenary-walk/zone-1>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842285/Croft_Garden_1920s_w6pjis.jpg
+:alt: In the garden of The Croft, 1920s
+:target: https://res.cloudinary.com/monkton/image/upload/v1796842285/Croft_Garden_1920s_w6pjis.jpg
+```
+^^^
+In the garden of “The Croft”, 1920s. See {doc}`Zone 1 of the Centenary Mile Walk </history/stuarts-research/centenary-walk/zone-1>`.
 :::
 
 ::::

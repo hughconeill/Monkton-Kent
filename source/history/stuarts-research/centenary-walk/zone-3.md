@@ -70,20 +70,12 @@ Living here in the 70’s & ‘80’s was Alice DAWSON (buried in Monkton Church
 
 *Dates from c1874.*
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698583/KW41b-the-street-colour-postcard_nhrxvl.jpg
-:alt: Colour postcard of The Street with the chapel, white fences and a large tree
-:target: https://res.cloudinary.com/monkton/image/upload/v1797698583/KW41b-the-street-colour-postcard_nhrxvl.jpg
-:figclass: photo-thumb
-
-The Street, Monkton, Thanet, showing the Methodist Chapel and beyond. Colour postcard. *From Karen Wolstenhulme's archive.*
-```
-
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
 :alt: Colour postcard of The Street with white fences and houses
 :target: https://res.cloudinary.com/monkton/image/upload/v1797698548/KW28a-the-street-methodist-chapel_efaz4j.jpg
 :figclass: photo-thumb
 
-The Street, Monkton, Thanet: the road by the Methodist Chapel. Colour postcard. *From Karen Wolstenhulme's archive.*
+The Street, Monkton, Thanet: the road by the Methodist Chapel, and beyond. Colour postcard. *From Karen Wolstenhulme's archive.*
 ```
 
 ```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg

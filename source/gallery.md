@@ -73,7 +73,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :img-alt: The Monkton May Queen and her attendants, 1950
 
-17 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966, and the 2002 Golden Jubilee.
+19 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966, and the 2002 Golden Jubilee.
 :::
 
 :::{grid-item-card} 🏡 Streets & Houses
@@ -82,7 +82,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698564/KW28b-monkton-pointer-horse-and-cart_v7igpx.jpg
 :img-alt: Monkton, Thanet: a colour postcard of the street with a horse and cart
 
-18 postcards and photographs of The Street, The Drove, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark.
+18 postcards and photographs of The Street, The Drove, The Croft, Walters Hall, Golden Point Farm, the Men's Institute and the Seamark.
 :::
 
 :::{grid-item-card} 🏕️ Foxhunter Park
@@ -162,24 +162,6 @@ Mystery house in Monkton (another view)
 ```
 ^^^
 Mystery house in Monkton (rear view)
-:::
-
-:::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842261/The_Croft_1913_wbhrev.jpg
-:alt: The Croft, 1913
-:target: https://res.cloudinary.com/monkton/image/upload/v1796842261/The_Croft_1913_wbhrev.jpg
-```
-^^^
-“The Croft” in 1913. See {doc}`Zone 1 of the Centenary Mile Walk <history/stuarts-research/centenary-walk/zone-1>`.
-:::
-
-:::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1796842285/Croft_Garden_1920s_w6pjis.jpg
-:alt: In the garden of The Croft, 1920s
-:target: https://res.cloudinary.com/monkton/image/upload/v1796842285/Croft_Garden_1920s_w6pjis.jpg
-```
-^^^
-In the garden of “The Croft”, 1920s. See {doc}`Zone 1 of the Centenary Mile Walk <history/stuarts-research/centenary-walk/zone-1>`.
 :::
 
 :::{grid-item-card}
@@ -288,6 +270,15 @@ Jonathon Cole as a young man. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & S
 ```
 ^^^
 Jonathon Cole holding a young child. See {doc}`Jonathon Cole: 50 Years at W.S. Cole & Son <history/other-articles/jonathon-cole-50-years>`.
+:::
+
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797710393/KW90c-spitfire-in-bombed-hangar-1940_fdx5ae.jpg
+:alt: A damaged Spitfire inside a wrecked hangar
+:target: https://res.cloudinary.com/monkton/image/upload/v1797710393/KW90c-spitfire-in-bombed-hangar-1940_fdx5ae.jpg
+```
+^^^
+A Spitfire in a bomb-damaged hangar, 1940 (place not known). See {doc}`Billeted at Monkton, 1940 <history/other-articles/royal-engineers-1940>`.
 :::
 
 ::::

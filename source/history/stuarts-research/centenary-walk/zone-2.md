@@ -117,6 +117,15 @@ It was a busy and popular pub, with coach parties from Blue Rambler Coaches of C
 
 The “White Stag” pub sign was also a popular question for car treasure hunt rally quizzes to drive to and find :- (e.g. “When is a stag a turkey?!)
 
+```{admonition} Update, December 2026
+:class: note
+
+The answer: a male turkey is called a stag. The pub's name comes from the
+turkey farm at Monkton Court Farm, whose sheds were down The Drove below the
+church (see zone 4), and the White Stag's sign showed a white turkey – see the
+[Pubs gallery](../../../gallery/pubs.md).
+```
+
 Jerry RUSH was the resident pianist / organist, playing for busy Saturday evenings 7pm – 10.30pm; and just as busy for the Sunday lunchtime trade from 1200 till 2pm (the old opening hours in the ‘70’s!) There were crowds queueing at the door, and for ‘health & safety’ reasons there may have been ‘extended’ opening hours occasionally! It was always popular with the nearby “Foxhunter Park” clientele.
 
 But the Monkton villagers were serious customers too, for example, ‘on-the-dot regulars every day for pints of light and bitter – Doug STANNARD, Sidney ‘Snowy’ SMITH, Fred OSBOURNE, and Charlie WOODCOCK. Ray HISCOKE from Seamark Close was provided with his special choice of ‘Aschback German brandy’ – and when a German lorry driver came into the pub having got lost, and speaking no English, Ray was on hand to speak to him in fluent German learnt in a WW2 POW camp! ‘Kitch’ DUNK was the cellarman; ‘Flossy O’NEILL was the barmaid (and she was very fond of animals, lived at the Foxhunter Park, and died in 2026 aged 99 years!).

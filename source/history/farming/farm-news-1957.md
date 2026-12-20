@@ -79,6 +79,13 @@ Off come the soft, downy feathers to leave a perfect, plump turkey. Below,
 Mrs. I. Bing watches proudly as one of the birds tops the 30-lb. mark. These
 pictures were taken at a plucking shed on a Monkton farm.
 
+Monkton had a turkey farm: Monkton Court Farm's turkey sheds were down The
+Drove, below the church (see Stuart's
+{doc}`Centenary Mile Walk, zone 4 </history/stuarts-research/centenary-walk/zone-4>`).
+The village pub's name comes from the turkeys – a male turkey is called a
+stag, and the sign of the White Stag shows a white turkey (see the
+{doc}`Pubs </gallery/pubs>` gallery).
+
 On the cutting, the weighing photograph overlaps the bottom-right corner of
 the plucking-shed photograph, so that corner is blank in the plucking-shed
 picture here.

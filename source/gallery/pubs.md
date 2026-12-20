@@ -112,11 +112,11 @@ A painting of the White Stag, Monkton (photograph of the painting, probably arou
 
 :::{grid-item-card}
 ```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797698493/KW19c-white-stag-pub-sign_abb9nb.jpg
-:alt: The White Stag pub sign: a white stag on a black panel
+:alt: The White Stag pub sign: a white turkey on a black panel
 :target: https://res.cloudinary.com/monkton/image/upload/v1797698493/KW19c-white-stag-pub-sign_abb9nb.jpg
 ```
 ^^^
-The White Stag pub sign.
+The White Stag pub sign, showing a white turkey: a male turkey is called a stag, and the name comes from Monkton Court Farm's turkeys, raised in sheds down The Drove below the church. See {doc}`Farm News from 1957 </history/farming/farm-news-1957>`.
 :::
 
 :::{grid-item-card}
