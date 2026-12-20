@@ -105,7 +105,7 @@ One curious name that appears in 1841 and runs consistently through to 1901 is *
 
 Another very long-standing Monkton name is **HUGHES**.
 
-*[The page ends here. The rest of the article, about the Hughes family, was on a following page that isn't in Karen's archive.]*
+*[The article ends here.]*
 
 ## An Ancient Highway
 
