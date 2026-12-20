@@ -98,7 +98,7 @@ The church tower and west door from the churchyard (old photograph).
 :target: https://res.cloudinary.com/monkton/image/upload/v1794766982/Henry_robinson_gy0oq1.jpg
 ```
 ^^^
-Board in the church recording the will of Henry Robinson, 1642: land left to the Vicar of Monkton, its rents to relieve four poor widows of Monkton and Birchington. See {doc}`Special Stories </history/stuarts-research/special-stories>`.
+Board in the church recording the will of Henry Robinson, 1642: land left to the Vicar of Monkton, its rents to relieve four poor widows of Monkton and Birchington. See [“But even older!”](/history/stuarts-research/special-stories.md#but-even-older) in Stuart's Special Stories.
 :::
 
 :::{grid-item-card}

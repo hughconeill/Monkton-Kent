@@ -122,7 +122,7 @@ The “White Stag” pub sign was also a popular question for car treasure hunt 
 
 The answer: a male turkey is called a stag. The pub's name comes from the
 turkey farm at Monkton Court Farm, whose sheds were down The Drove below the
-church (see zone 4), and the White Stag's sign showed a white turkey – see the
+church (see [Monkton Court Farm](zone-4.md#left-monkton-court-farm)), and the White Stag's sign showed a white turkey – see the
 [Pubs gallery](../../../gallery/pubs.md).
 ```
 

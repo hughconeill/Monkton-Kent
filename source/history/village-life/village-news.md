@@ -135,8 +135,8 @@ Ramsgate county Cllr Derrick Molock, who lives at Cliffsend, said: "I welcome th
 
 Transcribed as printed, including "duel carriageway", "teh" and "extention".
 The dual carriageway past Monkton was built in 1995, when its construction
-uncovered part of the medieval Dun Street – see "An Ancient Highway" in
-{doc}`Down Memory Lane <down-memory-lane>`.
+uncovered part of the medieval Dun Street – see ["An Ancient Highway"](down-memory-lane.md#an-ancient-highway)
+in Down Memory Lane.
 
 ## Credits
 

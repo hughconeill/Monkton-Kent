@@ -33,6 +33,11 @@ myst_enable_extensions = [
     "attrs_block",       # {.class} attributes on the preceding block (e.g. tables)
 ]
 
+# Give every heading down to ### an anchor, so Markdown links can point at a
+# section, e.g. [Party time!](special-stories.md#party-time). The build warns
+# if a #fragment doesn't match a heading.
+myst_heading_anchors = 3
+
 templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 

@@ -345,6 +345,16 @@ without Sphinx warnings/errors and renders as expected.
 
 ## MyST syntax in use
 
+- Links to a section: `conf.py` sets `myst_heading_anchors = 3`, so a
+  Markdown link can end in a heading's slug, e.g.
+  `[Party time!](special-stories.md#party-time)` (lower case, punctuation
+  dropped, spaces to hyphens; check the `id=` in the built HTML if unsure).
+  A wrong slug gives a build warning. The `(label)=` targets on Stuart's
+  pages are for `{ref}` only, not `#` fragments (zone 4's Monkton Court Farm
+  heading is `#left-monkton-court-farm`). Prefer these over plain page links when
+  the text names a particular story or section. The PDF converter keeps the
+  fragment on external links and drops it on internal ones.
+
 - `{admonition}` (note/warning/tip), `{figure}`, `{toctree}` — core Sphinx/MyST
 - `{grid}` / `{grid-item-card}` (from `sphinx_design`) — the card layouts used on
   `index.md` and section index pages like `church/index.md`

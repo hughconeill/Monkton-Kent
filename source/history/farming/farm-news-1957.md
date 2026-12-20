@@ -39,8 +39,8 @@ to a Deal woman and has one child.
 ```{admonition} Conflicting evidence
 :class: warning
 
-Stuart's [Special Stories](../stuarts-research/special-stories.md) ("It's a
-record!") tells the same story, dated Christmas 1957, but gives the yield as
+Stuart's Special Stories (["It's a
+record!"](../stuarts-research/special-stories.md#its-a-record)) tells the same story, dated Christmas 1957, but gives the yield as
 "103 pints". The cutting gives 103½lb, which is just over 10 gallons (about 80
 pints). Stuart also names the owner as Trevor WILLETT; the cutting has
 "T. Willett and Son".
@@ -80,8 +80,8 @@ Mrs. I. Bing watches proudly as one of the birds tops the 30-lb. mark. These
 pictures were taken at a plucking shed on a Monkton farm.
 
 Monkton had a turkey farm: Monkton Court Farm's turkey sheds were down The
-Drove, below the church (see Stuart's
-{doc}`Centenary Mile Walk, zone 4 </history/stuarts-research/centenary-walk/zone-4>`).
+Drove, below the church (see [Monkton Court Farm](../stuarts-research/centenary-walk/zone-4.md#left-monkton-court-farm)
+in Stuart's Centenary Mile Walk).
 The village pub's name comes from the turkeys – a male turkey is called a
 stag, and the sign of the White Stag shows a white turkey (see the
 {doc}`Pubs </gallery/pubs>` gallery).

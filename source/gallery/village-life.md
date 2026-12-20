@@ -182,4 +182,13 @@ Children preparing to dance round the maypole for the Queen's Silver Jubilee, 19
 The cover of the Parish Council's Golden Jubilee booklet, 2002. See {doc}`The Golden Jubilee Booklet, 2002 </history/village-life/golden-jubilee-2002>`.
 :::
 
+:::{grid-item-card}
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Croft-village-fete.jpg
+:alt: Children in white shirts dancing in pairs on a lawn, watched by a crowd under the trees
+:target: https://res.cloudinary.com/monkton/image/upload/Croft-village-fete.jpg
+```
+^^^
+A village fete in the back garden of “The Croft”: children dancing on the lawn. See [Party time!](/history/stuarts-research/special-stories.md#party-time) in Stuart's Special Stories.
+:::
+
 ::::

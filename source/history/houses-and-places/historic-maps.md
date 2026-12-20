@@ -114,8 +114,8 @@ surround, fertile and clean, second to none in the world").
 Street, Hoo, Iden, Sherriffs Court, Mark F[arm], Plucks Gutter, the River
 Stour, Minster Level, and Sarr or Sarre. The road along the top of the
 village is labelled **"(Anciently Dun Strete)"** – the Dun Street of the
-medieval map above (see "An Ancient Highway" in
-{doc}`Down Memory Lane </history/village-life/down-memory-lane>`). The railway
+medieval map above (see ["An Ancient Highway"](../village-life/down-memory-lane.md#an-ancient-highway)
+in Down Memory Lane). The railway
 runs just south of the village, with no station at Monkton; the nearest is
 Minster.
 

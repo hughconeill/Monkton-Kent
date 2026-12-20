@@ -73,7 +73,7 @@ Click on the image to open the photograph full-screen, click the **back** button
 :img-top: https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797694541/VL01-1950-may-queen-and-attendants_nkhzfg.jpg
 :img-alt: The Monkton May Queen and her attendants, 1950
 
-19 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966, and the 2002 Golden Jubilee.
+20 photographs of village occasions and village people: the May Queen of 1950, the 1953 Coronation carnival, the 1963 beauty contest, fetes in 1965 and 1969, and the craftsmen and characters of 1966, and the 2002 Golden Jubilee.
 :::
 
 :::{grid-item-card} 🏡 Streets & Houses

@@ -6,7 +6,7 @@ Seamark Road, which runs north from Monkton, takes its name from a seamark: a
 tall brick column that stood beside the road as a landmark for ships in the
 Thames Estuary. Its site is now covered by the Thanet Earth greenhouses.
 Stuart tells its story – built in 1791 by Trinity House – in his
-[Special Stories](../stuarts-research/special-stories.md) ("Ship ahoy!").
+Special Stories (["Ship ahoy!"](../stuarts-research/special-stories.md#ship-ahoy)).
 This page adds a forum thread and map from Karen Wolstenhulme's archive, and
 what archaeologists found on the site.
 

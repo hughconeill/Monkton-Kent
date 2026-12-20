@@ -35,7 +35,7 @@ Watched by customers, landlord Mr H Mills pours out a beer for Ginger, a 9-year-
 :target: https://res.cloudinary.com/monkton/image/upload/v1794759620/Bolog_contestants_jxltby.jpg
 ```
 ^^^
-The bolognese contestants at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+The bolognese contestants at the White Stag. See [“Spag bol-gate!”](/history/stuarts-research/special-stories.md#spag-bol-gate) in Stuart's Special Stories.
 :::
 
 :::{grid-item-card}
@@ -44,7 +44,7 @@ The bolognese contestants at the White Stag. See “Spag bol-gate!” in {doc}`S
 :target: https://res.cloudinary.com/monkton/image/upload/v1794759621/Bolog_tasting1_omrcoq.jpg
 ```
 ^^^
-Tasting the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+Tasting the bolognese at the White Stag. See [“Spag bol-gate!”](/history/stuarts-research/special-stories.md#spag-bol-gate) in Stuart's Special Stories.
 :::
 
 :::{grid-item-card}
@@ -53,7 +53,7 @@ Tasting the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Speci
 :target: https://res.cloudinary.com/monkton/image/upload/v1794759621/Bolog_tasting2_nzvb4w.jpg
 ```
 ^^^
-Judging the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+Judging the bolognese at the White Stag. See [“Spag bol-gate!”](/history/stuarts-research/special-stories.md#spag-bol-gate) in Stuart's Special Stories.
 :::
 
 :::{grid-item-card}
@@ -62,7 +62,7 @@ Judging the bolognese at the White Stag. See “Spag bol-gate!” in {doc}`Speci
 :target: https://res.cloudinary.com/monkton/image/upload/v1794759621/Bolog_PaulH_bmfxlc.jpg
 ```
 ^^^
-At the bar on the night of the bolognese contest at the White Stag. See “Spag bol-gate!” in {doc}`Special Stories </history/stuarts-research/special-stories>`.
+At the bar on the night of the bolognese contest at the White Stag. See [“Spag bol-gate!”](/history/stuarts-research/special-stories.md#spag-bol-gate) in Stuart's Special Stories.
 :::
 
 :::{grid-item-card}
