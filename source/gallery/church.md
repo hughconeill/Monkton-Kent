@@ -210,9 +210,9 @@ The Church & Stocks, Monkton, Thanet. Colour postcard.
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/KW37-church-nw-view-postcard.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797783560/KW37-church-nw-view-postcard_smjjyg.jpg
 :alt: The church from the north-west, with gravestones and grave railings in front
-:target: https://res.cloudinary.com/monkton/image/upload/KW37-church-nw-view-postcard.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797783560/KW37-church-nw-view-postcard_smjjyg.jpg
 ```
 ^^^
 Monkton Church from the north-west, with gravestones and railed graves in front. Postcard "Parish Church, Monkton", no. 115830.

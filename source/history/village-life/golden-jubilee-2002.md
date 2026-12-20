@@ -156,7 +156,7 @@ In our early days there were ten working farms in the village and two market gar
 
 | Years | Chairperson | Address |
 |---|---|---|
-| 1894–1899 | John Lsmb [Lamb?] | The Post Office |
+| 1894–1899 | John Lamb | The Post Office |
 | 1900–1909 | H.T. Willett | Parsonage Farm |
 | 1910–1912 | Fredk. Fuller | Fernlea |
 | 1913 | A.H. Burton | The Forge House |

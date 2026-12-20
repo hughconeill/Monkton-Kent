@@ -183,9 +183,9 @@ The cover of the Parish Council's Golden Jubilee booklet, 2002. See {doc}`The Go
 :::
 
 :::{grid-item-card}
-```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/Croft-village-fete.jpg
+```{image} https://res.cloudinary.com/monkton/image/upload/w_500,c_limit,q_auto/v1797783559/Croft-village-fete_sx1pxs.jpg
 :alt: Children in white shirts dancing in pairs on a lawn, watched by a crowd under the trees
-:target: https://res.cloudinary.com/monkton/image/upload/Croft-village-fete.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797783559/Croft-village-fete_sx1pxs.jpg
 ```
 ^^^
 A village fete in the back garden of “The Croft”: children dancing on the lawn. See [Party time!](/history/stuarts-research/special-stories.md#party-time) in Stuart's Special Stories.

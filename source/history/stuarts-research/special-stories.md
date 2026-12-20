@@ -244,9 +244,9 @@ The BBC News on Monday 26th November 2007 reported:- “GAS EXPLOSION IN WORKSHO
 
 Monkton has in the past had annual seasonal fairs, on 22nd July for the sale of hogs, and the other on 11 October for the sale of toys, which contributed to local trade, a tradition dating back to the parish’s time as a market town. These would be held at “The Vicarage”, “Monkton Court Farmhouse”, or “The Croft” because of their expansive private grounds able to accommodate stalls and music, maypole dancing and races, and refreshments etc.
 
-```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/Croft-village-fete.jpg
+```{figure} https://res.cloudinary.com/monkton/image/upload/w_800,c_limit,q_auto/v1797783559/Croft-village-fete_sx1pxs.jpg
 :alt: Children in white shirts dancing in pairs on a lawn, watched by a crowd under the trees
-:target: https://res.cloudinary.com/monkton/image/upload/Croft-village-fete.jpg
+:target: https://res.cloudinary.com/monkton/image/upload/v1797783559/Croft-village-fete_sx1pxs.jpg
 :figclass: photo-thumb
 
 A village fete in the back garden of “The Croft”: children dancing on the lawn.

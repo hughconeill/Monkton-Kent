@@ -134,7 +134,7 @@ Hasted writes of an island that is exceedingly beautiful in its aspects with att
   gives 961 (the 1970 Thanet Times article says 962).
 ```
 
-- John Lamb, the grocer of 1881, is probably the "John Lsmb" of The Post
+- John Lamb, the grocer of 1881, is probably the John Lamb of The Post
   Office who was the first Parish Council chairman (1894–99) – see
   {doc}`The Golden Jubilee Booklet, 2002 <golden-jubilee-2002>`.
 - The "large cross … at the crossroads" and Dun Street can be seen on the
